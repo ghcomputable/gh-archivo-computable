@@ -995,6 +995,53 @@
       border: 1px solid #243447;
     }
 
+    .code-box {
+      margin-top: 0.8rem;
+      border: 1px solid #243447;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #101923;
+    }
+
+    .code-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 0.85rem;
+      background: #172331;
+      border-bottom: 1px solid #243447;
+      color: #c8d6e5;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+    }
+
+    .code-box pre {
+      margin: 0;
+      border: 0;
+      border-radius: 0;
+      padding: 0.9rem 1rem;
+    }
+
+    .agent-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin: 0.6rem 0 0.85rem;
+    }
+
+    .agent-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.28rem 0.68rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(27, 77, 137, 0.22);
+    }
+
     ul {
       padding-left: 1.25rem;
       margin: 0.4rem 0;
@@ -1302,49 +1349,155 @@
         </div>
         <div>
           <h2>Enlaces públicos del proyecto</h2>
-          <div class="section-sub">Repositorios abiertos verificados y acceso directo al archivo documental</div>
+          <div class="section-sub">Acceso abierto exclusivo a los dos repositorios principales: Hugging Face Datasets y GitHub</div>
         </div>
       </div>
 
       <div class="grid-2">
         <div class="repo-card">
           <div class="repo-head">
-            <span class="repo-status ready">Publicado</span>
+            <span class="repo-status ready">Publicado · Datos abiertos (CC BY 4.0)</span>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
           </div>
           <h3>Hugging Face Datasets</h3>
-          <p>Tablas Parquet de los 52 programas SBS, 12 constelaciones y 20 casos probadas con <code>datasets.load_dataset</code>.</p>
+          <p>Tablas Parquet de los 52 programas SBS, 12 constelaciones, 20 casos, esquemas y diccionarios probados con <code>datasets.load_dataset</code>.</p>
           <a href="https://huggingface.co/datasets/ghcomputable/germanische-heilkunde-computable" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:650;word-break:break-all;">huggingface.co/datasets/ghcomputable/germanische-heilkunde-computable</a>
         </div>
 
         <div class="repo-card">
           <div class="repo-head">
-            <span class="repo-status ready">Publicado</span>
+            <span class="repo-status ready">Publicado · Datos (CC BY 4.0) / Código (MIT)</span>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
           </div>
-          <h3>GitHub (Código, Esquemas y MCP)</h3>
-          <p>Scripts reproducibles (MIT), esquemas JSON/LinkML, diccionario SKOS y servidor de consulta MCP.</p>
+          <h3>GitHub (Código, Esquemas y Servidor MCP)</h3>
+          <p>Repositorio completo con tablas estructuradas, <code>llms.txt</code>, <code>AGENTS.md</code>, scripts reproducibles y servidor MCP de solo lectura.</p>
           <a href="https://github.com/ghcomputable/gh-archivo-computable" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:650;word-break:break-all;">github.com/ghcomputable/gh-archivo-computable</a>
         </div>
+      </div>
+    </article>
 
-        <div class="repo-card">
-          <div class="repo-head">
-            <span class="repo-status ready">Activo en NotebookLM</span>
-            <button type="button" class="copy-btn" data-copy="379a2207-6049-43d9-be7f-bca53ee35051">Copiar ID</button>
+    <!-- NUEVO APARTADO: CÓMO ACCEDER Y SACAR UTILIDAD AL CONTENIDO -->
+    <article class="card reveal" id="como-usar">
+      <div class="section-head">
+        <div class="icon-badge gold">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <div>
+          <h2>¿Cómo acceder y sacarle utilidad al contenido?</h2>
+          <div class="section-sub">Formas prácticas de usar Hugging Face, GitHub y agentes de IA para estudio, investigación y aplicaciones responsables</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="feature-card">
+          <div class="feature-top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            <h3>1. Desde Hugging Face Datasets</h3>
           </div>
-          <h3>Cuaderno Documental de Estudio (Solo Lectura)</h3>
-          <p>Archivo público en NotebookLM sobre las 211 fuentes originales con reglas estrictas contra distorsiones.</p>
-          <a href="https://notebooklm.google.com/notebook/379a2207-6049-43d9-be7f-bca53ee35051" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:650;word-break:break-all;">notebooklm.google.com/notebook/379a2207-6049-43d9-be7f-bca53ee35051</a>
+          <p>
+            Ideal para consultar las tablas estructuradas sin complicaciones o conectarlas en cuadernos Python:
+          </p>
+          <ul>
+            <li><strong>En el navegador (sin programar):</strong> abre el visor de tablas (<em>Dataset Viewer</em>) para explorar y filtrar las 3 configuraciones (<code>sbs_matrix</code>, <code>constellation_edges</code>, <code>clinical_cases</code>) o descarga los archivos <code>.parquet</code>, <code>.json</code>, <code>.tsv</code> (SSSOM) y <code>.jsonld</code> (SKOS).</li>
+            <li><strong>En Python / notebooks:</strong> carga directamente cualquier tabla para crear buscadores, tarjetas de repaso o análisis comparativos por hoja embrionaria.</li>
+          </ul>
+          <div class="code-box">
+            <div class="code-bar">
+              <span>python · datasets</span>
+              <button type="button" class="copy-btn" data-copy-target="code-hf-load">Copiar</button>
+            </div>
+            <pre id="code-hf-load">from datasets import load_dataset
+
+ds_sbs = load_dataset("ghcomputable/germanische-heilkunde-computable", "sbs_matrix", split="train")
+ds_const = load_dataset("ghcomputable/germanische-heilkunde-computable", "constellation_edges", split="train")
+ds_cases = load_dataset("ghcomputable/germanische-heilkunde-computable", "clinical_cases", split="train")</pre>
+          </div>
         </div>
 
-        <div class="repo-card">
-          <div class="repo-head">
-            <span class="repo-status ready">Publicado en IPFS (CIDv1)</span>
-            <button type="button" class="copy-btn" data-copy="bafybeifcayimlomnnhpesseuahgd5jhiodg5dswanrcsy6qgpb323pe63q">Copiar CID</button>
+        <div class="feature-card">
+          <div class="feature-top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            <h3>2. Desde GitHub (Repositorio completo)</h3>
           </div>
-          <h3>Archivo Descentralizado (IPFS)</h3>
-          <p>42 archivos públicos abiertos pineados en IPFS (<code>CIDv1</code>) verificables contra <code>ipld_manifest_dag.json</code>.</p>
-          <a href="https://ipfs.io/ipfs/bafybeifcayimlomnnhpesseuahgd5jhiodg5dswanrcsy6qgpb323pe63q" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:650;word-break:break-all;">ipfs.io/ipfs/bafybeifcayimlomnnhpesseuahgd5jhiodg5dswanrcsy6qgpb323pe63q</a>
+          <p>
+            Ideal si quieres tener todos los esquemas, diccionarios, guías para IA y código fuente en tu propio ordenador:
+          </p>
+          <ul>
+            <li><strong>Clona el repositorio</strong> (o descárgalo en ZIP desde <em>Code → Download ZIP</em>).</li>
+            <li><code>07_datasets_estructurados/</code>: tablas JSON/Parquet, diccionario trilingüe (<code>de</code>/<code>en</code>/<code>es</code>) y mapeos anatómicos estándar.</li>
+            <li><code>08_publicacion_agentes/</code>: incluye <code>llms.txt</code>, <code>llms-full.txt</code> (contexto limpio para modelos de lenguaje) y el servidor <code>mcp_server_gh.py</code>.</li>
+            <li><code>AGENTS.md</code>: reglas estrictas para impedir que la IA mezcle biodescodificación o alucinaciones.</li>
+          </ul>
+          <div class="code-box">
+            <div class="code-bar">
+              <span>terminal · git + mcp</span>
+              <button type="button" class="copy-btn" data-copy-target="code-gh-clone">Copiar</button>
+            </div>
+            <pre id="code-gh-clone">git clone https://github.com/ghcomputable/gh-archivo-computable.git
+cd gh-archivo-computable
+pip install mcp</pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature-card" style="margin-top:1.05rem;">
+        <div class="feature-top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          <h3>3. Uso con Agentes de IA y editores de código</h3>
+        </div>
+        <div class="agent-badges" aria-label="Agentes compatibles">
+          <span class="agent-badge">Antigravity</span>
+          <span class="agent-badge">OpenCode</span>
+          <span class="agent-badge">VS Code / Copilot</span>
+          <span class="agent-badge">Cursor</span>
+          <span class="agent-badge">Claude Code</span>
+          <span class="agent-badge">Hermes Agent</span>
+          <span class="agent-badge">Cualquier cliente MCP</span>
+        </div>
+        <p>
+          Quienes trabajan con agentes de programación o investigación pueden conectar este repositorio de dos maneras para construir <strong>sus propias aplicaciones de estudio, buscadores temáticos, fichas interactivas o entornos de consulta acotada</strong>:
+        </p>
+        <div class="grid-2" style="margin-top:0.8rem;">
+          <div>
+            <ul>
+              <li><strong>Opción A · Conectar el servidor MCP (solo lectura):</strong> registra <code>08_publicacion_agentes/mcp_server_gh.py</code> en la configuración MCP de tu agente. El asistente consultará en tiempo real los 52 SBS, las hojas embrionarias, las constelaciones y los puentes anatómicos sin inventar datos.</li>
+              <li><strong>Opción B · Abrir el repositorio como espacio de trabajo:</strong> abre la carpeta clonada en Antigravity, OpenCode, VS Code, Cursor o Hermes e indica al agente que lea <code>AGENTS.md</code> y <code>08_publicacion_agentes/llms.txt</code> como marco de partida antes de crear tu aplicación web, script de repaso o base de datos local.</li>
+            </ul>
+            <div class="mcp-chips" aria-label="Herramientas MCP disponibles">
+              <span class="mcp-chip">consultar_sbs</span>
+              <span class="mcp-chip">listar_por_hoja_embrionaria</span>
+              <span class="mcp-chip">consultar_puente_ontologico</span>
+              <span class="mcp-chip">consultar_casos_clinicos</span>
+              <span class="mcp-chip">consultar_constelaciones</span>
+              <span class="mcp-chip">obtener_cita_literal</span>
+            </div>
+          </div>
+          <div class="code-box" style="margin-top:0;">
+            <div class="code-bar">
+              <span>mcp_config.json (Antigravity / VS Code / Cursor / Claude / OpenCode / Hermes)</span>
+              <button type="button" class="copy-btn" data-copy-target="code-mcp-cfg">Copiar</button>
+            </div>
+            <pre id="code-mcp-cfg">{
+  "mcpServers": {
+    "gh-corpus-server": {
+      "command": "python",
+      "args": ["/ruta/a/gh-archivo-computable/08_publicacion_agentes/mcp_server_gh.py"]
+    }
+  }
+}</pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout warn" style="margin-top:1.05rem;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <div>
+          <strong>Uso ético y responsabilidad obligatoria en cualquier aplicación derivada:</strong>
+          <ul>
+            <li><strong>Exclusivamente para estudio, investigación documental y enseñanza técnica:</strong> las herramientas o aplicaciones que construyas sobre estos datos no son consultores clínicos ni sustituyen nunca la lectura directa de la obra del Dr. Hamer (<em>Amici di Dirk</em>) ni el acompañamiento humano competente.</li>
+            <li><strong>Cero atajos superficiales:</strong> toda herramienta responsable sobre GH debe recordar que un síntoma aislado no basta — es imprescindible comprobar la lateralidad biológica por aplauso, el estado hormonal, la cronología DHS/CL, El Síndrome (TCR) y posibles constelaciones cerebrales, avisando siempre si un dato no consta en las fuentes.</li>
+            <li><strong>Prohibición comercial engañosa y respeto de derechos:</strong> no uses texto generado por IA sobre este material para fabricar pseudocursos, aparentar autoridad clínica en redes ni distribuir textos protegidos por derechos de autor. Respeta la licencia abierta de los derivados (<code>CC BY 4.0</code> datos / <code>MIT</code> código).</li>
+          </ul>
         </div>
       </div>
     </article>
@@ -1424,6 +1577,13 @@
 
     document.querySelectorAll(".copy-btn[data-copy]").forEach(function (b) {
       wireCopy(b, function (el) { return el.getAttribute("data-copy"); });
+    });
+
+    document.querySelectorAll(".copy-btn[data-copy-target]").forEach(function (b) {
+      wireCopy(b, function (el) {
+        const target = document.getElementById(el.getAttribute("data-copy-target"));
+        return target ? target.textContent : "";
+      });
     });
   })();
 </script>
