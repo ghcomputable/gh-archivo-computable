@@ -374,6 +374,12 @@
       gap: 1.05rem;
     }
 
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.05rem;
+    }
+
     .grid-4 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
@@ -1349,11 +1355,11 @@
         </div>
         <div>
           <h2>Enlaces públicos del proyecto</h2>
-          <div class="section-sub">Acceso abierto exclusivo a los dos repositorios principales: Hugging Face Datasets y GitHub</div>
+          <div class="section-sub">Repositorios abiertos en Hugging Face y GitHub, más copia descentralizada en IPFS como respaldo resistente a caídas o censura</div>
         </div>
       </div>
 
-      <div class="grid-2">
+      <div class="grid-3">
         <div class="repo-card">
           <div class="repo-head">
             <span class="repo-status ready">Publicado · Datos abiertos (CC BY 4.0)</span>
@@ -1372,6 +1378,19 @@
           <h3>GitHub (Código, Esquemas y Servidor MCP)</h3>
           <p>Repositorio completo con tablas estructuradas, <code>llms.txt</code>, <code>AGENTS.md</code>, scripts reproducibles y servidor MCP de solo lectura.</p>
           <a href="https://github.com/ghcomputable/gh-archivo-computable" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:650;word-break:break-all;">github.com/ghcomputable/gh-archivo-computable</a>
+        </div>
+
+        <div class="repo-card">
+          <div class="repo-head">
+            <span class="repo-status ready">Respaldo IPFS (CIDv1)</span>
+            <button type="button" class="copy-btn" data-copy="bafybeifcayimlomnnhpesseuahgd5jhiodg5dswanrcsy6qgpb323pe63q">Copiar CID</button>
+          </div>
+          <h3>Descarga de Seguridad Descentralizada (IPFS)</h3>
+          <p>Copia inmutable de los 42 archivos públicos abiertos (<code>CIDv1</code>), resistente a caídas o censura en plataformas centrales.</p>
+          <div style="display:flex;flex-direction:column;gap:0.35rem;">
+            <a href="https://gateway.pinata.cloud/ipfs/bafybeifcayimlomnnhpesseuahgd5jhiodg5dswanrcsy6qgpb323pe63q" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:650;word-break:break-all;">gateway.pinata.cloud/ipfs/bafybeifcayimlomnnhpesseuahgd5jhiodg5dswanrcsy6qgpb323pe63q</a>
+            <a href="https://ipfs.io/ipfs/bafybeifcayimlomnnhpesseuahgd5jhiodg5dswanrcsy6qgpb323pe63q" target="_blank" rel="noopener noreferrer" style="color:var(--muted);font-size:0.84rem;word-break:break-all;">Mirror alternativo: ipfs.io/ipfs/bafybeifcayimlomnnhpesseuahgd5jhiodg5dswanrcsy6qgpb323pe63q</a>
+          </div>
         </div>
       </div>
     </article>
