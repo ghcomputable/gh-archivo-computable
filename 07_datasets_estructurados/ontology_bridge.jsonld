@@ -1,0 +1,1939 @@
+{
+  "@context": {
+    "gh": "https://gh-corpus.local/vocab#",
+    "fma": "http://purl.obolibrary.org/obo/fma#",
+    "mesh": "http://id.nlm.nih.gov/mesh/",
+    "ncbitaxon": "http://purl.obolibrary.org/obo/NCBITaxon_"
+  },
+  "@id": "gh:ontology_bridge",
+  "paradigma_causal": "Germanische Heilkunde (GH)",
+  "politica_verificacion": "Cero códigos generados de memoria por LLM; verificados vía EBI OLS4 y NLM MeSH API (match exacto + filtro antipatología).",
+  "resumen": {
+    "total_sbs": 52,
+    "anatomia_parcial_fma_mesh": 52,
+    "anatomia_exacta_fma": 51,
+    "anatomia_aproximada_fma": 1,
+    "microbios_verificados": 22,
+    "taxones_fungicos_verificados": 1,
+    "procesos_fisiologicos_mesh": 7
+  },
+  "procesos_fisiologicos_mesh": [
+    {
+      "@id": "gh:CaPhase",
+      "descripcion_gh": "Simpaticotonía activa (ca-Phase GH)",
+      "mesh_id": "D013564",
+      "mesh_label": "Sympathetic Nervous System",
+      "source": "https://id.nlm.nih.gov/mesh",
+      "epistemic_scope": "GH-only",
+      "aislamiento_epistemologico": "gh:epistemicScope=GH-only; descriptor morfológico/vegetativo MeSH sin herencia causal alopática."
+    },
+    {
+      "@id": "gh:PclAPhase",
+      "descripcion_gh": "Vagotonía exudativa (pcl-A GH)",
+      "mesh_id": "D010275",
+      "mesh_label": "Parasympathetic Nervous System",
+      "source": "https://id.nlm.nih.gov/mesh",
+      "epistemic_scope": "GH-only",
+      "aislamiento_epistemologico": "gh:epistemicScope=GH-only; descriptor morfológico/vegetativo MeSH sin herencia causal alopática."
+    },
+    {
+      "@id": "gh:CaPhase",
+      "descripcion_gh": "Proliferación celular adenoide (Althirn ca-Phase)",
+      "mesh_id": "D006965",
+      "mesh_label": "Hyperplasia",
+      "source": "https://id.nlm.nih.gov/mesh",
+      "epistemic_scope": "GH-only",
+      "aislamiento_epistemologico": "gh:epistemicScope=GH-only; descriptor morfológico/vegetativo MeSH sin herencia causal alopática."
+    },
+    {
+      "@id": "gh:CaPhase",
+      "descripcion_gh": "Osteólisis / necrosis mesodérmica (Sustancia Blanca ca-Phase)",
+      "mesh_id": "D010014",
+      "mesh_label": "Osteolysis",
+      "source": "https://id.nlm.nih.gov/mesh",
+      "epistemic_scope": "GH-only",
+      "aislamiento_epistemologico": "gh:epistemicScope=GH-only; descriptor morfológico/vegetativo MeSH sin herencia causal alopática."
+    },
+    {
+      "@id": "gh:CaPhase",
+      "descripcion_gh": "Ulceración pavimentosa cortical (Ectodermo ca-Phase)",
+      "mesh_id": "D014456",
+      "mesh_label": "Ulcer",
+      "source": "https://id.nlm.nih.gov/mesh",
+      "epistemic_scope": "GH-only",
+      "aislamiento_epistemologico": "gh:epistemicScope=GH-only; descriptor morfológico/vegetativo MeSH sin herencia causal alopática."
+    },
+    {
+      "@id": "gh:PclAPhase",
+      "descripcion_gh": "Edema perifocal cerebral y orgánico (pcl-A)",
+      "mesh_id": "D004487",
+      "mesh_label": "Edema",
+      "source": "https://id.nlm.nih.gov/mesh",
+      "epistemic_scope": "GH-only",
+      "aislamiento_epistemologico": "gh:epistemicScope=GH-only; descriptor morfológico/vegetativo MeSH sin herencia causal alopática."
+    },
+    {
+      "@id": "gh:PclAPhase",
+      "descripcion_gh": "Caseificación necrótica simbionte por hongos/Tbc (pcl-A)",
+      "mesh_id": "D009336",
+      "mesh_label": "Necrosis",
+      "source": "https://id.nlm.nih.gov/mesh",
+      "epistemic_scope": "GH-only",
+      "aislamiento_epistemologico": "gh:epistemicScope=GH-only; descriptor morfológico/vegetativo MeSH sin herencia causal alopática."
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "gh:SBS_ECTO_CORONARIAS_ART",
+      "sbs_id": "SBS_ECTO_CORONARIAS_ART",
+      "organo_gh": "Íntima de arterias coronarias",
+      "organo_de": "Herzkranzarterien",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma49893",
+          "label": "Coronary artery",
+          "query": "Coronary artery",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D003331",
+          "label": "Coronary Vessels",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f"
+    },
+    {
+      "@id": "gh:SBS_ECTO_CORONARIAS_VEN",
+      "sbs_id": "SBS_ECTO_CORONARIAS_VEN",
+      "organo_gh": "Íntima de venas coronarias y cuello uterino",
+      "organo_de": "Koronarvenen",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma12846",
+          "label": "Cardiac vein",
+          "query": "Cardiac vein",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D003331",
+          "label": "Coronary Vessels",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_MIOCARDIO",
+      "sbs_id": "SBS_MESO_NUE_MIOCARDIO",
+      "organo_gh": "Miocardio estriado",
+      "organo_de": "Myokard",
+      "hoja_embrionaria": "Mesodermo Nuevo",
+      "mappings": {
+        "fma": {
+          "id": "fma9462",
+          "label": "Myocardium",
+          "query": "Myocardium",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D009206",
+          "label": "Myocardium",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:2",
+          "label": "Bacteria",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f"
+    },
+    {
+      "@id": "gh:SBS_MESO_ANT_PERICARDIO",
+      "sbs_id": "SBS_MESO_ANT_PERICARDIO",
+      "organo_gh": "Pericardio (hoja serosa cardíaca)",
+      "organo_de": "Perikard / Herzbeutel",
+      "hoja_embrionaria": "Mesodermo Antiguo",
+      "mappings": {
+        "fma": {
+          "id": "fma9869",
+          "label": "Pericardium",
+          "query": "Pericardium",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D010496",
+          "label": "Pericardium",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f"
+    },
+    {
+      "@id": "gh:SBS_ENDO_TCR",
+      "sbs_id": "SBS_ENDO_TCR",
+      "organo_gh": "Túbulos colectores renales (TCR)",
+      "organo_de": "Nierensammelrohre",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma15628",
+          "label": "Collecting duct of renal tubule",
+          "query": "Collecting duct of renal tubule",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D007685",
+          "label": "Kidney Tubules, Collecting",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "3050629d5f70beb6ae9f3b765211f23db1ed61758582826984131868c10b0d60"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_RINON_PAR",
+      "sbs_id": "SBS_MESO_NUE_RINON_PAR",
+      "organo_gh": "Parénquima renal",
+      "organo_de": "Nierenparenchym",
+      "hoja_embrionaria": "Mesodermo Nuevo",
+      "mappings": {
+        "fma": {
+          "id": "fma258912",
+          "label": "Parenchyma of renal segment",
+          "query": "Parenchyma of renal segment",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D007668",
+          "label": "Kidney",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:2",
+          "label": "Bacteria",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "3050629d5f70beb6ae9f3b765211f23db1ed61758582826984131868c10b0d60"
+    },
+    {
+      "@id": "gh:SBS_ECTO_PELVIS_RENAL",
+      "sbs_id": "SBS_ECTO_PELVIS_RENAL",
+      "organo_gh": "Epitelio plano de pelvis renal / uréter",
+      "organo_de": "Nierenbecken / Harnleiter",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma15575",
+          "label": "Renal pelvis",
+          "query": "Renal pelvis",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D007682",
+          "label": "Kidney Pelvis",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "3050629d5f70beb6ae9f3b765211f23db1ed61758582826984131868c10b0d60"
+    },
+    {
+      "@id": "gh:SBS_ENDO_ALVEOLOS",
+      "sbs_id": "SBS_ENDO_ALVEOLOS",
+      "organo_gh": "Alvéolos pulmonares",
+      "organo_de": "Lungenalveolen",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma7318",
+          "label": "Pulmonary alveolus",
+          "query": "Pulmonary alveolus",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D011650",
+          "label": "Pulmonary Alveoli",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "20abed14fb09e6712117dc3e7b3547df6965d82410444c299a687cf2938ce1b5"
+    },
+    {
+      "@id": "gh:SBS_ECTO_BRONQUIOS",
+      "sbs_id": "SBS_ECTO_BRONQUIOS",
+      "organo_gh": "Mucosa bronquial (epitelio plano)",
+      "organo_de": "Bronchialschleimhaut",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma7409",
+          "label": "Bronchus",
+          "query": "Bronchus",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D001980",
+          "label": "Bronchi",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "20abed14fb09e6712117dc3e7b3547df6965d82410444c299a687cf2938ce1b5"
+    },
+    {
+      "@id": "gh:SBS_ECTO_LARINGE",
+      "sbs_id": "SBS_ECTO_LARINGE",
+      "organo_gh": "Mucosa laríngea y cuerdas vocales",
+      "organo_de": "Kehlkopfschleimhaut",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma55097",
+          "label": "Larynx",
+          "query": "Larynx",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D007830",
+          "label": "Larynx",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "7415411966d6b8dc91da8883c071602f957e94a36fa941cce45a3b681c893be3"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_HUESOS",
+      "sbs_id": "SBS_MESO_NUE_HUESOS",
+      "organo_gh": "Huesos y médula ósea",
+      "organo_de": "Knochen / Knochenmark",
+      "hoja_embrionaria": "Mesodermo Nuevo",
+      "mappings": {
+        "fma": {
+          "id": "fma9608",
+          "label": "Bone marrow",
+          "query": "Bone marrow",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D001853",
+          "label": "Bone Marrow",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:2",
+          "label": "Bacteria",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "721e5898abcb22e8e4d94f09b944f9a5a81a91d8a908880956830fe75c805e07"
+    },
+    {
+      "@id": "gh:SBS_ENDO_HIGADO_PAR",
+      "sbs_id": "SBS_ENDO_HIGADO_PAR",
+      "organo_gh": "Parénquima hepático",
+      "organo_de": "Leberparenchym",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma17540",
+          "label": "Liver parenchyma",
+          "query": "Liver parenchyma",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D008099",
+          "label": "Liver",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "3d680a85c640cf3fc9b69a68e523a9fa1345cf0f44253baa2f7018b9e084d912"
+    },
+    {
+      "@id": "gh:SBS_ECTO_VIAS_BILIARES",
+      "sbs_id": "SBS_ECTO_VIAS_BILIARES",
+      "organo_gh": "Epitelio de vías biliares y vesícula",
+      "organo_de": "Gallengänge",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma9706",
+          "label": "Bile duct",
+          "query": "Bile duct",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D001652",
+          "label": "Bile Ducts",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "3d680a85c640cf3fc9b69a68e523a9fa1345cf0f44253baa2f7018b9e084d912"
+    },
+    {
+      "@id": "gh:SBS_ENDO_ESTOMAGO",
+      "sbs_id": "SBS_ENDO_ESTOMAGO",
+      "organo_gh": "Submucosa y glándulas gástricas (curvatura mayor)",
+      "organo_de": "Magenschleimhaut (große Kurvatur)",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma14907",
+          "label": "Mucosa of stomach",
+          "query": "Mucosa of stomach",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D005753",
+          "label": "Gastric Mucosa",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "5ea970e4b2fc49263f9031b2016249eb5e6eb3562ecb61f4967553d2a923e1c4"
+    },
+    {
+      "@id": "gh:SBS_ECTO_ESTOMAGO_MENOR",
+      "sbs_id": "SBS_ECTO_ESTOMAGO_MENOR",
+      "organo_gh": "Mucosa pavimentosa gástrica (curvatura menor y bulbo duodenal)",
+      "organo_de": "Kleine Magenkurvatur / Zwölffingerdarm",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma14572",
+          "label": "Lesser curvature of stomach",
+          "query": "Lesser curvature of stomach",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D013270",
+          "label": "Stomach",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "5ea970e4b2fc49263f9031b2016249eb5e6eb3562ecb61f4967553d2a923e1c4"
+    },
+    {
+      "@id": "gh:SBS_ENDO_COLON",
+      "sbs_id": "SBS_ENDO_COLON",
+      "organo_gh": "Mucosa de intestino grueso / colon",
+      "organo_de": "Dickdarm",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma14543",
+          "label": "Colon",
+          "query": "Colon",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D003106",
+          "label": "Colon",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "aa97b68756a137f55de051fd1dcbbe0c232217ac0d261fd8cc09cf3056134d0c"
+    },
+    {
+      "@id": "gh:SBS_ECTO_RECTO",
+      "sbs_id": "SBS_ECTO_RECTO",
+      "organo_gh": "Mucosa ectodérmica del recto (12 cm distales)",
+      "organo_de": "Rektumschleimhaut",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma14544",
+          "label": "Rectum",
+          "query": "Rectum",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D012007",
+          "label": "Rectum",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "aa97b68756a137f55de051fd1dcbbe0c232217ac0d261fd8cc09cf3056134d0c"
+    },
+    {
+      "@id": "gh:SBS_ENDO_PANCREAS",
+      "sbs_id": "SBS_ENDO_PANCREAS",
+      "organo_gh": "Parénquima exocrino pancreático",
+      "organo_de": "Bauchspeicheldrüse",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma7198",
+          "label": "Pancreas",
+          "query": "Pancreas",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D010179",
+          "label": "Pancreas",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "349f85afd895628749b3fe4fef19f26898f1f4fe9eeb884cb69550405efefad2"
+    },
+    {
+      "@id": "gh:SBS_ECTO_ISLOTES_BETA",
+      "sbs_id": "SBS_ECTO_ISLOTES_BETA",
+      "organo_gh": "Células beta de los islotes de Langerhans (corteza funcional)",
+      "organo_de": "Inselzellen (Beta)",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma16016",
+          "label": "Pancreatic islet",
+          "query": "Pancreatic islet",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D007515",
+          "label": "Islets of Langerhans",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "349f85afd895628749b3fe4fef19f26898f1f4fe9eeb884cb69550405efefad2"
+    },
+    {
+      "@id": "gh:SBS_MESO_ANT_MAMA_GLAND",
+      "sbs_id": "SBS_MESO_ANT_MAMA_GLAND",
+      "organo_gh": "Glándulas mamarias (corion invaginado)",
+      "organo_de": "Brustdrüsen (Brustkrebs)",
+      "hoja_embrionaria": "Mesodermo Antiguo",
+      "mappings": {
+        "fma": {
+          "id": "fma286452",
+          "label": "Mammary gland",
+          "query": "Mammary gland",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D042361",
+          "label": "Mammary Glands, Human",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "52de170130878486d7620d6d1d9ecc5aa67ebfdcd6f2538decd058102d1f55c0"
+    },
+    {
+      "@id": "gh:SBS_ECTO_MAMA_DUCTAL",
+      "sbs_id": "SBS_ECTO_MAMA_DUCTAL",
+      "organo_gh": "Epitelio plano de conductos galactóforos",
+      "organo_de": "Milchgänge (Intraduktal)",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma58006",
+          "label": "Lactiferous duct",
+          "query": "Lactiferous duct",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D001940",
+          "label": "Breast",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "52de170130878486d7620d6d1d9ecc5aa67ebfdcd6f2538decd058102d1f55c0"
+    },
+    {
+      "@id": "gh:SBS_ECTO_EPIDERMIS",
+      "sbs_id": "SBS_ECTO_EPIDERMIS",
+      "organo_gh": "Epidermis (capa superficial cutánea)",
+      "organo_de": "Epidermis / Oberhaut",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma70596",
+          "label": "Epidermis",
+          "query": "Epidermis",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D004817",
+          "label": "Epidermis",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "00d203a83b30eca5b6d1a53a1a8c4d91117e6f29e02dec3b1e5b3a69cc6ad43e"
+    },
+    {
+      "@id": "gh:SBS_MESO_ANT_DERMIS",
+      "sbs_id": "SBS_MESO_ANT_DERMIS",
+      "organo_gh": "Corion / dermis profunda",
+      "organo_de": "Lederhaut / Corium",
+      "hoja_embrionaria": "Mesodermo Antiguo",
+      "mappings": {
+        "fma": {
+          "id": "fma70323",
+          "label": "Dermis",
+          "query": "Dermis",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D020405",
+          "label": "Dermis",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "00d203a83b30eca5b6d1a53a1a8c4d91117e6f29e02dec3b1e5b3a69cc6ad43e"
+    },
+    {
+      "@id": "gh:SBS_ECTO_RETINA",
+      "sbs_id": "SBS_ECTO_RETINA",
+      "organo_gh": "Retina visual (corteza visual)",
+      "organo_de": "Netzhaut / Retina",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma58301",
+          "label": "Retina",
+          "query": "Retina",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D012160",
+          "label": "Retina",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "ec933570fac88abecbbb2ff89d87af45010243a917c005d08cfcd039bf62bf6a"
+    },
+    {
+      "@id": "gh:SBS_ECTO_OIDO_TINNITUS",
+      "sbs_id": "SBS_ECTO_OIDO_TINNITUS",
+      "organo_gh": "Oído interno (cóclea / corteza auditiva)",
+      "organo_de": "Innenohr / Hörorgan",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma60909",
+          "label": "Internal ear",
+          "query": "Internal ear",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D007758",
+          "label": "Ear, Inner",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "de3d9e2f5fb0c957bd6e3991e3c42624f98cf570d0a18566fef9231cef4731cd"
+    },
+    {
+      "@id": "gh:SBS_ECTO_DIENTE_ESMALTE",
+      "sbs_id": "SBS_ECTO_DIENTE_ESMALTE",
+      "organo_gh": "Esmalte dental",
+      "organo_de": "Zahnschmelz",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma55629",
+          "label": "Enamel of tooth",
+          "query": "Enamel of tooth",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D003743",
+          "label": "Dental Enamel",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "c8ab52748ea8ed562138dbc3c641389d34a7fe022852e507f45c12cd30808308"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_DENTINA",
+      "sbs_id": "SBS_MESO_NUE_DENTINA",
+      "organo_gh": "Dentina y hueso maxilar/alveolar",
+      "organo_de": "Zahnbein (Dentin) / Kieferknochen",
+      "hoja_embrionaria": "Mesodermo Nuevo",
+      "mappings": {
+        "fma": {
+          "id": "fma0327148",
+          "label": "Dentin-enamel junction",
+          "query": "Dentin",
+          "exact_label_match": false,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D003804",
+          "label": "Dentin",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:2",
+          "label": "Bacteria",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "c8ab52748ea8ed562138dbc3c641389d34a7fe022852e507f45c12cd30808308"
+    },
+    {
+      "@id": "gh:SBS_ENDO_VEJIGA_SUBMUC",
+      "sbs_id": "SBS_ENDO_VEJIGA_SUBMUC",
+      "organo_gh": "Submucosa vesical (trígono vesical)",
+      "organo_de": "Blasensubmukosa (Trigonum)",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma15910",
+          "label": "Trigone of urinary bladder",
+          "query": "Trigone of urinary bladder",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D001743",
+          "label": "Urinary Bladder",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "3129e649d08a9149780a2cef1d2bcae71ce62c63c92fc1d5badd56a2bfa48ca1"
+    },
+    {
+      "@id": "gh:SBS_ECTO_VEJIGA_MUCOSA",
+      "sbs_id": "SBS_ECTO_VEJIGA_MUCOSA",
+      "organo_gh": "Mucosa pavimentosa vesical",
+      "organo_de": "Blasenschleimhaut",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma15928",
+          "label": "Mucosa of urinary bladder",
+          "query": "Mucosa of urinary bladder",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D001743",
+          "label": "Urinary Bladder",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "3129e649d08a9149780a2cef1d2bcae71ce62c63c92fc1d5badd56a2bfa48ca1"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_GONADA_INTER",
+      "sbs_id": "SBS_MESO_NUE_GONADA_INTER",
+      "organo_gh": "Tejido intersticial de testículo / ovario",
+      "organo_de": "Hoden- / Ovarialinterstitium",
+      "hoja_embrionaria": "Mesodermo Nuevo",
+      "mappings": {
+        "fma": {
+          "id": "fma18250",
+          "label": "Gonad",
+          "query": "Gonad",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D006066",
+          "label": "Gonads",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:2",
+          "label": "Bacteria",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "d2e600b9f2d6463bc17f21a2beef223bf3cd6ed5def2f12d4e0531f51fab4c3a"
+    },
+    {
+      "@id": "gh:SBS_ENDO_TERATOMA",
+      "sbs_id": "SBS_ENDO_TERATOMA",
+      "organo_gh": "Células germinales primitivas",
+      "organo_de": "Keimzellen (Teratom)",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma70567",
+          "label": "Primordial germ cell",
+          "query": "Primordial germ cell",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D005854",
+          "label": "Germ Cells",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "d2e600b9f2d6463bc17f21a2beef223bf3cd6ed5def2f12d4e0531f51fab4c3a"
+    },
+    {
+      "@id": "gh:SBS_ENDO_PROSTATA",
+      "sbs_id": "SBS_ENDO_PROSTATA",
+      "organo_gh": "Glándula prostática",
+      "organo_de": "Prostata",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma9600",
+          "label": "Prostate",
+          "query": "Prostate",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D011467",
+          "label": "Prostate",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f"
+    },
+    {
+      "@id": "gh:SBS_ECTO_UTERO_CUELLO",
+      "sbs_id": "SBS_ECTO_UTERO_CUELLO",
+      "organo_gh": "Cuello y boca del útero (ectocérvix)",
+      "organo_de": "Gebärmutterhals / -mund",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma17740",
+          "label": "Cervix of uterus",
+          "query": "Cervix of uterus",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D002584",
+          "label": "Cervix Uteri",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f"
+    },
+    {
+      "@id": "gh:SBS_ENDO_TIROIDES",
+      "sbs_id": "SBS_ENDO_TIROIDES",
+      "organo_gh": "Acinos tiroideos (parénquima glandular)",
+      "organo_de": "Schilddrüse",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma9603",
+          "label": "Thyroid gland",
+          "query": "Thyroid gland",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D013961",
+          "label": "Thyroid Gland",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "d89f2613af998761b127c901268795462b965f462836473bf22f34f7757180d8"
+    },
+    {
+      "@id": "gh:SBS_ENDO_ESOFAGO_INF",
+      "sbs_id": "SBS_ENDO_ESOFAGO_INF",
+      "organo_gh": "Tercio inferior del esófago",
+      "organo_de": "Ösophagus (Speiseröhre), unteres Drittel",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma7131",
+          "label": "Esophagus",
+          "query": "Esophagus",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D004947",
+          "label": "Esophagus",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "078b6ea0d85471e160ed493d1d7736248ee48f63df562386f676c183958b729a"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_GANGLIOS",
+      "sbs_id": "SBS_MESO_NUE_GANGLIOS",
+      "organo_gh": "Ganglios linfáticos",
+      "organo_de": "Lymphknoten",
+      "hoja_embrionaria": "Mesodermo Nuevo",
+      "mappings": {
+        "fma": {
+          "id": "fma5034",
+          "label": "Lymph node",
+          "query": "Lymph node",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D008198",
+          "label": "Lymph Nodes",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:2",
+          "label": "Bacteria",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "94681515918af53712be38402fc67ea69647fc253190dde6aab766bc52e16adc"
+    },
+    {
+      "@id": "gh:SBS_ECTO_CORTEZA_MOTORA",
+      "sbs_id": "SBS_ECTO_CORTEZA_MOTORA",
+      "organo_gh": "Corteza motora (motricidad muscular estriada)",
+      "organo_de": "Motorische Rinde",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma224854",
+          "label": "Primary motor cortex",
+          "query": "Primary motor cortex",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D009044",
+          "label": "Motor Cortex",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "5eb94cd9a7fc9a371e9f72b4b91abad60b6f2ea5069ba731c14cba7875d72d3c"
+    },
+    {
+      "@id": "gh:SBS_ECTO_MUCOSA_BUCAL",
+      "sbs_id": "SBS_ECTO_MUCOSA_BUCAL",
+      "organo_gh": "Mucosa pavimentosa oral (encías, lengua superficial, labios)",
+      "organo_de": "Mundschleimhaut",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma59660",
+          "label": "Mucosa of mouth",
+          "query": "Mucosa of mouth",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D009061",
+          "label": "Mouth Mucosa",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "08905e67fd9efa434bf9dafd8bdea4e2d616d45c799b6ffd1b20d3994e0f5f7f"
+    },
+    {
+      "@id": "gh:SBS_ECTO_MUCOSA_NASAL",
+      "sbs_id": "SBS_ECTO_MUCOSA_NASAL",
+      "organo_gh": "Mucosa nasal (pituitaria)",
+      "organo_de": "Nasenschleimhaut",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma59684",
+          "label": "Mucosa of nose",
+          "query": "Mucosa of nose",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D009297",
+          "label": "Nasal Mucosa",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "f959b36d836e5567887564c1ff0fd2006991be24e3cf7e817330d892d9ae1375"
+    },
+    {
+      "@id": "gh:SBS_MESO_ANT_PLEURA_PERITONEO",
+      "sbs_id": "SBS_MESO_ANT_PLEURA_PERITONEO",
+      "organo_gh": "Pleura y Peritoneo",
+      "organo_de": "Pleura / Peritoneum",
+      "hoja_embrionaria": "Mesodermo Antiguo",
+      "mappings": {
+        "fma": {
+          "id": "fma9583",
+          "label": "Pleura",
+          "query": "Pleura",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D010994",
+          "label": "Pleura",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "c4095c044974f0d9ecafc46e6a79b638fa4dba5f23301d2918530c873a2db7b8"
+    },
+    {
+      "@id": "gh:SBS_ECTO_ASMA_BRONQUIAL",
+      "sbs_id": "SBS_ECTO_ASMA_BRONQUIAL",
+      "organo_gh": "Musculatura bronquial en constelación motora+sensorial",
+      "organo_de": "Bronchialasthma",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma7409",
+          "label": "Bronchus",
+          "query": "Bronchus",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D001980",
+          "label": "Bronchi",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "7415411966d6b8dc91da8883c071602f957e94a36fa941cce45a3b681c893be3"
+    },
+    {
+      "@id": "gh:SBS_ECTO_PANCREAS_ALFA",
+      "sbs_id": "SBS_ECTO_PANCREAS_ALFA",
+      "organo_gh": "Células alfa de los islotes de Langerhans (glucagón)",
+      "organo_de": "Inselzellen (Alpha / Glukagon)",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma16016",
+          "label": "Pancreatic islet",
+          "query": "Pancreatic islet",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D007515",
+          "label": "Islets of Langerhans",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "349f85afd895628749b3fe4fef19f26898f1f4fe9eeb884cb69550405efefad2"
+    },
+    {
+      "@id": "gh:SBS_ECTO_CORNEA",
+      "sbs_id": "SBS_ECTO_CORNEA",
+      "organo_gh": "Córnea ocular (epitelio pavimentoso)",
+      "organo_de": "Hornhaut (Cornea)",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma58238",
+          "label": "Cornea",
+          "query": "Cornea",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D003315",
+          "label": "Cornea",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "ec933570fac88abecbbb2ff89d87af45010243a917c005d08cfcd039bf62bf6a"
+    },
+    {
+      "@id": "gh:SBS_ECTO_CRISTALINO",
+      "sbs_id": "SBS_ECTO_CRISTALINO",
+      "organo_gh": "Cristalino ocular",
+      "organo_de": "Augenlinse",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma58241",
+          "label": "Lens",
+          "query": "Lens",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D007908",
+          "label": "Lens, Crystalline",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "ec933570fac88abecbbb2ff89d87af45010243a917c005d08cfcd039bf62bf6a"
+    },
+    {
+      "@id": "gh:SBS_ENDO_UTERO_CUERPO",
+      "sbs_id": "SBS_ENDO_UTERO_CUERPO",
+      "organo_gh": "Mucosa del cuerpo uterino (endometrio)",
+      "organo_de": "Gebärmutterschleimhaut (Endometrium)",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma17742",
+          "label": "Endometrium",
+          "query": "Endometrium",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D004717",
+          "label": "Endometrium",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": "NCBITaxon:1773",
+          "label": "Mycobacterium tuberculosis",
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "verified"
+        },
+        "ncbi_taxonomy_fungi": [
+          {
+            "id": "NCBITaxon:4751",
+            "label": "Fungi",
+            "source": "https://www.ebi.ac.uk/ols4",
+            "status": "verified"
+          }
+        ]
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f"
+    },
+    {
+      "@id": "gh:SBS_MESO_TRONCO_MIOMETRIO",
+      "sbs_id": "SBS_MESO_TRONCO_MIOMETRIO",
+      "organo_gh": "Musculatura lisa del cuerpo uterino (miometrio)",
+      "organo_de": "Gebärmuttermuskulatur",
+      "hoja_embrionaria": "Mesodermo (Mittelhirn / Musculatura lisa)",
+      "mappings": {
+        "fma": {
+          "id": "fma17743",
+          "label": "Myometrium",
+          "query": "Myometrium",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D009215",
+          "label": "Myometrium",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f"
+    },
+    {
+      "@id": "gh:SBS_ECTO_TIROIDES_DUCT",
+      "sbs_id": "SBS_ECTO_TIROIDES_DUCT",
+      "organo_gh": "Conductos excretores tiroideos (epitelio plano)",
+      "organo_de": "Schilddrüsen-Ausführungsgänge",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma9603",
+          "label": "Thyroid gland",
+          "query": "Thyroid gland",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D013961",
+          "label": "Thyroid Gland",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "d89f2613af998761b127c901268795462b965f462836473bf22f34f7757180d8"
+    },
+    {
+      "@id": "gh:SBS_ECTO_ESOFAGO_SUP",
+      "sbs_id": "SBS_ECTO_ESOFAGO_SUP",
+      "organo_gh": "Mucosa pavimentosa de 2/3 superiores del esófago",
+      "organo_de": "Obere 2/3 Speiseröhre",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma7131",
+          "label": "Esophagus",
+          "query": "Esophagus",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D004947",
+          "label": "Esophagus",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "078b6ea0d85471e160ed493d1d7736248ee48f63df562386f676c183958b729a"
+    },
+    {
+      "@id": "gh:SBS_ENDO_CONST_TRONCO",
+      "sbs_id": "SBS_ENDO_CONST_TRONCO",
+      "organo_gh": "Constelación de Tronco Cerebral (focos bilaterales en tronco)",
+      "organo_de": "Stammhirn-Konstellation",
+      "hoja_embrionaria": "Endodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma79876",
+          "label": "Brainstem",
+          "query": "Brainstem",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D001933",
+          "label": "Brain Stem",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:SBS_MESO_ANT_CONST_CEREBELO",
+      "sbs_id": "SBS_MESO_ANT_CONST_CEREBELO",
+      "organo_gh": "Constelación del Cerebelo (focos bilaterales cerebelosos)",
+      "organo_de": "Kleinhirn-Konstellation",
+      "hoja_embrionaria": "Mesodermo Antiguo",
+      "mappings": {
+        "fma": {
+          "id": "fma67944",
+          "label": "Cerebellum",
+          "query": "Cerebellum",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D002531",
+          "label": "Cerebellum",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:SBS_ECTO_CONST_TERRITORIAL",
+      "sbs_id": "SBS_ECTO_CONST_TERRITORIAL",
+      "organo_gh": "Constelaciones corticales territoriales (periinsulares bilaterales)",
+      "organo_de": "Revierbereichs-Konstellation",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma61830",
+          "label": "Cerebral cortex",
+          "query": "Cerebral cortex",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D002540",
+          "label": "Cerebral Cortex",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:SBS_ECTO_BULIMIA_CONST",
+      "sbs_id": "SBS_ECTO_BULIMIA_CONST",
+      "organo_gh": "Constelación de Bulimia (estómago/vías biliares + células alfa páncreas)",
+      "organo_de": "Bulimie-Konstellation",
+      "hoja_embrionaria": "Ectodermo",
+      "mappings": {
+        "fma": {
+          "id": "fma7148",
+          "label": "Stomach",
+          "query": "Stomach",
+          "exact_label_match": true,
+          "source": "https://www.ebi.ac.uk/ols4"
+        },
+        "mesh": {
+          "id": "D013270",
+          "label": "Stomach",
+          "source": "https://id.nlm.nih.gov/mesh"
+        },
+        "snomed_ct": {
+          "id": null,
+          "status": "pending_licensed_lookup"
+        },
+        "ncbi_taxonomy": {
+          "id": null,
+          "label": null,
+          "source": "https://www.ebi.ac.uk/ols4",
+          "status": "not_applicable"
+        },
+        "ncbi_taxonomy_fungi": []
+      },
+      "aislamiento_epistemologico": "Mapeo exclusivamente anatómico/taxonómico. La etiología bifásica (DHS/SBS) y el rol simbionte microbiano se rigen íntegramente por la Germanische Heilkunde (GH).",
+      "sha256_literal_fuente": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    }
+  ]
+}

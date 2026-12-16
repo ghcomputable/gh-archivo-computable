@@ -1,0 +1,669 @@
+# Especificación Completa para Agentes (`llms-full.txt`) — Germanische Heilkunde (GH)
+
+Total de programas SBS: 52 | Constelaciones: 12 | Total de casos graduados: 20
+
+## 1. Matriz Lógica de Programas Biológicos Especiales (SBS)
+
+### SBS_ECTO_CORONARIAS_ART — Íntima de arterias coronarias (`Herzkranzarterien`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Pérdida de territorio (`Revierverlust`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración indolora o con angina de pecho en la íntima coronaria. | CL=Recuperación del territorio o solución real. | pcl-A=Edema reparador con placa de colesterol transitoria (pseudorreestenosis). | Epicrisis=Infarto cardíaco izquierdo (arterial) entre 2 y 6 semanas post-CL. | pcl-B=Reepitelización coronaria completa si masa conflictual < 9 meses.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ensanchar la luz arterial en ca-Phase para bombear más sangre y reconquistar el territorio.
+- **Ontologías verificadas:** FMA=`fma49893` | MeSH=`D003331` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_01_CORAZON_INFARTO_Y_CORONARIAS.md` | SHA-256 literal `60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f`
+
+### SBS_ECTO_CORONARIAS_VEN — Íntima de venas coronarias y cuello uterino (`Koronarvenen`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Frustración sexual / no ser poseída (`Sexueller Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración de la íntima venosa coronaria (+ mucosa ectocervical). | CL=Realización sexual o resolución del vínculo. | pcl-A=Inflamación reparadora de la íntima venosa y mucosa cervical. | Epicrisis=Embolia pulmonar (desprendimiento de coágulos venosos coronarios) con taquipnea. | pcl-B=Restitución de la pared venosa.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ampliar la luz venosa coronaria para optimizar el retorno cardíaco en fase activa.
+- **Ontologías verificadas:** FMA=`fma12846` | MeSH=`D003331` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_01_CORAZON_INFARTO_Y_CORONARIAS.md` | SHA-256 literal `60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f`
+
+### SBS_MESO_NUE_MIOCARDIO — Miocardio estriado (`Myokard`)
+- **Hoja / Relé:** Mesodermo Nuevo / Sustancia Blanca
+- **DHS (Conflicto biológico):** Sobrecarga ('esto me supera / no puedo soportarlo') (`Überforderungskonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada cerebro-órgano por lateralidad de aplauso (Diestro: Izq=Madre/Hijo · Dcha=Pareja; Zurdo: inverso).) | Hormonas: En gónadas y tejidos mesodérmicos los quistes producen incremento hormonal al madurar en pcl-B. | TCR: Con TCR activos en pcl-A: dolores periósticos/articulares agudos y retención intensa en quistes o derrames.
+- **Curva Bifásica:** ca=Necrosis progresiva de fibras del miocardio. | CL=Descarga de la responsabilidad o superación de la sobrecarga. | pcl-A=Reconstrucción e hinchazón del músculo cardíaco. | Epicrisis=Infarto miocárdico muscular (tónico-clónico) con caída súbita de presión. | pcl-B=Miocardio más grueso y resistente que antes del DHS.
+- **4ª y 5ª Ley:** Microbios=Bacterias | Sentido (Final de pcl-B (Grupo de Lujo)): Construir un miocardio más potente al final de pcl-B para soportar futuras cargas.
+- **Ontologías verificadas:** FMA=`fma9462` | MeSH=`D009206` | NCBITaxon=`NCBITaxon:2`
+- **Trazabilidad:** `02_SBS_01_CORAZON_INFARTO_Y_CORONARIAS.md` | SHA-256 literal `60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f`
+
+### SBS_MESO_ANT_PERICARDIO — Pericardio (hoja serosa cardíaca) (`Perikard / Herzbeutel`)
+- **Hoja / Relé:** Mesodermo Antiguo / Cerebelo
+- **DHS (Conflicto biológico):** Ataque contra el corazón (`Attacke gegen das Herz`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada cerebro-órgano por lateralidad de aplauso (Diestro: Izq=Madre/Hijo · Dcha=Pareja; Zurdo: inverso).) | Hormonas: No invierte el cruce lateral base de Cerebelo (sí modula la intensidad clínica). | TCR: Con TCR activos (El Síndrome), los derrames serosos (pleura/peritoneo/pericardio) y edemas se vuelven masivos.
+- **Curva Bifásica:** ca=Proliferación de mesotelioma pericárdico plano en césped. | CL=Seguridad restaurada sobre el corazón. | pcl-A=Derrame pericárdico seroso y limpieza caseificante por Tbc. | Epicrisis=Breve pico frío sin necrosis aguda. | pcl-B=Cicatrización serosa estable.
+- **4ª y 5ª Ley:** Microbios=Micobacterias Tbc (y bacterias hilfsweise en Cerebelo) | Sentido (ca-Phase): Engrosar el escudo seroso alrededor del corazón durante ca-Phase frente al ataque.
+- **Ontologías verificadas:** FMA=`fma9869` | MeSH=`D010496` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_01_CORAZON_INFARTO_Y_CORONARIAS.md` | SHA-256 literal `60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f`
+
+### SBS_ENDO_TCR — Túbulos colectores renales (TCR) (`Nierensammelrohre`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** Refugiado, existencia, abandono ('pez fuera del agua') (`Flüchtlings- / Existenzkonflikt`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Proliferación adenoide y retención masiva de agua, urea y creatinina. | CL=Sentirse acogido en casa o a salvo con los suyos. | pcl-A=Caseificación de nódulos por micobacterias/hongos. | Epicrisis=Escalofrios breves de transición vagotónica. | pcl-B=Pinkelphase: poliuria masiva liberando todo el líquido retenido.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Ahorrar hasta la última gota de agua y proteína para sobrevivir fuera del medio propio (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma15628` | MeSH=`D007685` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_02_RINON_COLECTORES_Y_PARENQUIMA.md` | SHA-256 literal `3050629d5f70beb6ae9f3b765211f23db1ed61758582826984131868c10b0d60`
+
+### SBS_MESO_NUE_RINON_PAR — Parénquima renal (`Nierenparenchym`)
+- **Hoja / Relé:** Mesodermo Nuevo / Sustancia Blanca
+- **DHS (Conflicto biológico):** Conflicto de agua o líquido (inundación, ahogamiento, fuga) (`Wasserkonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada cerebro-órgano por lateralidad de aplauso (Diestro: Izq=Madre/Hijo · Dcha=Pareja; Zurdo: inverso).) | Hormonas: En gónadas y tejidos mesodérmicos los quistes producen incremento hormonal al madurar en pcl-B. | TCR: Con TCR activos en pcl-A: dolores periósticos/articulares agudos y retención intensa en quistes o derrames.
+- **Curva Bifásica:** ca=Necrosis del parénquima renal e hipertensión compensatoria. | CL=Superación del peligro líquido o reparación material. | pcl-A=Formación de quiste líquido renal (tumor de Wilms) que madura en 9 meses. | Epicrisis=Pico tensional breve. | pcl-B=Induración del quiste que pasa a producir orina funcionalmente.
+- **4ª y 5ª Ley:** Microbios=Bacterias | Sentido (Final de pcl-B (Grupo de Lujo)): Incrementar permanentemente el tejido filtrante renal tras superar la fase de reparación (pcl-B).
+- **Ontologías verificadas:** FMA=`fma258912` | MeSH=`D007668` | NCBITaxon=`NCBITaxon:2`
+- **Trazabilidad:** `02_SBS_02_RINON_COLECTORES_Y_PARENQUIMA.md` | SHA-256 literal `3050629d5f70beb6ae9f3b765211f23db1ed61758582826984131868c10b0d60`
+
+### SBS_ECTO_PELVIS_RENAL — Epitelio plano de pelvis renal / uréter (`Nierenbecken / Harnleiter`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** No poder delimitar internamente el territorio (`Reviermarkierungskonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración indolora o escozor leve en pelvis renal o uréter. | CL=Definición clara de los límites territoriales. | pcl-A=Inflamación mucosa con posible cólico por cierre temporal y hematuria. | Epicrisis=Cólico nefrítico en Epicrisis si hay cálculo o tapón. | pcl-B=Normalización de la luz ureteral.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ampliar el conducto urinario en ca-Phase para facilitar el marcaje territorial.
+- **Ontologías verificadas:** FMA=`fma15575` | MeSH=`D007682` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_02_RINON_COLECTORES_Y_PARENQUIMA.md` | SHA-256 literal `3050629d5f70beb6ae9f3b765211f23db1ed61758582826984131868c10b0d60`
+
+### SBS_ENDO_ALVEOLOS — Alvéolos pulmonares (`Lungenalveolen`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** Miedo a morir (Todesangst) (`Todesangst-Konflikt`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Nódulos pulmonares compactos (adenocarcinoma alveolar). | CL=Desaparición del peligro vital. | pcl-A=Caseificación tuberculosa por Tbc, sudores nocturnos y esputo con sangre/pus. | Epicrisis=Sudor frío intenso y posible hemoptisis breve. | pcl-B=Cavernas limpias cicatrizadas.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Multiplicar la superficie alveolar para absorber más oxígeno ante amenaza de muerte (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma7318` | MeSH=`D011650` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_03_PULMON_ALVEOLOS_Y_BRONQUIOS.md` | SHA-256 literal `20abed14fb09e6712117dc3e7b3547df6965d82410444c299a687cf2938ce1b5`
+
+### SBS_ECTO_BRONQUIOS — Mucosa bronquial (epitelio plano) (`Bronchialschleimhaut`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Amenaza territorial (Revierangst) o susto-miedo según sexo/hormonas (`Revierangst / Schreckangst`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración indolora de la mucosa intrabronquial. | CL=Fin de la amenaza en el territorio. | pcl-A=Edema bronquial, atelectasia transitoria y tos intensa (neumonía). | Epicrisis=Lisis en neumonía o crisis asmática si hay constelación motora+sensorial. | pcl-B=Reepitelización bronquial limpia.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ampliar el calibre bronquial ulcerando mucosa en ca-Phase para captar más aire frente al invasor.
+- **Ontologías verificadas:** FMA=`fma7409` | MeSH=`D001980` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_03_PULMON_ALVEOLOS_Y_BRONQUIOS.md` | SHA-256 literal `20abed14fb09e6712117dc3e7b3547df6965d82410444c299a687cf2938ce1b5`
+
+### SBS_ECTO_LARINGE — Mucosa laríngea y cuerdas vocales (`Kehlkopfschleimhaut`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Susto-miedo inesperado (Schreckangst) o amenaza territorial en zurdo/hormonas (`Schreckangst-Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración indolora de mucosa laríngea. | CL=Desaparición del motivo de susto. | pcl-A=Edema de cuerdas vocales, afonía y tos perruna. | Epicrisis=Lisis respiratoria o laringoespasmo breve. | pcl-B=Recuperación completa de la voz.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ensanchar la entrada laríngea para inhalar oxígeno rápidamente durante el susto (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma55097` | MeSH=`D007830` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_04_LARINGE_BRONQUIOS_Y_ASMA.md` | SHA-256 literal `7415411966d6b8dc91da8883c071602f957e94a36fa941cce45a3b681c893be3`
+
+### SBS_MESO_NUE_HUESOS — Huesos y médula ósea (`Knochen / Knochenmark`)
+- **Hoja / Relé:** Mesodermo Nuevo / Sustancia Blanca
+- **DHS (Conflicto biológico):** Desvalorización profunda de sí mismo (SWE) (`Selbstwerteinbruch (SWE)`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada cerebro-órgano por lateralidad de aplauso (Diestro: Izq=Madre/Hijo · Dcha=Pareja; Zurdo: inverso).) | Hormonas: En gónadas y tejidos mesodérmicos los quistes producen incremento hormonal al madurar en pcl-B. | TCR: Con TCR activos en pcl-A: dolores periósticos/articulares agudos y retención intensa en quistes o derrames.
+- **Curva Bifásica:** ca=Osteólisis (descalcificación indolora) y depresión hematopoyética (anemia). | CL=Recuperación real del valor o aptitud. | pcl-A=Recalcificación, tensión perióstica muy dolorosa y fase leucémica de reparación. | Epicrisis=Pico febril con escalofríos al reequilibrar la hematopoyesis. | pcl-B=Callo óseo definitivo y analítica hemática normalizada.
+- **4ª y 5ª Ley:** Microbios=Bacterias | Sentido (Final de pcl-B (Grupo de Lujo)): Reforzar la estructura esquelética al finalizar pcl-B para no volver a sufrir desvalorización.
+- **Ontologías verificadas:** FMA=`fma9608` | MeSH=`D001853` | NCBITaxon=`NCBITaxon:2`
+- **Trazabilidad:** `02_SBS_05_HUESOS_ARTICULACIONES_Y_LEUCEMIA.md` | SHA-256 literal `721e5898abcb22e8e4d94f09b944f9a5a81a91d8a908880956830fe75c805e07`
+
+### SBS_ENDO_HIGADO_PAR — Parénquima hepático (`Leberparenchym`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** Miedo a morir de hambre (escasez alimentaria o económica) (`Verhungerungsangst`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Nódulos hepáticos adenoides (solitarios o múltiples). | CL=Seguridad de sustento restablecida. | pcl-A=Caseificación tuberculosa y reabsorción de los nódulos. | Epicrisis=Escalofríos y sudor frío breve. | pcl-B=Cicatrización hepática limpia o cavernas calcificadas.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Aumentar la capacidad metabólica del hígado para aprovechar al máximo los nutrientes en ca-Phase.
+- **Ontologías verificadas:** FMA=`fma17540` | MeSH=`D008099` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_06_HIGADO_Y_VIAS_BILIARES.md` | SHA-256 literal `3d680a85c640cf3fc9b69a68e523a9fa1345cf0f44253baa2f7018b9e084d912`
+
+### SBS_ECTO_VIAS_BILIARES — Epitelio de vías biliares y vesícula (`Gallengänge`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Contrariedad / rencor territorial (Revierärger) (`Revierärger-Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración dolorosa (espasmódica) en vías biliares. | CL=Acuerdo justo o fin del agravio territorial. | pcl-A=Edema mucoso biliar, colestasis e ictericia/hepatitis. | Epicrisis=Ausencia hepática (ausencia cortical) o hipoglucemia pasajera. | pcl-B=Normalización de transaminasas y conductos.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ampliar el flujo biliar ulcerando el conducto para digerir simbólicamente la contrariedad territorial.
+- **Ontologías verificadas:** FMA=`fma9706` | MeSH=`D001652` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_06_HIGADO_Y_VIAS_BILIARES.md` | SHA-256 literal `3d680a85c640cf3fc9b69a68e523a9fa1345cf0f44253baa2f7018b9e084d912`
+
+### SBS_ENDO_ESTOMAGO — Submucosa y glándulas gástricas (curvatura mayor) (`Magenschleimhaut (große Kurvatur)`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** Bocado indigesto no digerible (contrariedad familiar/herencia) (`Unverdaulicher Brocken`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Tumor gástrico compacto en coliflor secretor de jugo ácido. | CL=Asimilación o superación del bocado conflictivo. | pcl-A=Caseificación fúngica/Tbc con halitosis y sudor nocturno. | Epicrisis=Breve espasmo frío en estómago. | pcl-B=Cicatrización de la mucosa glandular.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Producir jugo gástrico en exceso durante ca-Phase para deshacer el bocado atascado.
+- **Ontologías verificadas:** FMA=`fma14907` | MeSH=`D005753` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_07_ESTOMAGO_Y_DUODENO.md` | SHA-256 literal `5ea970e4b2fc49263f9031b2016249eb5e6eb3562ecb61f4967553d2a923e1c4`
+
+### SBS_ECTO_ESTOMAGO_MENOR — Mucosa pavimentosa gástrica (curvatura menor y bulbo duodenal) (`Kleine Magenkurvatur / Zwölffingerdarm`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Contrariedad territorial injusta (Revierärger) (`Revierärger-Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Úlcera gástrica o duodenal con dolor vivo. | CL=Cese de la contrariedad territorial. | pcl-A=Hinchazón curativa indolora con posible sangrado digestivo. | Epicrisis=Cólico gástrico intenso breve con sudor frío (hematemesis). | pcl-B=Reepitelización completa sin dolor.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Agrandar el paso gastroduodenal mediante ulceración en ca-Phase para evacuar el conflicto.
+- **Ontologías verificadas:** FMA=`fma14572` | MeSH=`D013270` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_07_ESTOMAGO_Y_DUODENO.md` | SHA-256 literal `5ea970e4b2fc49263f9031b2016249eb5e6eb3562ecb61f4967553d2a923e1c4`
+
+### SBS_ENDO_COLON — Mucosa de intestino grueso / colon (`Dickdarm`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** Marranada fea e indigesta ('porquería inmunda') (`Häßlicher unverdaulicher Ärger`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Adenocarcinoma intestinal compacto en coliflor o plano. | CL=Resolución real de la marranada sufrida. | pcl-A=Caseificación por hongos/Tbc con diarrea fétida, moco y sangre. | Epicrisis=Cólico intestinal breve con escalofríos. | pcl-B=Normalización de la pared cólica.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Segregar más jugo digestivo y lubricante para descomponer y expulsar el bocado inmundo (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma14543` | MeSH=`D003106` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_08_INTESTINO_DELGADO_Y_COLON.md` | SHA-256 literal `aa97b68756a137f55de051fd1dcbbe0c232217ac0d261fd8cc09cf3056134d0c`
+
+### SBS_ECTO_RECTO — Mucosa ectodérmica del recto (12 cm distales) (`Rektumschleimhaut`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Conflicto de identidad ('no saber cuál es mi lugar / adónde pertenezco') (`Identitätskonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración rectal totalmente indolora en fase activa. | CL=Recuperación de lugar propio y rol definido. | pcl-A=Edema inflamatorio doloroso ('hemorroides') y sangrado rojo vivo. | Epicrisis=Dolor espástico anal breve y pico frío. | pcl-B=Desinflamación y reepitelización rectal.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ensanchar la ampolla rectal en ca-Phase para facilitar el marcaje territorial mediante defecación.
+- **Ontologías verificadas:** FMA=`fma14544` | MeSH=`D012007` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_08_INTESTINO_DELGADO_Y_COLON.md` | SHA-256 literal `aa97b68756a137f55de051fd1dcbbe0c232217ac0d261fd8cc09cf3056134d0c`
+
+### SBS_ENDO_PANCREAS — Parénquima exocrino pancreático (`Bauchspeicheldrüse`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** Disputa por el bocado ('herencia, reparto injusto con familiares') (`Ärger mit Familienangehörigen / Erbstreit`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Proliferación adenoide compacta de células acinares. | CL=Resolución del reparto o disputa familiar. | pcl-A=Caseificación Tbc (o encapsulación asintomática si no hay microbios). | Epicrisis=Escalofríos nocturnos breves. | pcl-B=Caverna pancreática limpia o encapsulada.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Segregar más jugos pancreáticos en ca-Phase para digerir el bocado disputado.
+- **Ontologías verificadas:** FMA=`fma7198` | MeSH=`D010179` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_10_PANCREAS_Y_DIABETES.md` | SHA-256 literal `349f85afd895628749b3fe4fef19f26898f1f4fe9eeb884cb69550405efefad2`
+
+### SBS_ECTO_ISLOTES_BETA — Células beta de los islotes de Langerhans (corteza funcional) (`Inselzellen (Beta)`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Resistencia y asco ('defenderse de alguien repugnante') (`Sich-Sträuben-Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Reducción progresiva de secreción de insulina → hiperglucemia (diabetes). | CL=Fin de la situación que exigía resistencia. | pcl-A=Normalización gradual glucémica tras inflamación de islotes. | Epicrisis=Hipoglucemia intensa pasajera en Epicrisis (riesgo si se administra insulina extra). | pcl-B=Normoglucemia estable.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Mantener glucosa libre disponible en sangre durante ca-Phase para sostener la musculatura en resistencia.
+- **Ontologías verificadas:** FMA=`fma16016` | MeSH=`D007515` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_10_PANCREAS_Y_DIABETES.md` | SHA-256 literal `349f85afd895628749b3fe4fef19f26898f1f4fe9eeb884cb69550405efefad2`
+
+### SBS_MESO_ANT_MAMA_GLAND — Glándulas mamarias (corion invaginado) (`Brustdrüsen (Brustkrebs)`)
+- **Hoja / Relé:** Mesodermo Antiguo / Cerebelo
+- **DHS (Conflicto biológico):** Preocupación o pelea en el nido (hijo/madre vs. pareja según aplauso) (`Sorgekonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada cerebro-órgano por lateralidad de aplauso (Diestro: Izq=Madre/Hijo · Dcha=Pareja; Zurdo: inverso).) | Hormonas: No invierte el cruce lateral base de Cerebelo (sí modula la intensidad clínica). | TCR: Con TCR activos (El Síndrome), los derrames serosos (pleura/peritoneo/pericardio) y edemas se vuelven masivos.
+- **Curva Bifásica:** ca=Proliferación adenoide compacta (nódulo firme en el pecho). | CL=Tranquilidad confirmada sobre el ser querido / nido. | pcl-A=Caseificación Tbc dolorosa con inflamación, calor y secreción purulenta si abre. | Epicrisis=Pico febril frío breve. | pcl-B=Cicatrización con pequeña caverna calcificada o vacía.
+- **4ª y 5ª Ley:** Microbios=Micobacterias Tbc (y bacterias hilfsweise en Cerebelo) | Sentido (ca-Phase): Producir más leche materna en ca-Phase para nutrir y salvar a la cría o ser amado en peligro.
+- **Ontologías verificadas:** FMA=`fma286452` | MeSH=`D042361` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_11_MAMA_DUCTAL_Y_LOBULILLAR.md` | SHA-256 literal `52de170130878486d7620d6d1d9ecc5aa67ebfdcd6f2538decd058102d1f55c0`
+
+### SBS_ECTO_MAMA_DUCTAL — Epitelio plano de conductos galactóforos (`Milchgänge (Intraduktal)`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Conflicto de separación ('me arrancaron a mi hijo/pareja del pecho') (`Trennungskonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración intraductal y pérdida sensorial epidérmica ('esquema epidermis'). | CL=Reencuentro o asimilación real de la separación. | pcl-A=Edema ductal, enrojecimiento y congestión dolorosa detrás del pezón. | Epicrisis=Breve pico de ausencia y entumecimiento pasajero. | pcl-B=Descongestión ductal completa.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ampliar el diámetro ductal en ca-Phase para vaciar leche si la cría ya no mama.
+- **Ontologías verificadas:** FMA=`fma58006` | MeSH=`D001940` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_11_MAMA_DUCTAL_Y_LOBULILLAR.md` | SHA-256 literal `52de170130878486d7620d6d1d9ecc5aa67ebfdcd6f2538decd058102d1f55c0`
+
+### SBS_ECTO_EPIDERMIS — Epidermis (capa superficial cutánea) (`Epidermis / Oberhaut`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Conflicto de separación (pérdida de contacto físico deseado o no deseado) (`Trennungskonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración microscópica, piel pálida, fría, áspera, hipoestesia y amnesia breve. | CL=Recuperación del contacto o aceptación de la separación. | pcl-A=Eccema rojo, caliente, inflamado y pruriginoso (neurodermitis). | Epicrisis=Absence cortical (desconexión sensorial de segundos/minutos). | pcl-B=Piel lisa y recuperada.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Reducir sensibilidad táctil y memoria reciente en ca-Phase para atenuar el dolor de la separación.
+- **Ontologías verificadas:** FMA=`fma70596` | MeSH=`D004817` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_12_PIEL_EPIDERMIS_DERMIS_Y_MELANOMA.md` | SHA-256 literal `00d203a83b30eca5b6d1a53a1a8c4d91117e6f29e02dec3b1e5b3a69cc6ad43e`
+
+### SBS_MESO_ANT_DERMIS — Corion / dermis profunda (`Lederhaut / Corium`)
+- **Hoja / Relé:** Mesodermo Antiguo / Cerebelo
+- **DHS (Conflicto biológico):** Ataque contra la integridad o mancillamiento ('sentirse ensuciado/desfigurado') (`Verunstaltungs- / Besudelungskonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada cerebro-órgano por lateralidad de aplauso (Diestro: Izq=Madre/Hijo · Dcha=Pareja; Zurdo: inverso).) | Hormonas: No invierte el cruce lateral base de Cerebelo (sí modula la intensidad clínica). | TCR: Con TCR activos (El Síndrome), los derrames serosos (pleura/peritoneo/pericardio) y edemas se vuelven masivos.
+- **Curva Bifásica:** ca=Engrosamiento compacto protector pigmentado (melanoma/lunares elevados). | CL=Restauración de la dignidad o fin de la agresión. | pcl-A=Reblandecimiento caseificante por hongos/micobacterias Tbc. | Epicrisis=Escalofríos breves. | pcl-B=Reabsorción o cicatriz plana.
+- **4ª y 5ª Ley:** Microbios=Micobacterias Tbc (y bacterias hilfsweise en Cerebelo) | Sentido (ca-Phase): Construir un escudo/coraza dérmica más gruesa en el punto atacado o mancillado (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma70323` | MeSH=`D020405` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_12_PIEL_EPIDERMIS_DERMIS_Y_MELANOMA.md` | SHA-256 literal `00d203a83b30eca5b6d1a53a1a8c4d91117e6f29e02dec3b1e5b3a69cc6ad43e`
+
+### SBS_ECTO_RETINA — Retina visual (corteza visual) (`Netzhaut / Retina`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Miedo en la nuca (peligro invisible por detrás) (`Angst im Nacken`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Disminución local de agudeza visual en el campo retiniano afectado. | CL=Desaparición de la amenaza que acechaba detrás. | pcl-A=Edema retiniano subretiniano con descenso temporal de visión (desprendimiento si dura). | Epicrisis=Pico visual frío breve. | pcl-B=Reaplicación retiniana y recuperación visual gradual.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Fijar y filtrar percepción visual en la dirección amenazante durante el peligro activo.
+- **Ontologías verificadas:** FMA=`fma58301` | MeSH=`D012160` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_13_OJOS_RETINA_CORNEA_Y_CRISTALINO.md` | SHA-256 literal `ec933570fac88abecbbb2ff89d87af45010243a917c005d08cfcd039bf62bf6a`
+
+### SBS_ECTO_OIDO_TINNITUS — Oído interno (cóclea / corteza auditiva) (`Innenohr / Hörorgan`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Conflicto auditivo ('no puedo creer lo que oigo / esto no puede ser verdad') (`Hörkonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Zumbido, pitido o ruido constante (tinnitus) sin pérdida de tejido. | CL=Asimilación o desmentido de la noticia oída. | pcl-A=Edema del oído interno con caída auditiva súbita transitoria. | Epicrisis=Pico auditivo breve y giro hacia recuperación. | pcl-B=Recuperación progresiva de la audición.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Mantener una señal acústica interna de alerta ante un mensaje chocante inesperado (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma60909` | MeSH=`D007758` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_14_OIDO_Y_TINNITUS.md` | SHA-256 literal `de3d9e2f5fb0c957bd6e3991e3c42624f98cf570d0a18566fef9231cef4731cd`
+
+### SBS_ECTO_DIENTE_ESMALTE — Esmalte dental (`Zahnschmelz`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** No poder o no deber morder (inhibición del mordisco) (`Nicht-zubeißen-Dürfen`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Desmineralización / defecto del esmalte dental. | CL=Poder expresarse o defenderse abiertamente. | pcl-A=Remineralización lenta e indolora sin inflamación aguda. | Epicrisis=Sensación fría fugaz en el diente. | pcl-B=Esmalte estabilizado.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ablandamiento/adelgazamiento cortical en el borde de mordida durante la inhibición activa.
+- **Ontologías verificadas:** FMA=`fma55629` | MeSH=`D003743` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_15_DIENTES_ESMALTE_Y_DENTINA.md` | SHA-256 literal `c8ab52748ea8ed562138dbc3c641389d34a7fe022852e507f45c12cd30808308`
+
+### SBS_MESO_NUE_DENTINA — Dentina y hueso maxilar/alveolar (`Zahnbein (Dentin) / Kieferknochen`)
+- **Hoja / Relé:** Mesodermo Nuevo / Sustancia Blanca
+- **DHS (Conflicto biológico):** No poder morder al adversario por ser más débil (desvalorización oral) (`Nicht-zubeißen-Können`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada cerebro-órgano por lateralidad de aplauso (Diestro: Izq=Madre/Hijo · Dcha=Pareja; Zurdo: inverso).) | Hormonas: En gónadas y tejidos mesodérmicos los quistes producen incremento hormonal al madurar en pcl-B. | TCR: Con TCR activos en pcl-A: dolores periósticos/articulares agudos y retención intensa en quistes o derrames.
+- **Curva Bifásica:** ca=Osteólisis dentinaria (agujero interno asintomático). | CL=Superación de la impotencia o salida del conflicto. | pcl-A=Recalcificación y dolor dental intenso en pcl-A por expansión. | Epicrisis=Dolor agudo breve. | pcl-B=Dentina más densa que antes.
+- **4ª y 5ª Ley:** Microbios=Bacterias | Sentido (Final de pcl-B (Grupo de Lujo)): Fortalecer la mandíbula y dentina tras superar la prueba (Grupo de Lujo en pcl-B).
+- **Ontologías verificadas:** FMA=`fma0327148` | MeSH=`D003804` | NCBITaxon=`NCBITaxon:2`
+- **Trazabilidad:** `02_SBS_15_DIENTES_ESMALTE_Y_DENTINA.md` | SHA-256 literal `c8ab52748ea8ed562138dbc3c641389d34a7fe022852e507f45c12cd30808308`
+
+### SBS_ENDO_VEJIGA_SUBMUC — Submucosa vesical (trígono vesical) (`Blasensubmukosa (Trigonum)`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** Conflicto feo, sucio y marrano ('guarrada indecente') (`Häßlicher Konflikt`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Pólipo compacto adenoide en la pared vesical. | CL=Superación o cierre de la ofensa sufrida. | pcl-A=Caseificación tuberculosa con orina turbia, escozor y hematuria. | Epicrisis=Escalofríos breves de micción. | pcl-B=Normalización de la mucosa vesical.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Secretar moco en ca-Phase para facilitar la expulsión de la suciedad conflictual.
+- **Ontologías verificadas:** FMA=`fma15910` | MeSH=`D001743` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_16_VEJIGA_Y_VIAS_URINARIAS.md` | SHA-256 literal `3129e649d08a9149780a2cef1d2bcae71ce62c63c92fc1d5badd56a2bfa48ca1`
+
+### SBS_ECTO_VEJIGA_MUCOSA — Mucosa pavimentosa vesical (`Blasenschleimhaut`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** No poder delimitar el territorio (marcaje territorial) (`Reviermarkierungskonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración indolora de mucosa vesical. | CL=Restablecimiento de fronteras territoriales claras. | pcl-A=Cistitis aguda: escozor al orinar, edema y posible hematuria. | Epicrisis=Espasmo vesical doloroso breve en Epicrisis. | pcl-B=Mucosa vesical íntegra.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Aumentar la capacidad vesical en ca-Phase para disponer de más orina de marcaje territorial.
+- **Ontologías verificadas:** FMA=`fma15928` | MeSH=`D001743` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_16_VEJIGA_Y_VIAS_URINARIAS.md` | SHA-256 literal `3129e649d08a9149780a2cef1d2bcae71ce62c63c92fc1d5badd56a2bfa48ca1`
+
+### SBS_MESO_NUE_GONADA_INTER — Tejido intersticial de testículo / ovario (`Hoden- / Ovarialinterstitium`)
+- **Hoja / Relé:** Mesodermo Nuevo / Sustancia Blanca
+- **DHS (Conflicto biológico):** Pérdida grave de un ser querido o cría (o golpe bajo en testículo/ovario) (`Verlustkonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada cerebro-órgano por lateralidad de aplauso (Diestro: Izq=Madre/Hijo · Dcha=Pareja; Zurdo: inverso).) | Hormonas: En gónadas y tejidos mesodérmicos los quistes producen incremento hormonal al madurar en pcl-B. | TCR: Con TCR activos en pcl-A: dolores periósticos/articulares agudos y retención intensa en quistes o derrames.
+- **Curva Bifásica:** ca=Necrosis intersticial asintomática y caída hormonal transitoria. | CL=Aceptación del duelo o llegada de un nuevo vínculo. | pcl-A=Formación de quiste gonadal que madura durante ~9 meses incrementando estrógenos/testosterona. | Epicrisis=Pico vascular abdominal/escrotal breve. | pcl-B=Quiste solidificado productor activo de hormonas sexuales.
+- **4ª y 5ª Ley:** Microbios=Bacterias | Sentido (Final de pcl-B (Grupo de Lujo)): Compensar la pérdida multiplicando la fertilidad y atracción biológica al final de pcl-B.
+- **Ontologías verificadas:** FMA=`fma18250` | MeSH=`D006066` | NCBITaxon=`NCBITaxon:2`
+- **Trazabilidad:** `02_SBS_17_TESTICULOS_Y_OVARIOS.md` | SHA-256 literal `d2e600b9f2d6463bc17f21a2beef223bf3cd6ed5def2f12d4e0531f51fab4c3a`
+
+### SBS_ENDO_TERATOMA — Células germinales primitivas (`Keimzellen (Teratom)`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** Pérdida gravísima de un descendiente o ser cercano (`Schwerer Verlustkonflikt`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Proliferación rápida embrionaria (teratoma). | CL=Superación profunda de la pérdida. | pcl-A=Detención de crecimiento y degradación caseificante por micobacterias. | Epicrisis=Pico frío corto. | pcl-B=Cicatrización estable.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Reproducir biológicamente al individuo perdido de forma directa e inmediata (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma70567` | MeSH=`D005854` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_17_TESTICULOS_Y_OVARIOS.md` | SHA-256 literal `d2e600b9f2d6463bc17f21a2beef223bf3cd6ed5def2f12d4e0531f51fab4c3a`
+
+### SBS_ENDO_PROSTATA — Glándula prostática (`Prostata`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** Conflicto semigenital feo ('rechazo, disputa sucia con mujer / por hijos/nietos') (`Häßlicher halbgenitaler Konflikt`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Tumor prostático compacto y aumento de secreción prostática (PSA elevado). | CL=Reconciliación o cierre definitivo del conflicto. | pcl-A=Caseificación Tbc: orina turbia, mal olor y sudor nocturno. | Epicrisis=Escalofríos intensos breves. | pcl-B=Descompresión uretral y limpieza total.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Aumentar la producción de líquido seminal en ca-Phase para compensar la pérdida reproductiva.
+- **Ontologías verificadas:** FMA=`fma9600` | MeSH=`D011467` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_18_PROSTATA_Y_UTERO.md` | SHA-256 literal `bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f`
+
+### SBS_ECTO_UTERO_CUELLO — Cuello y boca del útero (ectocérvix) (`Gebärmutterhals / -mund`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Frustración sexual ('no ser poseída por el macho deseado') (`Sexueller Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración indolora en cuello uterino + venas coronarias. | CL=Encuentro sexual real o cambio de situación afectiva. | pcl-A=Edema inflamatorio, sangrado rojo vivo y vuelta de la menstruación. | Epicrisis=Pico frío breve con posible arritmia asociada (venas coronarias). | pcl-B=Reepitelización cervical normal ('Papanicolaou normalizado').
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Facilitar el paso espermático ampliando la luz cervical en ca-Phase.
+- **Ontologías verificadas:** FMA=`fma17740` | MeSH=`D002584` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_18_PROSTATA_Y_UTERO.md` | SHA-256 literal `bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f`
+
+### SBS_ENDO_TIROIDES — Acinos tiroideos (parénquima glandular) (`Schilddrüse`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** No ser suficientemente rápido para atrapar el bocado (o soltarlo) (`Konflikt des nicht-schnell-genug-Seins`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Proliferación nodular e hipertiroidismo (más tiroxina para ir más rápido). | CL=Haber atrapado o entregado el bocado a tiempo. | pcl-A=Caseificación Tbc de nódulos (quistes fríos si faltan micobacterias) y vuelta a eutiroidismo. | Epicrisis=Breve pico de taquicardia fría. | pcl-B=Función tiroidea equilibrada.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Acelerar el metabolismo del individuo mediante más hormona tiroidea para alcanzar el bocado (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma9603` | MeSH=`D013961` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_19_TIROIDES_Y_PARATIROIDES.md` | SHA-256 literal `d89f2613af998761b127c901268795462b965f462836473bf22f34f7757180d8`
+
+### SBS_ENDO_ESOFAGO_INF — Tercio inferior del esófago (`Ösophagus (Speiseröhre), unteres Drittel`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** No poder tragar un bocado ya atrapado (`den-Brocken-nicht-herunterschlucken-Könnens`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Adenocarcinoma esofágico inferior (tumor compacto). | CL=Aceptar o recuperar definitivamente lo acordado. | pcl-A=Caseificación tuberculosa con halitosis y tos productiva. | Epicrisis=Escalofríos breves. | pcl-B=Paso esofágico despejado.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Facilitar secreción glandular en el tercio inferior para digerir el bocado trabado (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma7131` | MeSH=`D004947` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_20_ESOFAGO.md` | SHA-256 literal `078b6ea0d85471e160ed493d1d7736248ee48f63df562386f676c183958b729a`
+
+### SBS_MESO_NUE_GANGLIOS — Ganglios linfáticos (`Lymphknoten`)
+- **Hoja / Relé:** Mesodermo Nuevo / Sustancia Blanca
+- **DHS (Conflicto biológico):** Desvalorización leve en la zona orgánica drenada (`Selbstwerteinbruch-Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada cerebro-órgano por lateralidad de aplauso (Diestro: Izq=Madre/Hijo · Dcha=Pareja; Zurdo: inverso).) | Hormonas: En gónadas y tejidos mesodérmicos los quistes producen incremento hormonal al madurar en pcl-B. | TCR: Con TCR activos en pcl-A: dolores periósticos/articulares agudos y retención intensa en quistes o derrames.
+- **Curva Bifásica:** ca=Necrosis microscópica ganglionar indolora. | CL=Superación de la sensación de incapacidad leve. | pcl-A=Hinchazón ganglionar limpia ('linfoma de Hodgkin' benigno curativo). | Epicrisis=Pico febril frío breve. | pcl-B=Ganglio ligeramente endurecido y más capaz.
+- **4ª y 5ª Ley:** Microbios=Bacterias | Sentido (Final de pcl-B (Grupo de Lujo)): Fortalecer la red ganglionar regional al concluir la reparación (pcl-B).
+- **Ontologías verificadas:** FMA=`fma5034` | MeSH=`D008198` | NCBITaxon=`NCBITaxon:2`
+- **Trazabilidad:** `02_SBS_21_GANGLIOS_LINFATICOS_Y_HODGKIN.md` | SHA-256 literal `94681515918af53712be38402fc67ea69647fc253190dde6aab766bc52e16adc`
+
+### SBS_ECTO_CORTEZA_MOTORA — Corteza motora (motricidad muscular estriada) (`Motorische Rinde`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Conflicto motor ('no poder escapar, seguir el paso, sujetar o defenderse') (`Motorischer Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Parálisis motora progresiva indolora del grupo muscular implicado. | CL=Recuperación de movilidad o salida del atrapamiento. | pcl-A=Edema cortical motor: empeoramiento pasajero antes de recuperar fuerza. | Epicrisis=Crisis epiléptica (sacudida tónico-clónica localizada o generalizada). | pcl-B=Recuperación progresiva de la movilidad normal.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Reflejo arcaico de inmovilización ('hacerse el muerto') cuando huir resulta imposible (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma224854` | MeSH=`D009044` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_22_SISTEMA_NERVIOSO_Y_MOTRICIDAD.md` | SHA-256 literal `5eb94cd9a7fc9a371e9f72b4b91abad60b6f2ea5069ba731c14cba7875d72d3c`
+
+### SBS_ECTO_MUCOSA_BUCAL — Mucosa pavimentosa oral (encías, lengua superficial, labios) (`Mundschleimhaut`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** No poder sacar o mantener algo en la boca / separación oral (`Oraler Trennungs- / Bissenkonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración dolorosa de la mucosa bucal (aftas en fase activa). | CL=Cese del contacto indeseado o reencuentro. | pcl-A=Inflamación, edema gingival/lingual indoloro (aftosis en reparación). | Epicrisis=Sensación fría breve en boca. | pcl-B=Mucosa oral sana.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Aumentar sensibilidad y paso en cavidad oral en ca-Phase para discriminar el contacto.
+- **Ontologías verificadas:** FMA=`fma59660` | MeSH=`D009061` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_25_BOCA_Y_FARINGE.md` | SHA-256 literal `08905e67fd9efa434bf9dafd8bdea4e2d616d45c799b6ffd1b20d3994e0f5f7f`
+
+### SBS_ECTO_MUCOSA_NASAL — Mucosa nasal (pituitaria) (`Nasenschleimhaut`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Conflicto de mal olor / algo que apesta ('no puedo oler/soportar esto') (`Stinke-Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración seca y formación de costras en fosas nasales sin moco. | CL=Fin del ambiente o amenaza percibida. | pcl-A=Rinitis aguda ('resfriado'): congestión, estornudos, mucosidad abundante. | Epicrisis=Salva de estornudos y breve pico frío. | pcl-B=Vías nasales despejadas.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ensanchar fosas nasales ulcerando mucosa en ca-Phase para olfatear mejor el peligro.
+- **Ontologías verificadas:** FMA=`fma59684` | MeSH=`D009297` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_26_NARIZ_Y_SENOS_PARANASALES.md` | SHA-256 literal `f959b36d836e5567887564c1ff0fd2006991be24e3cf7e817330d892d9ae1375`
+
+### SBS_MESO_ANT_PLEURA_PERITONEO — Pleura y Peritoneo (`Pleura / Peritoneum`)
+- **Hoja / Relé:** Mesodermo Antiguo / Cerebelo
+- **DHS (Conflicto biológico):** Ataque contra la cavidad torácica o abdominal (`Attacke gegen Brust- oder Bauchraum`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada cerebro-órgano por lateralidad de aplauso (Diestro: Izq=Madre/Hijo · Dcha=Pareja; Zurdo: inverso).) | Hormonas: No invierte el cruce lateral base de Cerebelo (sí modula la intensidad clínica). | TCR: Con TCR activos (El Síndrome), los derrames serosos (pleura/peritoneo/pericardio) y edemas se vuelven masivos.
+- **Curva Bifásica:** ca=Mesotelioma plano en césped engrosando la serosa. | CL=Cese de la amenaza o aceptación segura. | pcl-A=Derrame pleural o ascitis con limpieza caseificante por Tbc. | Epicrisis=Escalofríos breves de transición. | pcl-B=Resorción completa del derrame.
+- **4ª y 5ª Ley:** Microbios=Micobacterias Tbc (y bacterias hilfsweise en Cerebelo) | Sentido (ca-Phase): Blindar internamente tórax o abdomen frente a la agresión percibida (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma9583` | MeSH=`D010994` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_27_MESOTELIOS_PLEURA_Y_PERITONEO.md` | SHA-256 literal `c4095c044974f0d9ecafc46e6a79b638fa4dba5f23301d2918530c873a2db7b8`
+
+### SBS_ECTO_ASMA_BRONQUIAL — Musculatura bronquial en constelación motora+sensorial (`Bronchialasthma`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Constelación motora/amenaza territorial bilateral en corteza motora+sensorial (`Revierangst + motorische Konstellation`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Espasmo o hiperreactividad latente en ambos focos corticales activos. | CL=Desactivación de al menos uno de los dos focos activos. | pcl-A=Edema cortical motor en pcl-A previo a la crisis epiléptica. | Epicrisis=Crisis asmática bronquial (espiración dificultada en Epicrisis). | pcl-B=Respiración normalizada tras superar ambos conflictos.
+- **4ª y 5ª Ley:** Microbios=No aplica (constelación psíquica) | Sentido (ca-Phase): Movilizar de golpe el aire retenido al activar la respuesta de defensa cortical bilateral.
+- **Ontologías verificadas:** FMA=`fma7409` | MeSH=`D001980` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_04_LARINGE_BRONQUIOS_Y_ASMA.md` | SHA-256 literal `7415411966d6b8dc91da8883c071602f957e94a36fa941cce45a3b681c893be3`
+
+### SBS_ECTO_PANCREAS_ALFA — Células alfa de los islotes de Langerhans (glucagón) (`Inselzellen (Alpha / Glukagon)`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Miedo con asco / repugnancia ('no quiero esto, me da asco y miedo') (`Angst-Ekel-Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Disminución de secreción de glucagón → hipoglucemia (hambre de azúcar). | CL=Salida real de la situación repugnante. | pcl-A=Normalización gradual con edema insular cortical. | Epicrisis=Hiperglucemia reactiva breve en Epicrisis antes de estabilizar. | pcl-B=Estabilidad glucémica completa.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ahorrar glucógeno hepático o forzar búsqueda rápida de alimento dulce.
+- **Ontologías verificadas:** FMA=`fma16016` | MeSH=`D007515` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_10_PANCREAS_Y_DIABETES.md` | SHA-256 literal `349f85afd895628749b3fe4fef19f26898f1f4fe9eeb884cb69550405efefad2`
+
+### SBS_ECTO_CORNEA — Córnea ocular (epitelio pavimentoso) (`Hornhaut (Cornea)`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Separación visual severa ('perder de vista a alguien') (`visueller Trennungskonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración indolora o anestésica del epitelio corneal. | CL=Volver a ver a la persona o resolver la pérdida visual. | pcl-A=Edema y opacidad corneal pasajera ('queratitis curativa'). | Epicrisis=Picor agudo o escozor corneal breve. | pcl-B=Córnea transparente sin secuelas.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Atenuar temporalmente la agudeza visual superficial ante el objeto de separación (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma58238` | MeSH=`D003315` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_13_OJOS_RETINA_CORNEA_Y_CRISTALINO.md` | SHA-256 literal `ec933570fac88abecbbb2ff89d87af45010243a917c005d08cfcd039bf62bf6a`
+
+### SBS_ECTO_CRISTALINO — Cristalino ocular (`Augenlinse`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Separación visual muy grave ('perder completamente de vista') (`visueller Trennungskonflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Necrosis/ulceración de células del cristalino sin pérdida de transparencia en ca. | CL=Reencuentro visual real. | pcl-A=Opacidad curativa del cristalino (catarata en fase de reparación). | Epicrisis=Destello frío o cambio súbito breve de refracción. | pcl-B=Estabilización progresiva del cristalino.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Permitir mayor entrada luminosa o enfoque distal durante la búsqueda en ca-Phase.
+- **Ontologías verificadas:** FMA=`fma58241` | MeSH=`D007908` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_13_OJOS_RETINA_CORNEA_Y_CRISTALINO.md` | SHA-256 literal `ec933570fac88abecbbb2ff89d87af45010243a917c005d08cfcd039bf62bf6a`
+
+### SBS_ENDO_UTERO_CUERPO — Mucosa del cuerpo uterino (endometrio) (`Gebärmutterschleimhaut (Endometrium)`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** Conflicto feo semigenital o pérdida con la pareja / no implantación (`Häßlicher halbgenitaler Konflikt`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Proliferación adenoide endometrial compacta (engrosamiento focal). | CL=Cierre o superación del conflicto feo. | pcl-A=Caseificación Tbc (flujo purulento/sanguinolento fétido) o descamación menstrual. | Epicrisis=Escalofríos y contracción uterina breve. | pcl-B=Cavidad uterina limpia.
+- **4ª y 5ª Ley:** Microbios=Hongos / Micobacterias Tbc | Sentido (ca-Phase): Engrosar la mucosa receptora uterina durante ca-Phase para facilitar la nidación.
+- **Ontologías verificadas:** FMA=`fma17742` | MeSH=`D004717` | NCBITaxon=`NCBITaxon:1773`
+- **Trazabilidad:** `02_SBS_18_PROSTATA_Y_UTERO.md` | SHA-256 literal `bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f`
+
+### SBS_MESO_TRONCO_MIOMETRIO — Musculatura lisa del cuerpo uterino (miometrio) (`Gebärmuttermuskulatur`)
+- **Hoja / Relé:** Mesodermo (Mittelhirn / Musculatura lisa) / Tronco Cerebral
+- **DHS (Conflicto biológico):** Desvalorización específica ('no poder quedar embarazada') (`Selbstwerteinbruch-Konflikt des «Nicht-schwanger-seins»`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce de lateralidad de Sustancia Blanca: la musculatura lisa uterina tiene su relé en el Mesencéfalo (Mittelhirn / Tronco Cerebral) según 02_SBS_18:450-454,718.) | Hormonas: Sin inversión hemisférica territorial; crecimiento muscular focal en ca-Phase ante deseo intenso de embarazo. | TCR: Con TCR activos (El Síndrome) puede coexistir retención hídrica sistémica, sin necrosis caseificante miometrial descrita.
+- **Curva Bifásica:** ca=Proliferación y engrosamiento de la musculatura lisa uterina (= mioma) en ca-Phase, como todo órgano regido por Tronco Cerebral (02_SBS_18:722-738). | CL=Embarazo o superación del conflicto de no quedar embarazada. | pcl-A=Detención del crecimiento del mioma; los miomas son inofensivos (02_SBS_18:746). | Epicrisis=Estabilización vegetativa breve sin caseificación descrita. | pcl-B=Musculatura uterina reforzada que permanece estable sin necrosis caseificante.
+- **4ª y 5ª Ley:** Microbios=No especificado en corpus para miometrio (Mittelhirn) | Sentido (ca-Phase): Engrosar la musculatura lisa uterina en ca-Phase para posibilitar y sostener el embarazo (02_SBS_18:722-744).
+- **Ontologías verificadas:** FMA=`fma17743` | MeSH=`D009215` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_18_PROSTATA_Y_UTERO.md` | SHA-256 literal `bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f`
+
+### SBS_ECTO_TIROIDES_DUCT — Conductos excretores tiroideos (epitelio plano) (`Schilddrüsen-Ausführungsgänge`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Conflicto de impotencia ('tengo las manos atadas, hay que hacer algo y nadie hace nada') (`Ohnmächtigkeits-Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración indolora de los conductos excretores tiroideos. | CL=Sentir que se recupera capacidad de acción. | pcl-A=Quiste tiroideo eutiroideo lleno de líquido en cuello. | Epicrisis=Sensación de presión cervical fría breve. | pcl-B=Reabsorción gradual del quiste.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ampliar el calibre excretor ductal en ca-Phase para verter más tiroxina.
+- **Ontologías verificadas:** FMA=`fma9603` | MeSH=`D013961` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_19_TIROIDES_Y_PARATIROIDES.md` | SHA-256 literal `d89f2613af998761b127c901268795462b965f462836473bf22f34f7757180d8`
+
+### SBS_ECTO_ESOFAGO_SUP — Mucosa pavimentosa de 2/3 superiores del esófago (`Obere 2/3 Speiseröhre`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** No querer tragar algo impuesto a la fuerza (`Nicht-schlucken-Wollen`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Ulceración dolorosa con espasmo esofágico en ca-Phase. | CL=Rechazo efectivo o fin de la imposición. | pcl-A=Edema mucoso con disfagia temporal indolora. | Epicrisis=Espasmo doloroso breve con sudor frío. | pcl-B=Luz esofágica superior despejada.
+- **4ª y 5ª Ley:** Microbios=Sin microbios necesarios (restitución epitelial/funcional) | Sentido (ca-Phase): Ensanchar e irritar sensitivamente la entrada esofágica para expulsar lo impuesto (ca-Phase).
+- **Ontologías verificadas:** FMA=`fma7131` | MeSH=`D004947` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_20_ESOFAGO.md` | SHA-256 literal `078b6ea0d85471e160ed493d1d7736248ee48f63df562386f676c183958b729a`
+
+### SBS_ENDO_CONST_TRONCO — Constelación de Tronco Cerebral (focos bilaterales en tronco) (`Stammhirn-Konstellation`)
+- **Hoja / Relé:** Endodermo / Tronco Cerebral
+- **DHS (Conflicto biológico):** Dos conflictos arcaicos de supervivencia activos simultáneamente a ambos lados del tronco (`Doppelter Stammhirn-Konflikt`)
+- **Variables GH:** Aplica lateralidad=No (No aplica cruce Madre/Hijo vs. Pareja (Tronco Cerebral: entrada dcha. / salida izq.).) | Hormonas: Sin dependencia directa de hormonas sexuales territoriales. | TCR: Retención hídrica general o agravamiento edematoso de cavernas/abscesos si los TCR están activos.
+- **Curva Bifásica:** ca=Consternación, desorientación espacial/temporal y obnubilación protectora. | CL=Resolución secuencial de al menos uno de los conflictos del tronco. | pcl-A=Desaparición progresiva de la consternación al salir de constelación. | Epicrisis=Breve pico de lucidez agitada y sudor frío. | pcl-B=Claridad mental y orientación recuperadas.
+- **4ª y 5ª Ley:** Microbios=No aplica (constelación psíquica) | Sentido (ca-Phase): Detener al organismo en un lugar seguro ('quedarse quieto') ante dos amenazas vitales simultáneas.
+- **Ontologías verificadas:** FMA=`fma79876` | MeSH=`D001933` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_23_PSIQUISMO_Y_CONSTELACIONES.md` | SHA-256 literal `9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea`
+
+### SBS_MESO_ANT_CONST_CEREBELO — Constelación del Cerebelo (focos bilaterales cerebelosos) (`Kleinhirn-Konstellation`)
+- **Hoja / Relé:** Mesodermo Antiguo / Cerebelo
+- **DHS (Conflicto biológico):** Dos impactos de ataque o preocupación de nido en ambos hemisferios del cerebelo (`Kleinhirn-Konstellation`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada cerebro-órgano por lateralidad de aplauso (Diestro: Izq=Madre/Hijo · Dcha=Pareja; Zurdo: inverso).) | Hormonas: No invierte el cruce lateral base de Cerebelo (sí modula la intensidad clínica). | TCR: Con TCR activos (El Síndrome), los derrames serosos (pleura/peritoneo/pericardio) y edemas se vuelven masivos.
+- **Curva Bifásica:** ca='Muerte emocional' (atribución en síntesis secundarias; en 02_SBS_23:720 'Emotionaler Tod' figura en lista general sin vínculo textual explícito al Cerebelo). | CL=Solución de uno de los conflictos protegiendo la masa del otro. | pcl-A=Retorno gradual de la sensibilidad afectiva tras resolver. | Epicrisis=Pico emocional frío y breve. | pcl-B=Equilibrio afectivo restaurado.
+- **4ª y 5ª Ley:** Microbios=No aplica (constelación psíquica) | Sentido (ca-Phase): Supramundo (Übersinn): anestesiar temporalmente el dolor afectivo para seguir funcionando.
+- **Ontologías verificadas:** FMA=`fma67944` | MeSH=`D002531` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_23_PSIQUISMO_Y_CONSTELACIONES.md` | SHA-256 literal `9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea`
+
+### SBS_ECTO_CONST_TERRITORIAL — Constelaciones corticales territoriales (periinsulares bilaterales) (`Revierbereichs-Konstellation`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Dos conflictos territoriales activos en ambos lóbulos temporales (maníaco-depresiva, post-mortal, agresiva, mitomanía) (`Territoriale Konstellation`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Detención extrema del crecimiento tumoral orgánico + cambio conductual en balanza manía/depresión. | CL=Resolución cuidadosa y secuencial evitando descarga masiva simultánea tras >9 meses. | pcl-A=Edema cortical del relé resuelto con riesgo coronario en Epicrisis según masa. | Epicrisis=Infarto o embolia en el lado territorial resuelto si hubo larga duración previa. | pcl-B=Salida estable de constelación.
+- **4ª y 5ª Ley:** Microbios=No aplica (constelación psíquica) | Sentido (ca-Phase): Redistribuir la carga conflictual entre hemisferios (balanza) frenando la destrucción orgánica mortal (Übersinn).
+- **Ontologías verificadas:** FMA=`fma61830` | MeSH=`D002540` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_23_PSIQUISMO_Y_CONSTELACIONES.md` | SHA-256 literal `9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea`
+
+### SBS_ECTO_BULIMIA_CONST — Constelación de Bulimia (estómago/vías biliares + células alfa páncreas) (`Bulimie-Konstellation`)
+- **Hoja / Relé:** Ectodermo / Corteza Cerebral
+- **DHS (Conflicto biológico):** Contrariedad territorial (corteza der.) + miedo con asco (corteza izq.) (`Revierärgerkonflikt / Angst-Ekel-Konflikt`)
+- **Variables GH:** Aplica lateralidad=Sí (Cruzada en corteza sensitiva/motora; en Corteza Territorial depende además de sexo y estado hormonal.) | Hormonas: Determinante en relés territoriales: píldora anticonceptiva, menopausia, andropausia o constelación invierten hemisferio. | TCR: Con TCR activos aumenta severamente el edema cortical (mayor riesgo en Epicrisis) y exudados/derrames mucosos.
+- **Curva Bifásica:** ca=Alternancia de hambre voraz por hipoglucemia (cél. alfa) y vómito por espasmo gástrico (curva menor). | CL=Resolución de los conflictos de asco y contrariedad en el entorno. | pcl-A=Normalización gástrica y glucémica progresiva. | Epicrisis=Crisis breve hipoglucémica/gástrica. | pcl-B=Conducta alimentaria equilibrada.
+- **4ª y 5ª Ley:** Microbios=No aplica (constelación psíquica) | Sentido (ca-Phase): Obtener energía rápida ante el miedo y expulsar lo indigesto ante la contrariedad territorial.
+- **Ontologías verificadas:** FMA=`fma7148` | MeSH=`D013270` | NCBITaxon=`not_applicable`
+- **Trazabilidad:** `02_SBS_23_PSIQUISMO_Y_CONSTELACIONES.md` | SHA-256 literal `9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea`
+
+## 2. Casuística Graduada Verificable (`clinical_cases.jsonl`)
+
+### CASE_GH_TEST_01_MELANOMA_CT (`caso_parcial`)
+- **Resumen:** Paciente anónimo (1995) con melanoma amelanótico y afectación ganglionar con TAC cerebral evaluado por Dr. Hamer.
+- **Triple Correlación:** DHS=`Ataque/mancillamiento (corion) + desvalorización leve (ganglios) correlacionados por Hamer a partir del TAC.` | TAC/FH=`TAC craneal (Schädel-CT) examinado directamente por Dr. Hamer verificando sus conflictos.` | Órgano=`Corion cutáneo (melanoma amelanótico) y ganglios linfáticos`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`No consta en el extracto testimonial` | TCR=`no_consta`
+- **Fuente:** `05_DOCTRINA_09_TESTIMONIOS_Y_EXPERIENCIAS_CLINICAS.md` L78-82 | SHA-256 `e39e79dd188b81dd2c1dea99797f7f6f162ae1feeb620458c315afbe2a1ec8f4`
+
+### CASE_GH_TEST_02_KARPALTUNNEL_CT (`caso_parcial`)
+- **Resumen:** Mujer anónima con síndrome del túnel carpiano (muñeca) documentado íntegramente con TAC cerebral.
+- **Triple Correlación:** DHS=`Desvalorización motora/manual local documentada con contacto directo.` | TAC/FH=`Computertomographie des Gehirns (TAC cerebral) presente y documentada por completo.` | Órgano=`Muñeca / túnel carpiano`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`No consta en el extracto` | TCR=`no_consta`
+- **Fuente:** `05_DOCTRINA_09_TESTIMONIOS_Y_EXPERIENCIAS_CLINICAS.md` L250-254 | SHA-256 `e39e79dd188b81dd2c1dea99797f7f6f162ae1feeb620458c315afbe2a1ec8f4`
+
+### CASE_GH_TEST_03_GICHT_TCR_CT (`caso_parcial`)
+- **Resumen:** Paciente anónimo (2004) con gota en pie izquierdo ('Mutter/Kind-Fuß' en título) y conflicto simultáneo de refugiado evaluado mediante TAC; test de aplauso no explicitado en el texto.
+- **Triple Correlación:** DHS=`Desvalorización deportiva (SWE im Sport) + conflicto de refugiado (TCR) leídos por Hamer en el TAC.` | TAC/FH=`TAC cerebral revisado por Dr. Hamer identificando foco en relé de pie izquierdo y TCR.` | Órgano=`Pie izquierdo (hueso/articulación) y túbulos colectores renales`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`No consta en el extracto` | TCR=`si`
+- **Fuente:** `05_DOCTRINA_09_TESTIMONIOS_Y_EXPERIENCIAS_CLINICAS.md` L256-259 | SHA-256 `e39e79dd188b81dd2c1dea99797f7f6f162ae1feeb620458c315afbe2a1ec8f4`
+
+### CASE_GH_TEST_04_SARKOIDOSE_RAILES (`caso_parcial`)
+- **Resumen:** Paciente anónimo (2004) con diagnóstico de sarcoidosis pulmonar tras frenazo de vehículo en semáforo con recaídas semanales.
+- **Triple Correlación:** DHS=`Susto agudo de atropello en semáforo (miedo a morir / Todesangst).` | TAC/FH=`No consta imagen TAC explícita en el resumen breve.` | Órgano=`Pulmón (alvéolos)`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`No aplicable (Tronco Cerebral)` | TCR=`no_consta`
+- **Fuente:** `05_DOCTRINA_09_TESTIMONIOS_Y_EXPERIENCIAS_CLINICAS.md` L146-149 | SHA-256 `e39e79dd188b81dd2c1dea99797f7f6f162ae1feeb620458c315afbe2a1ec8f4`
+
+### CASE_GH_TEST_05_TIROIDES_BOCADO (`caso_parcial`)
+- **Resumen:** Paciente anónimo (2005) con hipotiroidismo y conflictos bilaterales de bocado tiroideo (atrapar vs. soltar a tiempo).
+- **Triple Correlación:** DHS=`Lado derecho: no conseguir bocado; lado izquierdo: no poder librarse de carta a tiempo.` | TAC/FH=`No consta imagen TAC en el extracto.` | Órgano=`Glándula tiroides`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`No consta en el extracto` | TCR=`no_consta`
+- **Fuente:** `05_DOCTRINA_09_TESTIMONIOS_Y_EXPERIENCIAS_CLINICAS.md` L140-143 | SHA-256 `e39e79dd188b81dd2c1dea99797f7f6f162ae1feeb620458c315afbe2a1ec8f4`
+
+### CASE_GH_TEST_06_LYMPHKNOTEN_DIESTRA (`caso_parcial`)
+- **Resumen:** Mujer diestra anónima (1993) con ganglios linfáticos aumentados en hombro derecho (lado pareja).
+- **Triple Correlación:** DHS=`Desvalorización leve: 'no ser buena pareja' (hombro derecho en mujer diestra).` | TAC/FH=`No consta descripción TAC en este resumen.` | Órgano=`Ganglios linfáticos del hombro derecho`
+- **Variables:** Aplauso=`diestro` | Hormonas=`No consta estado hormonal específico` | TCR=`no_consta`
+- **Fuente:** `05_DOCTRINA_09_TESTIMONIOS_Y_EXPERIENCIAS_CLINICAS.md` L286-289 | SHA-256 `e39e79dd188b81dd2c1dea99797f7f6f162ae1feeb620458c315afbe2a1ec8f4`
+
+### CASE_GH_HIST_07_OLIVIA_WILMS_TCR (`referencia_historica`)
+- **Resumen:** Caso histórico público (Olivia P., 1995–1996): quiste renal (Wilms) + gran hepatomegalia por conflicto activo de refugiado (TCR).
+- **Triple Correlación:** DHS=`Conflicto de líquido + conflicto hepático + conflicto de refugiado en los TCR durante persecución y hospitalización.` | TAC/FH=`Documentación clínico-radiológica mencionada en texto ('Röntgenaufnahmen' y anales médicos).` | Órgano=`Riñón (quiste Wilms), túbulos colectores renales e hígado`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`Infantil (prepuberal)` | TCR=`si`
+- **Fuente:** `03_HISTORIA_04_ANALES_1996_2000_VERIFICACION_TRNAVA.md` L413-425 | SHA-256 `f6420d8caac44769f408bea2b1d94cb2b616e987533f9ed4d1ebaa1429a5f1b8`
+
+### CASE_GH_HIST_08_TRNAVA_1998 (`referencia_historica`)
+- **Resumen:** Protocolo histórico de Verificación Oficial en la Universidad de Trnava (8–11 septiembre 1998): 126 criterios reproducibles por caso.
+- **Triple Correlación:** DHS=`Comprobación prospectiva y retrospectiva de 3 niveles en pacientes consecutivos.` | TAC/FH=`TAC cerebral exigido sistemáticamente para comprobar Foco de Hamer en los 126 criterios.` | Órgano=`Múltiples órganos examinados en la verificación universitaria`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`Protocolo de múltiples casos clínicos verificados` | TCR=`no_consta`
+- **Fuente:** `03_HISTORIA_04_ANALES_1996_2000_VERIFICACION_TRNAVA.md` L1025-1052 | SHA-256 `f6420d8caac44769f408bea2b1d94cb2b616e987533f9ed4d1ebaa1429a5f1b8`
+
+### CASE_GH_HIST_09_CELLER_DOK (`referencia_historica`)
+- **Resumen:** Referencia histórica a la 'Celler Dokumentation' (mayo 1994): casos urológicos y nefrológicos videodocumentados (p. ej. Fall 8, p. 290).
+- **Triple Correlación:** DHS=`Casos urológicos y nefrológicos reunidos para conferencia de verificación en Celle (Prof. Klippel).` | TAC/FH=`No consta imagen TAC detallada en estas líneas de anales.` | Órgano=`Sistema urológico y nefrológico (casos reunidos)`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`No consta en este fragmento de anales` | TCR=`no_consta`
+- **Fuente:** `03_HISTORIA_03_ANALES_1991_1995_VERIFICACIONES_Y_CASO_OLIVIA.md` L391-410 | SHA-256 `26c85a0ff585292a6fc20928c4272d5b72c5a515a4cb2b146656fb49b710e4b5`
+
+### CASE_GH_TEST_10_PROSTATA_HIJO (`caso_parcial`)
+- **Resumen:** Paciente masculino anónimo (2004) con carcinoma prostático ligado a conflicto semigenital por su hijo y comprensión de su Sentido Biológico.
+- **Triple Correlación:** DHS=`Conflicto semigenital feo relacionado con hijo (próstata).` | TAC/FH=`No consta imagen TAC en este resumen breve.` | Órgano=`Próstata`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`No consta estado hormonal` | TCR=`no_consta`
+- **Fuente:** `05_DOCTRINA_09_TESTIMONIOS_Y_EXPERIENCIAS_CLINICAS.md` L158-161 | SHA-256 `e39e79dd188b81dd2c1dea99797f7f6f162ae1feeb620458c315afbe2a1ec8f4`
+
+### CASE_GH_TEST_11_COLON_2000 (`caso_parcial`)
+- **Resumen:** Paciente anónimo (2000) con resolución documentada de carcinoma intestinal (colon) siguiendo las 5 Leyes Biológicas.
+- **Triple Correlación:** DHS=`Contrariedad fea indigesta referida al relato epistolar completo.` | TAC/FH=`No consta imagen TAC en este resumen de índice.` | Órgano=`Intestino grueso / colon`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`No aplicable (Tronco Cerebral)` | TCR=`no_consta`
+- **Fuente:** `05_DOCTRINA_09_TESTIMONIOS_Y_EXPERIENCIAS_CLINICAS.md` L164-167 | SHA-256 `e39e79dd188b81dd2c1dea99797f7f6f162ae1feeb620458c315afbe2a1ec8f4`
+
+### CASE_GH_TEST_12_TESTICULO_GATO (`caso_parcial`)
+- **Resumen:** Paciente masculino anónimo (2001) con SBS testicular intersticial tras desaparición súbita de su gato ciego en carretera ('Es traf mich der Schlag').
+- **Triple Correlación:** DHS=`Pérdida súbita y dramática (puerta abierta, gato ciego desaparecido en calle transitada).` | TAC/FH=`No consta descripción TAC en este resumen.` | Órgano=`Testículo (tejido intersticial)`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`No consta estado hormonal` | TCR=`no_consta`
+- **Fuente:** `05_DOCTRINA_09_TESTIMONIOS_Y_EXPERIENCIAS_CLINICAS.md` L262-265 | SHA-256 `e39e79dd188b81dd2c1dea99797f7f6f162ae1feeb620458c315afbe2a1ec8f4`
+
+### CASE_GH_TEST_13_CADERA_2001 (`caso_parcial`)
+- **Resumen:** Paciente anónimo (2001) con dolor de cadera tras DHS deportivo por no imponerse frente a compañeros considerados débiles.
+- **Triple Correlación:** DHS=`Desvalorización deportiva súbita al fallar en juego de tiro ('Asphaltschießen').` | TAC/FH=`No consta TAC en el resumen.` | Órgano=`Cadera (hueso/articulación)`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`No consta` | TCR=`no_consta`
+- **Fuente:** `05_DOCTRINA_09_TESTIMONIOS_Y_EXPERIENCIAS_CLINICAS.md` L268-271 | SHA-256 `e39e79dd188b81dd2c1dea99797f7f6f162ae1feeb620458c315afbe2a1ec8f4`
+
+### CASE_GH_TEST_14_RINON_AGUA_1995 (`caso_parcial`)
+- **Resumen:** Paciente anónimo (1995) con tumor/quiste renal por conflicto de agua resuelto y alta supervivencia tras pronóstico hospitalario de medio año en 1992.
+- **Triple Correlación:** DHS=`Conflicto biológico de agua/líquido concluido según evaluación del Dr. Hamer.` | TAC/FH=`Informe de médico jefe hospitalario citado; no figura descripción TAC cerebral en estas líneas.` | Órgano=`Riñón (parénquima / quiste renal)`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`No consta` | TCR=`no_consta`
+- **Fuente:** `05_DOCTRINA_09_TESTIMONIOS_Y_EXPERIENCIAS_CLINICAS.md` L280-283 | SHA-256 `e39e79dd188b81dd2c1dea99797f7f6f162ae1feeb620458c315afbe2a1ec8f4`
+
+### CASE_GH_FULL_15_DUCTAL_24A_DIESTRA (`evidencia_triple_completa`)
+- **Resumen:** Paciente diestra de 55 años con proceso ulceroso intraductal (escirro ca-Phase) de 24 años por separación de madre + periostio costal occipital.
+- **Triple Correlación:** DHS=`Separación de su madre en 1968 (asilo y fallecimiento; visitas semanales a la tumba como raíl manteniendo ca-Phase).` | TAC/FH=`TAC cerebral verificando HH derecho (madre/hija), HH corteza sensorial izquierda y HH occipital de periostio.` | Órgano=`Conductos galactóforos bilaterales (escirro intraductal) y nervios del periostio costal`
+- **Variables:** Aplauso=`diestro` | Hormonas=`55 años (postmenopáusica / madre también percibida como pareja en izquierda)` | TCR=`no`
+- **Fuente:** `01_CANCER_MAMA_ES_P08.md` L53-77 | SHA-256 `c2d20e1437e787b76c8e2149abf2a17438d20abd0795115ed55818ed90a8e3d1`
+
+### CASE_GH_FULL_16_MEZCLA_LACTANCIA_DIESTRA (`evidencia_triple_completa`)
+- **Resumen:** Mujer diestra de 36 años lactando a bebé de 3 meses: glándula mamaria izq. Tbc + conductos (Historia de Mecki) + ovario izq.
+- **Triple Correlación:** DHS=`Al 2.º mes de embarazo el padre adoptivo amenazó a los hijos mayores con que la madre no querría verlos tras nacer el bebé.` | TAC/FH=`TC cerebral mostrando HH de caverna en cerebelo derecho, HH paramediano derecho en pcl y HH activo ovario izquierdo.` | Órgano=`Glándula mamaria izquierda, conductos galactóforos izquierdos y ovario izquierdo`
+- **Variables:** Aplauso=`diestro` | Hormonas=`Embarazo (suspensión últimos 2/3) y lactancia activa postparto (3 meses)` | TCR=`no`
+- **Fuente:** `01_CANCER_MAMA_ES_P08.md` L89-109 | SHA-256 `c2d20e1437e787b76c8e2149abf2a17438d20abd0795115ed55818ed90a8e3d1`
+
+### CASE_GH_FULL_17_MULTIPLE_TCR_DIESTRA (`evidencia_triple_completa`)
+- **Resumen:** Paciente diestra de 69 años (seguimiento hasta 2006) con mama izq., dermis melanoma, hígado, TCR (anuria 300ml), esternón + derrame pleural y parálisis/Parkinsonismo.
+- **Triple Correlación:** DHS=`Ingreso de un hijo adulto en el Opus Dei (miedo a perderlo, hambruna económica, existencia, desvalorización esternal).` | TAC/FH=`Imágenes TAC cerebrales y torácicas detalladas en láminas de p. 203–204 (dermis, costillas esternal/paraesternal, derrame pleural).` | Órgano=`Glándula mamaria izq., dermis corion (3 melanomas), hígado, TCR, costillas/esternón, pleura y mano izq.`
+- **Variables:** Aplauso=`diestro` | Hormonas=`69 años (postmenopáusica)` | TCR=`si`
+- **Fuente:** `01_CANCER_MAMA_ES_P08.md` L111-135 | SHA-256 `c2d20e1437e787b76c8e2149abf2a17438d20abd0795115ed55818ed90a8e3d1`
+
+### CASE_GH_FULL_18_FILA_MAMAS_75A_DIESTRA (`evidencia_triple_completa`)
+- **Resumen:** Paciente diestra de 75 años (dic. 2008–nov. 2009): carcinoma bilateral de fila mamaria (esposo dcha. en Tbc vs. hijo izq. activo), atelectasia bronquial bilateral, bazo, cadera y TCR.
+- **Triple Correlación:** DHS=`Finales dic. 2008: muerte del esposo (fila mamaria dcha. + territorio) y quiebra despidiendo a su hijo Martín de 51 años (fila mamaria izq. + TCR).` | TAC/FH=`TC de abdomen/tórax en nov. 2009 verificando lado derecho caseificado Tbc y atelectasias bronquiales + TC cerebrales previas.` | Órgano=`Fila de mamas bilateral, bronquios, bazo, ovarios (antecedente), cadera izq. y TCR`
+- **Variables:** Aplauso=`diestro` | Hormonas=`75 años postmenopáusica (reacciona simultáneamente en forma masculina bronquial y femenina mamaria)` | TCR=`si`
+- **Fuente:** `01_CANCER_MAMA_ES_P10.md` L46-82 | SHA-256 `8229dbe5b2052c0c21198d4c4f40c15e5cbcfa4d0a62858733c1c1a3d60423f0`
+
+### CASE_GH_FULL_19_ZURDA_46A_CAVERNAS (`evidencia_triple_completa`)
+- **Resumen:** Paciente zurda de 46 años con cáncer mamario bilateral (misma hija percibida mitad niña/mitad compañera), cavernas pulmonares Tbc y atelectasia bronquial en RM cerebral.
+- **Triple Correlación:** DHS=`Conflictos repetidos con su hija mayor (mama derecha = hija en zurda; mama izquierda = compañera en zurda) + miedo a morir (pulmón) + susto/territorio (bronquios).` | TAC/FH=`Resonancia magnética (RM) cerebral verificando simultáneamente HH mama dcha., HH dorsal tronco Tbc pulmonar y HH relé bronquial.` | Órgano=`Glándulas mamarias bilaterales, alvéolos pulmonares (cavernas), bronquios y vértebra lumbar L1`
+- **Variables:** Aplauso=`zurdo` | Hormonas=`46 años (con quimioterapia y radioterapia previas induciendo reacción masculina bronquial)` | TCR=`no_consta`
+- **Fuente:** `01_CANCER_MAMA_ES_P10.md` L104-130 | SHA-256 `8229dbe5b2052c0c21198d4c4f40c15e5cbcfa4d0a62858733c1c1a3d60423f0`
+
+### CASE_GH_FULL_20_PEDIATRICO_CONST_STOP (`evidencia_triple_completa`)
+- **Resumen:** Niño de 8 años (seguido hasta los 13) con detención de maduración (Ausreifungshemmung), ausencias epilépticas, voces y epilepsia motora tras película de terror.
+- **Triple Correlación:** DHS=`A los 8 años vio escondido tras el sofá una película de terror sobre secuestro nocturno por la puerta trasera de la cama.` | TAC/FH=`TAC cerebrales (Hirn-CT-Bildern) confirmando múltiples Focos de Hamer en constelación cortical.` | Órgano=`Corteza cerebral bilateral (motora, sensorial, auditiva y visual)`
+- **Variables:** Aplauso=`no_consta` | Hormonas=`Prepuberal (8–13 años; detención madurativa por constelación bilateral cortical)` | TCR=`no_consta`
+- **Fuente:** `02_SBS_23_PSIQUISMO_Y_CONSTELACIONES.md` L661-697 | SHA-256 `9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea`
+
+## 3. Constelaciones Cerebrales Combinatorias (`constellation_edges.json`)
+
+### CONST_GH_01_TRONCO_CONSTERNACION — Constelación de Tronco Cerebral (Consternación / Desorientación)
+- **Nivel / Tipo:** Tronco Cerebral (Endodermo) (`combinatoria_inter_sbs`)
+- **Par SBS:** `SBS_ENDO_TCR` <-> `SBS_ENDO_ALVEOLOS` | Fase: `ca_simultanea_bihemisferica`
+- **Activación y Balanza:** Al menos 2 conflictos arcaicos de supervivencia activos simultáneamente en lados opuestos del Tronco. | Detiene parcialmente la progresión conflictual en consternación; riesgo edematoso grave si uno resuelve manteniendo TCR activo.
+- **Psiquismo y Sentido:** Consterniertheit (consternación, perplejidad, desorientación espacial/temporal, bloqueo quieto). | Übersinn: Inmovilizar al individuo en un punto seguro ('quedarse quieto') frente a amenazas vitales simultáneas de huida/asfixia/hambre.
+
+### CONST_GH_02_CEREBELO_MUERTE_EMOCIONAL — Constelación del Cerebelo ('Muerte Emocional' / Emotionaler Tod)
+- **Nivel / Tipo:** Cerebelo (Mesodermo Antiguo) (`combinatoria_inter_sbs`)
+- **Par SBS:** `SBS_MESO_ANT_DERMIS` <-> `SBS_MESO_ANT_MAMA_GLAND` | Fase: `ca_simultanea_bihemisferica`
+- **Activación y Balanza:** Dos conflictos activos de ataque contra integridad o preocupación/pelea en el nido en ambos lados del Cerebelo. | Aplana la respuesta afectiva mientras ambos focos sigan activos en el Cerebelo.
+- **Psiquismo y Sentido:** Emotionaler Tod (figura en la lista de 02_SBS_23:720; su vínculo textual específico al Cerebelo no consta literalmente en 02_SBS_23, aunque existe constelación de Cerebelo en otras fuentes del corpus). | Übersinn: No documentado explícitamente para Cerebelo en 02_SBS_23 (sí en síntesis secundarias).
+
+### CONST_GH_03_MEDULA_MEGALOMANIA — Constelación de Sustancia Blanca (Megalomanía / Größenwahn)
+- **Nivel / Tipo:** Sustancia Blanca Cerebral (Mesodermo Nuevo) (`combinatoria_inter_sbs`)
+- **Par SBS:** `SBS_MESO_NUE_HUESOS` <-> `SBS_MESO_NUE_GONADA_INTER` | Fase: `ca_simultanea_bihemisferica`
+- **Activación y Balanza:** Dos o más desvalorizaciones (SWE) o pérdidas activas en hemisferios opuestos de Sustancia Blanca. | Desplaza el estado psíquico hacia sobrevaloración compensatoria mientras ambos focos están activos.
+- **Psiquismo y Sentido:** Megalomanie (sentimiento exagerado de capacidad o invulnerabilidad compensatoria). | Übersinn: Compensar psíquicamente una doble desvalorización profunda para seguir actuando sin colapso.
+
+### CONST_GH_04_TERRITORIAL_MANIACO_DEPRESIVA — Constelación Esquizofrénica Territorial (Balanza Maníaco-Depresiva)
+- **Nivel / Tipo:** Corteza Territorial (Lóbulos Temporales Periinsulares) (`combinatoria_inter_sbs`)
+- **Par SBS:** `SBS_ECTO_CORONARIAS_ART` <-> `SBS_ECTO_CORONARIAS_VEN` | Fase: `ca_simultanea_bihemisferica`
+- **Activación y Balanza:** Un foco activo en zona territorial derecha y un segundo foco activo en zona territorial izquierda (incluye cierre hormonal). | Regla de la Balanza (Regel der Waage): domina manía si pesa más el foco izquierdo, o depresión si pesa más el derecho; frena acumulación mortal orgánica mientras ambos sigan activos.
+- **Psiquismo y Sentido:** Alternancia o fijación maníaco-depresiva ('Hemisphären-Patt'); cuidado crítico al resolver un foco si la masa previa > 9 meses. | Übersinn: Detener la progresión ulcerosa orgánica potencialmente mortal mediante bloqueo bihemisférico ('Hemisphären-Patt').
+
+### CONST_GH_05_TERRITORIAL_POST_MORTAL — Constelación Post-Mortal (Pensamiento Obsesivo sobre la Propia Muerte)
+- **Nivel / Tipo:** Corteza Territorial (Lóbulos Temporales) (`combinatoria_inter_sbs`)
+- **Par SBS:** `SBS_ECTO_CORONARIAS_VEN` <-> `SBS_ECTO_CORONARIAS_ART` | Fase: `ca_simultanea_bihemisferica`
+- **Activación y Balanza:** Constelación territorial activa con acentuación en hemisferio izquierdo o adición de tercer conflicto territorial en lado izquierdo. | Depresión acompañada de miedo pánico/maníaco y pensamiento obsesivo post-mortal.
+- **Psiquismo y Sentido:** Postmortales Zwangsdenken (verse en el ataúd, pensar obsesivamente en qué pasará con la familia tras morir; base de ideación suicida si se agrava). | Übersinn: Alerta extrema de supervivencia y proyección del clan ante doble pérdida/frustración territorial.
+
+### CONST_GH_06_TERRITORIAL_AGRESIVA_BIOMANIACA — Constelación Agresiva-Biomaníaca
+- **Nivel / Tipo:** Corteza Territorial Digestiva / Rectal-Biliar (`combinatoria_inter_sbs`)
+- **Par SBS:** `SBS_ECTO_VIAS_BILIARES` <-> `SBS_ECTO_RECTO` | Fase: `ca_simultanea_bihemisferica`
+- **Activación y Balanza:** Conflicto activo de contrariedad territorial (der.) + conflicto de identidad (izq.) con acentuación maníaca izquierda. | Mayor carga izquierda inclina la balanza hacia impulsividad agresiva biomaníaca.
+- **Psiquismo y Sentido:** Irritabilidad agresiva súbita o descarga violenta (Strafdelikts-Disposition descrita en 02_SBS_23). | Übersinn: Movilizar agresividad extrema para defender o reconquistar territorio e identidad disputados.
+
+### CONST_GH_07_ASMA_BRONQUIAL — Constelación de Asma Bronquial (Motora + Sensorial Territorial)
+- **Nivel / Tipo:** Corteza Motora + Corteza Territorial Bronquial (`combinatoria_inter_sbs`)
+- **Par SBS:** `SBS_ECTO_BRONQUIOS` <-> `SBS_ECTO_CORTEZA_MOTORA` | Fase: `ca_o_epicrisis_en_al_menos_uno`
+- **Activación y Balanza:** Amenaza territorial (hemisferio derecho) combinada con foco cortical activo en hemisferio izquierdo (p. ej. susto-miedo motor/laríngeo), estando al menos uno en Epicrisis o ambos activos. | Crisis espiratoria prolongada durante la fase epileptoide mientras persiste la constelación cortical.
+- **Psiquismo y Sentido:** Sobresalto respiratorio con espiración dificultada (Asma bronquial). | Übersinn: Coordinar espasmo bronquial y alerta cortical ante amenaza simultánea en dos frentes.
+
+### CONST_GH_08_ASMA_LARINGEO — Constelación de Asma Laríngeo
+- **Nivel / Tipo:** Corteza Laríngea + Corteza Territorial Derecha (`combinatoria_inter_sbs`)
+- **Par SBS:** `SBS_ECTO_LARINGE` <-> `SBS_ECTO_BRONQUIOS` | Fase: `ca_o_epicrisis_en_al_menos_uno`
+- **Activación y Balanza:** Susto-miedo activo o en Epicrisis en hemisferio izquierdo combinado con foco cortical activo en hemisferio derecho. | Produce dificultad inspiratoria (jadeo laríngeo) en la fase epileptoide.
+- **Psiquismo y Sentido:** Disnea inspiratoria súbita (asma laríngeo). | Übersinn: Modular de golpe la entrada de aire ante doble amenaza territorial/susto.
+
+### CONST_GH_09_BULIMIA — Constelación de Bulimia (Hipoglucemia + Úlcera Gástrica)
+- **Nivel / Tipo:** Corteza Territorial Derecha + Corteza Endocrina Izquierda (`combinatoria_inter_sbs`)
+- **Par SBS:** `SBS_ECTO_ESTOMAGO_MENOR` <-> `SBS_ECTO_PANCREAS_ALFA` | Fase: `ca_simultanea_bihemisferica`
+- **Activación y Balanza:** Combinación activa simultánea de conflicto de contrariedad territorial (úlcera gástrica) y miedo con asco (hipoglucemia por glucagón). | Forma simultáneamente una constelación esquizofrénica cortical de balanza alimentaria.
+- **Psiquismo y Sentido:** Atracones por hipoglucemia seguidos de vómito reflejo por espasmo gástrico (Bulimie). | Übersinn: Compensar de inmediato la baja glucosa y expulsar el estímulo territorial indigesto.
+
+### CONST_GH_10_AUDICION_STIMMENHOEREN — Constelación Auditiva (Escuchar Voces / Stimmenhören)
+- **Nivel / Tipo:** Corteza Auditiva Bilateral (`bilateral_mismo_sbs`)
+- **Par SBS:** `SBS_ECTO_OIDO_TINNITUS` <-> `SBS_ECTO_OIDO_TINNITUS` | Fase: `ca_simultanea_bihemisferica`
+- **Activación y Balanza:** Dos conflictos auditivos activos simultáneamente ('no puedo creer lo que oigo' por ambos oídos/fuentes). | En constelación cortical auditiva se manifiesta percepción interna de voces (Stimmenhören).
+- **Psiquismo y Sentido:** Escuchar voces o diálogos internos ligados a los raíles acústicos de ambos DHS. | Übersinn: Mantener vigilancia acústica interna constante sobre ambas fuentes sonoras amenazantes.
+
+### CONST_GH_11_VISUAL_PERSECUCION_RETINA — Constelación Visual de Retina (Manía Persecutoria / Verfolgungswahn)
+- **Nivel / Tipo:** Corteza Visual / Retina Bilateral (`bilateral_mismo_sbs`)
+- **Par SBS:** `SBS_ECTO_RETINA` <-> `SBS_ECTO_RETINA` | Fase: `ca_simultanea_bihemisferica`
+- **Activación y Balanza:** Dos conflictos activos de 'miedo en la nuca' (Angst im Nacken) en ambos hemisferios. | Frena pérdida visual progresiva y desencadena hipervigilancia de peligro invisible por detrás.
+- **Psiquismo y Sentido:** Verfolgungswahn (sensación de ser acechado o vigilado por la espalda). | Übersinn: Maximizar la alerta defensiva frente a múltiples peligros ocultos tras la espalda.
+
+### CONST_GH_12_STOP_MADURACION — Constelación Cortical Territorial de Detención de Maduración (Ausreifungshemmung / Reifestop)
+- **Nivel / Tipo:** Corteza Territorial Bilateral (Revierbereich — Infancia / Adolescencia) (`combinatoria_inter_sbs`)
+- **Par SBS:** `SBS_ECTO_CORONARIAS_ART` <-> `SBS_ECTO_LARINGE` | Fase: `ca_simultanea_bihemisferica`
+- **Activación y Balanza:** Dos SBS corticales del área territorial (Revierbereich) activos simultáneamente en hemisferios opuestos antes de completar la maduración. | La edad madurativa queda detenida en la edad del 2º DHS mientras persista la constelación (aplica a Revierbereiche y también a Verfolgungswahn/áreas frontales según 02_SBS_23:624-636); el 3er conflicto (Rösselsprung) y la salida requieren considerar la Regla de la Balanza y posible curación pendiente (Hängende Heilung).
+- **Psiquismo y Sentido:** Inmadurez cronológica detenida (Ausreifungshemmung / Reifestop). | Übersinn: Pausar el desarrollo madurativo mientras persiste la doble conflictividad territorial hasta lograr la conflictolisis segura.

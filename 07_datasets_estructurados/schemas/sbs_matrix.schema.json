@@ -1,0 +1,403 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gh-corpus.local/schemas/sbs_matrix.schema.json",
+  "title": "Matriz Lógica Computable de Programas Biológicos Especiales (SBS) — Germanische Heilkunde (GH)",
+  "description": "Contrato estructural estricto para los SBS extraídos de 02_corpus_hamer_reestructurado/ garantizando ortodoxia en las 5 Leyes Biológicas y trazabilidad SHA-256.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "sbs_id",
+    "denominacion_paradigma",
+    "hoja_embrionaria",
+    "centro_cerebral",
+    "organo_tejido",
+    "dhs_conflicto_biologico",
+    "reglas_variables_gh",
+    "curva_bifasica",
+    "microbios_cuarta_ley",
+    "sentido_biologico_quinta_ley",
+    "trazabilidad_fuente"
+  ],
+  "properties": {
+    "sbs_id": {
+      "type": "string",
+      "pattern": "^SBS_(ENDO|MESO_ANT|MESO_NUE|MESO_TRONCO|ECTO)_[A-Z0-9_]+$"
+    },
+    "denominacion_paradigma": {
+      "type": "string",
+      "const": "Germanische Heilkunde (GH)"
+    },
+    "hoja_embrionaria": {
+      "type": "string",
+      "enum": [
+        "Endodermo",
+        "Mesodermo Antiguo",
+        "Mesodermo Nuevo",
+        "Mesodermo (Mittelhirn / Musculatura lisa)",
+        "Ectodermo"
+      ]
+    },
+    "centro_cerebral": {
+      "type": "string",
+      "enum": [
+        "Tronco Cerebral",
+        "Cerebelo",
+        "Sustancia Blanca",
+        "Corteza Cerebral"
+      ]
+    },
+    "organo_tejido": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nombre_gh",
+        "nombre_anatomico_es",
+        "nombre_de",
+        "grupo_organico_monografia"
+      ],
+      "properties": {
+        "nombre_gh": {
+          "type": "string",
+          "minLength": 2
+        },
+        "nombre_anatomico_es": {
+          "type": "string",
+          "minLength": 2
+        },
+        "nombre_de": {
+          "type": "string",
+          "minLength": 2
+        },
+        "grupo_organico_monografia": {
+          "type": "string",
+          "minLength": 2
+        },
+        "codigo_ontologia_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "verification_status"
+          ],
+          "properties": {
+            "snomed_ct": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "fma_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "mesh_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "verification_status": {
+              "type": "string",
+              "enum": [
+                "verified",
+                "partial",
+                "pending_lookup",
+                "not_applicable"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dhs_conflicto_biologico": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nombre_gh_es",
+        "nombre_gh_de",
+        "tipo_conflicto",
+        "railes_schienen_tipicos"
+      ],
+      "properties": {
+        "nombre_gh_es": {
+          "type": "string",
+          "minLength": 3
+        },
+        "nombre_gh_de": {
+          "type": "string",
+          "minLength": 2
+        },
+        "tipo_conflicto": {
+          "type": "string",
+          "minLength": 3
+        },
+        "railes_schienen_tipicos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "reglas_variables_gh": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lateralidad_aplica",
+        "bifurcacion_lateralidad",
+        "estado_hormonal_regla",
+        "sindrome_tcr_efecto",
+        "constelacion_cerebral"
+      ],
+      "properties": {
+        "lateralidad_aplica": {
+          "type": "boolean"
+        },
+        "bifurcacion_lateralidad": {
+          "type": "string",
+          "minLength": 5
+        },
+        "estado_hormonal_regla": {
+          "type": "string",
+          "minLength": 5
+        },
+        "sindrome_tcr_efecto": {
+          "type": "string",
+          "minLength": 5
+        },
+        "constelacion_cerebral": {
+          "type": "string",
+          "minLength": 3
+        }
+      }
+    },
+    "curva_bifasica": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fase_ca_simpaticotonia",
+        "conflictolisis_cl",
+        "fase_pcl_a_vagotonia",
+        "epicrisis",
+        "fase_pcl_b_vagotonia"
+      ],
+      "properties": {
+        "fase_ca_simpaticotonia": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "manifestacion_organica",
+            "foco_hamer_tac",
+            "clinica_tipica"
+          ],
+          "properties": {
+            "manifestacion_organica": {
+              "type": "string",
+              "minLength": 3
+            },
+            "foco_hamer_tac": {
+              "type": "string",
+              "minLength": 3
+            },
+            "clinica_tipica": {
+              "type": "string",
+              "minLength": 3
+            }
+          }
+        },
+        "conflictolisis_cl": {
+          "type": "string",
+          "minLength": 3
+        },
+        "fase_pcl_a_vagotonia": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "manifestacion_organica",
+            "foco_hamer_tac",
+            "riesgo_sindrome_tcr"
+          ],
+          "properties": {
+            "manifestacion_organica": {
+              "type": "string",
+              "minLength": 3
+            },
+            "foco_hamer_tac": {
+              "type": "string",
+              "minLength": 3
+            },
+            "riesgo_sindrome_tcr": {
+              "type": "string",
+              "minLength": 3
+            }
+          }
+        },
+        "epicrisis": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "manifestacion_organica",
+            "pico_simpaticotonico"
+          ],
+          "properties": {
+            "manifestacion_organica": {
+              "type": "string",
+              "minLength": 3
+            },
+            "pico_simpaticotonico": {
+              "type": "string",
+              "minLength": 3
+            }
+          }
+        },
+        "fase_pcl_b_vagotonia": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "manifestacion_organica"
+          ],
+          "properties": {
+            "manifestacion_organica": {
+              "type": "string",
+              "minLength": 3
+            },
+            "grupo_de_lujo": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "microbios_cuarta_ley": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "clase_microorganismo",
+        "rol_biologico",
+        "ncbi_taxon_ref"
+      ],
+      "properties": {
+        "clase_microorganismo": {
+          "type": "string",
+          "enum": [
+            "Hongos / Micobacterias Tbc",
+            "Micobacterias Tbc (y bacterias hilfsweise en Cerebelo)",
+            "Bacterias",
+            "Sin microbios necesarios (restitución epitelial/funcional)",
+            "No especificado en corpus para miometrio (Mittelhirn)",
+            "No aplica (constelación psíquica)"
+          ]
+        },
+        "rol_biologico": {
+          "type": "string",
+          "minLength": 5
+        },
+        "ncbi_taxon_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "taxon_id",
+            "verification_status"
+          ],
+          "properties": {
+            "taxon_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "verification_status": {
+              "type": "string",
+              "enum": [
+                "verified",
+                "partial",
+                "pending_lookup",
+                "not_applicable"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "sentido_biologico_quinta_ley": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fase_ocurrencia",
+        "descripcion"
+      ],
+      "properties": {
+        "fase_ocurrencia": {
+          "type": "string",
+          "enum": [
+            "ca-Phase",
+            "Final de pcl-B (Grupo de Lujo)",
+            "Ambos / Adaptativo"
+          ]
+        },
+        "descripcion": {
+          "type": "string",
+          "minLength": 5
+        }
+      }
+    },
+    "trazabilidad_fuente": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "archivo_id",
+        "archivo_origen",
+        "sha256_literal",
+        "fuentes_originales_ids"
+      ],
+      "properties": {
+        "archivo_id": {
+          "type": "string",
+          "minLength": 3
+        },
+        "archivo_origen": {
+          "type": "string",
+          "minLength": 3
+        },
+        "sha256_literal": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "fuentes_originales_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "procedencia_facetas": {
+          "type": "string",
+          "minLength": 5
+        },
+        "provenance_terminologica": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "organo_de",
+            "dhs_de",
+            "dhs_es"
+          ],
+          "properties": {
+            "organo_de": {
+              "type": "object"
+            },
+            "dhs_de": {
+              "type": "object"
+            },
+            "dhs_es": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,100 @@
+id: https://gh-corpus.local/schema/gh_schema
+name: germanische_heilkunde_computable_schema
+title: Esquema Maestro LinkML — Germanische Heilkunde (GH)
+version: 1.2.0
+license: https://creativecommons.org/licenses/by/4.0/
+prefixes:
+  gh: https://gh-corpus.local/vocab#
+  linkml: https://w3id.org/linkml/
+  skos: http://www.w3.org/2004/02/skos/core#
+  FMA: http://purl.obolibrary.org/obo/FMA_
+  MESH: http://id.nlm.nih.gov/mesh/
+  NCBITaxon: http://purl.obolibrary.org/obo/NCBITaxon_
+default_prefix: gh
+imports:
+- linkml:types
+enums:
+  HojaEmbrionariaEnum:
+    permissible_values:
+      Endodermo:
+        description: Tronco Cerebral; proliferación en ca-Phase, caseificación Tbc
+          en pcl.
+      Mesodermo Antiguo:
+        description: Cerebelo; protección adenoide en ca-Phase, cruce lateralidad.
+      Mesodermo Nuevo:
+        description: Sustancia Blanca; necrosis/osteólisis en ca-Phase, Grupo de Lujo
+          en pcl-B.
+      Mesodermo (Mittelhirn / Musculatura lisa):
+        description: Mesencéfalo (Tronco Cerebral); crecimiento muscular liso (p.
+          ej. mioma) en ca-Phase, sin cruce lateral.
+      Ectodermo:
+        description: Corteza Cerebral; ulceración/alteración funcional en ca-Phase,
+          hormonas/territorio.
+  NivelCompletitudCasoEnum:
+    permissible_values:
+      evidencia_triple_completa:
+        description: DHS + cronología + TAC/FH localizado + órgano/histología verificados.
+      caso_parcial:
+        description: Relato o resumen clínico con faltantes de cronología completa
+          o TAC detallado.
+      referencia_historica:
+        description: Registro documental de verificaciones o anales históricos.
+classes:
+  SBSProgram:
+    class_uri: gh:SBSProgram
+    description: Programa Biológico Especial con Sentido (5 Leyes Biológicas GH).
+    attributes:
+      sbs_id:
+        identifier: true
+        range: string
+        required: true
+      denominacion_paradigma:
+        range: string
+        required: true
+        equals_string: Germanische Heilkunde (GH)
+      hoja_embrionaria:
+        range: HojaEmbrionariaEnum
+        required: true
+      centro_cerebral:
+        range: string
+        required: true
+      grupo_de_lujo_opcional:
+        range: string
+        required: false
+        description: 'Flexibilizado para v1.2: obligatorio semánticamente solo en
+          Mesodermo Nuevo.'
+      sha256_literal:
+        range: string
+        required: true
+        pattern: ^[a-f0-9]{64}$
+  ConstellationEdge:
+    class_uri: gh:ConstellationEdge
+    description: Arista combinatoria de constelación cerebral bihemisférica.
+    attributes:
+      constellation_id:
+        identifier: true
+        range: string
+        required: true
+      sbs_id_a:
+        range: SBSProgram
+        required: true
+      sbs_id_b:
+        range: SBSProgram
+        required: true
+      sentido_biologico_ubersinn:
+        range: string
+        required: true
+  ClinicalCase:
+    class_uri: gh:ClinicalCase
+    description: Caso clínico o referencia histórica anonimizada y graduada.
+    attributes:
+      case_id:
+        identifier: true
+        range: string
+        required: true
+      nivel_completitud:
+        range: NivelCompletitudCasoEnum
+        required: true
+      anonimizado:
+        range: boolean
+        required: true

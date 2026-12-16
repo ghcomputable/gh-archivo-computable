@@ -1,0 +1,327 @@
+{
+  "@context": {
+    "@language": "es",
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/",
+    "conformsTo": "dct:conformsTo",
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "field": "cr:field",
+    "source": "cr:source",
+    "fileObject": "cr:fileObject",
+    "extract": "cr:extract",
+    "column": "cr:column"
+  },
+  "@type": "Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "inLanguage": [
+    "es",
+    "de",
+    "en"
+  ],
+  "name": "Germanische-Heilkunde-GH-Computable-Corpus",
+  "description": "Dataset estructurado determinista de Programas Biológicos Especiales (SBS), constelaciones cerebrales, puente ontológico SSSOM y casuística graduada de la Germanische Heilkunde (GH).",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "version": "1.1.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "sbs_matrix_parquet",
+      "name": "sbs_matrix.parquet",
+      "contentUrl": "sbs_matrix.parquet",
+      "encodingFormat": "application/x-parquet",
+      "sha256": "402b5ee28b0f3d8123578ae7f7cc717b95db754eb1ffe4285e6ea644f1dc64e1"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "sbs_matrix_json",
+      "name": "sbs_matrix.json",
+      "contentUrl": "sbs_matrix.json",
+      "encodingFormat": "application/json",
+      "sha256": "bf19cc40c6340c2a7de048d9635a5bafbc5111b9e145a0fceb691a3ba6811ba9"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "constellation_edges_parquet",
+      "name": "constellation_edges.parquet",
+      "contentUrl": "constellation_edges.parquet",
+      "encodingFormat": "application/x-parquet",
+      "sha256": "f07ad3a5140de61d8929d30a60e1257250181dbc45536c03bd8dd1942fb030e8"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "constellation_edges_json",
+      "name": "constellation_edges.json",
+      "contentUrl": "constellation_edges.json",
+      "encodingFormat": "application/json",
+      "sha256": "edd0983eac01dd16cc813843d83a8c801ef4cd291e331594e9e27b4b5637b730"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "ontology_bridge_jsonld",
+      "name": "ontology_bridge.jsonld",
+      "contentUrl": "ontology_bridge.jsonld",
+      "encodingFormat": "application/ld+json",
+      "sha256": "52da425a9208fc55294613e973301544d9229a054ab94748dfe6cdda2c7a6ad2"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "gh_ontology_mappings_sssom",
+      "name": "gh_ontology_mappings.sssom.tsv",
+      "contentUrl": "gh_ontology_mappings.sssom.tsv",
+      "encodingFormat": "text/tab-separated-values",
+      "sha256": "a4524b080caaadb9673114a71a411389243838781b167321c4c0a8e66bb00a78"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "sbs_knowledge_graph_jsonld",
+      "name": "sbs_knowledge_graph.jsonld",
+      "contentUrl": "sbs_knowledge_graph.jsonld",
+      "encodingFormat": "application/ld+json",
+      "sha256": "bf9477f10c4072d13b33abf78377e3c3b323b2f13cdfed84ff564e773ad80681"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "clinical_cases_jsonl",
+      "name": "clinical_cases.jsonl",
+      "contentUrl": "clinical_cases.jsonl",
+      "encodingFormat": "application/x-ndjson",
+      "sha256": "3642d38c004c6801f7ee6eee8affc411d7606a8e0eecb76644423fd39abaf6fc"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "clinical_cases_parquet",
+      "name": "clinical_cases.parquet",
+      "contentUrl": "clinical_cases.parquet",
+      "encodingFormat": "application/x-parquet",
+      "sha256": "5ab19efed322e07d72b6d055566c123dc4a2dcc6e138a5522d2a2cadb4602ac7"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "gh_terminology_skos_jsonld",
+      "name": "gh_terminology_skos.jsonld",
+      "contentUrl": "gh_terminology_skos.jsonld",
+      "encodingFormat": "application/ld+json",
+      "sha256": "7ce513caa6bb83119cdfccf456ac89c99f0b7df8b6a67f33a4b66496f90d9d67"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "dataset_card_readme",
+      "name": "README.md",
+      "contentUrl": "README.md",
+      "encodingFormat": "text/markdown",
+      "sha256": "e10e21078d6e221d89f3070eb4b98c556029f37d61906fc49def9f9097f03e77"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "tabla_cientifica_coverage_json",
+      "name": "tabla_cientifica_coverage.json",
+      "contentUrl": "tabla_cientifica_coverage.json",
+      "encodingFormat": "application/json",
+      "sha256": "a5d92a31cc2cb3ad173ac565d3b3e30439612cda35b0e18aa846156efcd7056e"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "sbs_programs",
+      "name": "sbs_programs",
+      "description": "52 programas SBS por hoja embrionaria y relé cerebral.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "name": "sbs_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sbs_matrix_parquet"
+            },
+            "extract": {
+              "column": "sbs_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "hoja_embrionaria",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sbs_matrix_parquet"
+            },
+            "extract": {
+              "column": "hoja_embrionaria"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "centro_cerebral",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sbs_matrix_parquet"
+            },
+            "extract": {
+              "column": "centro_cerebral"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "organo_gh",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sbs_matrix_parquet"
+            },
+            "extract": {
+              "column": "organo_gh"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "conflicto_es",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sbs_matrix_parquet"
+            },
+            "extract": {
+              "column": "conflicto_es"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "lateralidad_aplica",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "sbs_matrix_parquet"
+            },
+            "extract": {
+              "column": "lateralidad_aplica"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "fma_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sbs_matrix_parquet"
+            },
+            "extract": {
+              "column": "fma_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "mesh_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sbs_matrix_parquet"
+            },
+            "extract": {
+              "column": "mesh_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "ncbi_taxon_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sbs_matrix_parquet"
+            },
+            "extract": {
+              "column": "ncbi_taxon_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "sha256_literal",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sbs_matrix_parquet"
+            },
+            "extract": {
+              "column": "sha256_literal"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "clinical_cases",
+      "name": "clinical_cases",
+      "description": "20 registros de casuística clínica graduada por completitud y anonimizada.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "name": "case_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "clinical_cases_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.case_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "nivel_completitud",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "clinical_cases_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.nivel_completitud"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "sujeto_resumen",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "clinical_cases_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.sujeto_resumen"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "sha256_literal",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "clinical_cases_jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.trazabilidad_fuente.sha256_literal"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

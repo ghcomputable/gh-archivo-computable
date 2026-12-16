@@ -1,0 +1,45 @@
+LICENCIAMIENTO DUAL DEL REPOSITORIO — PROYECTO GERMANISCHE HEILKUNDE (GH)
+
+Copyright (c) 2026 Proyecto de Computabilidad Germanische Heilkunde (GH)
+
+1. DATOS DERIVADOS Y DOCUMENTACIÓN (`07_datasets_estructurados/`, `08_publicacion_agentes/`, `README.md`):
+   Publicados bajo Creative Commons Attribution 4.0 International (CC BY 4.0)
+   (https://creativecommons.org/licenses/by/4.0/legalcode), cubriendo ÚNICAMENTE:
+   - La estructura tabular/grafo, esquemas (LinkML, JSON Schema, JSON-LD, SSSOM, Croissant, IPLD, RO-Crate),
+   - Los vocabularios SKOS trilingües y las anotaciones analíticas estructuradas.
+
+2. CÓDIGO FUENTE (`scripts_computabilidad/` y `08_publicacion_agentes/mcp_server_gh.py`):
+   Publicado bajo la Licencia MIT (texto íntegro):
+
+   MIT License
+
+   Copyright (c) 2026 Proyecto de Computabilidad Germanische Heilkunde (GH)
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+3. EXCLUSIONES EXPRESAS DE DERECHOS DE AUTOR (NO CUBIERTAS POR CC BY 4.0 NI MIT):
+   - Las obras íntegras del Dr. med. Mag. theol. Ryke Geerd Hamer en `01_fuentes_originales_backup/`,
+     `02_corpus_hamer_reestructurado/` y `06_corpus_limpio_multilingue/`, así como `00_INDICE_GENERAL_HAMER.md`,
+     conservan íntegramente los derechos de propiedad intelectual de sus autores y editoriales (Amici di Dirk)
+     y NO forman parte de la distribución abierta.
+   - Las 20 citas breves verbatim (`cita_breve`, ~985 palabras en total) incluidas en `07_datasets_estructurados/clinical_cases.jsonl`
+     se incorporan exclusivamente con fines de trazabilidad científica y derecho de cita documental; conservan
+     el copyright del texto original y NO se ceden bajo CC BY 4.0 (la licencia CC BY 4.0 aplica solo a la estructura
+     y anotación analítica del registro).
+   - Las carpetas `04_proyectos_ludicos/` y `05_juego_oca_trivial_5lb/` quedan fuera del alcance de esta licencia abierta.

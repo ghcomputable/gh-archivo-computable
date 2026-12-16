@@ -1,0 +1,1741 @@
+{
+  "@context": {
+    "gh": "https://gh-corpus.local/vocab#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "paradigma": "Germanische Heilkunde (GH)",
+  "languages": [
+    "de",
+    "en",
+    "es"
+  ],
+  "resumen": {
+    "core_concepts": 17,
+    "sbs_aligned": 52,
+    "constellations_aligned": 12
+  },
+  "@graph": [
+    {
+      "@id": "gh:ConceptScheme",
+      "@type": "skos:ConceptScheme",
+      "dcterms:title": {
+        "de": "Germanische Heilkunde — Kanonisches Vokabular",
+        "es": "Germanische Heilkunde (GH) — Vocabulario Canónico Multilingüe",
+        "en": "Germanische Heilkunde (GH) — Canonical Multilingual Vocabulary"
+      },
+      "dcterms:license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@id": "gh:HamerHerd",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Hamerscher Herd",
+        "es": "Foco de Hamer",
+        "en": "Hamer Focus"
+      },
+      "skos:altLabel": {
+        "de": [
+          "HH",
+          "Hamer'scher Herd"
+        ],
+        "es": [
+          "FH",
+          "Foco Hamer"
+        ],
+        "en": [
+          "HH",
+          "HF",
+          "Target Ring Configuration"
+        ]
+      },
+      "skos:definition": {
+        "es": "Configuración en anillos concéntricos (ca) o edema perifocal/glía (pcl) visible en TAC craneal."
+      }
+    },
+    {
+      "@id": "gh:DHS",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Dirk Hamer Syndrom",
+        "es": "Síndrome de Dirk Hamer",
+        "en": "Dirk Hamer Syndrome"
+      },
+      "skos:altLabel": {
+        "de": [
+          "DHS",
+          "Biologischer Konflikt"
+        ],
+        "es": [
+          "DHS",
+          "Choque biológico",
+          "Conflicto biológico"
+        ],
+        "en": [
+          "DHS",
+          "Biological Conflict Shock"
+        ]
+      },
+      "skos:definition": {
+        "es": "Choque biológico inesperado, dramático y vivido en aislamiento que dispara un SBS simultáneamente en Psique, Cerebro y Órgano."
+      }
+    },
+    {
+      "@id": "gh:SBS",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Sinnvolles Biologisches Sonderprogramm",
+        "es": "Programa Biológico Especial con Sentido",
+        "en": "Meaningful Special Biological Program"
+      },
+      "skos:altLabel": {
+        "de": [
+          "SBS"
+        ],
+        "es": [
+          "SBS"
+        ],
+        "en": [
+          "SBS"
+        ]
+      },
+      "skos:definition": {
+        "es": "Programa bifásico ontogenéticamente determinado (5 Leyes Biológicas de la GH)."
+      }
+    },
+    {
+      "@id": "gh:Conflictolysis",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Konfliktlösung",
+        "es": "Conflictólisis",
+        "en": "Conflict Resolution"
+      },
+      "skos:altLabel": {
+        "de": [
+          "CL",
+          "Conflictolyse"
+        ],
+        "es": [
+          "CL"
+        ],
+        "en": [
+          "CL"
+        ]
+      },
+      "skos:definition": {
+        "es": "Solución biológica real del DHS que marca el paso de ca-Phase a pcl-Phase."
+      }
+    },
+    {
+      "@id": "gh:CaPhase",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "konflikt-aktive Phase",
+        "es": "Fase de conflicto activo (simpaticotonía)",
+        "en": "Conflict-Active Phase (Sympathicotonia)"
+      },
+      "skos:altLabel": {
+        "de": [
+          "ca-Phase",
+          "Sympathikotonie"
+        ],
+        "es": [
+          "ca-Phase",
+          "fase fría"
+        ],
+        "en": [
+          "ca-Phase",
+          "cold phase"
+        ]
+      },
+      "skos:definition": {
+        "es": "Primera fase del SBS: pensamiento compulsivo, vasoconstricción periférica, HH en anillos nítidos y alteración tisular inicial."
+      },
+      "gh:epistemicScope": "GH-only"
+    },
+    {
+      "@id": "gh:PclAPhase",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "pcl-Phase A (exsudative Heilungsphase)",
+        "es": "Fase pcl-A (vagotonía exudativa)",
+        "en": "pcl-A Phase (Exudative Healing Phase)"
+      },
+      "skos:altLabel": {
+        "de": [
+          "pcl-A",
+          "Heilungsphase A"
+        ],
+        "es": [
+          "pcl-A"
+        ],
+        "en": [
+          "pcl-A"
+        ]
+      },
+      "skos:definition": {
+        "es": "Inicio de la vagotonía tras la CL: edema cerebral y orgánico, fiebre y actuación simbionte microbiana."
+      },
+      "gh:epistemicScope": "GH-only"
+    },
+    {
+      "@id": "gh:Epicrisis",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Epikrise / epileptoide Krise",
+        "es": "Epicrisis / Crisis epileptoide",
+        "en": "Epicrisis / Epileptoid Crisis"
+      },
+      "skos:altLabel": {
+        "de": [
+          "Epileptische Krise"
+        ],
+        "es": [
+          "Crisis epiléptica / epileptoide"
+        ],
+        "en": [
+          "Epileptic / Epileptoid Crisis"
+        ]
+      },
+      "skos:definition": {
+        "es": "Pico simpaticotónico en el punto más profundo de la vagotonía que expulsa el edema cerebral y revierte hacia pcl-B."
+      },
+      "gh:epistemicScope": "GH-only"
+    },
+    {
+      "@id": "gh:PclBPhase",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "pcl-Phase B (Restitutionsphase)",
+        "es": "Fase pcl-B (cicatrización / restitución)",
+        "en": "pcl-B Phase (Restitution / Scarring Phase)"
+      },
+      "skos:altLabel": {
+        "de": [
+          "pcl-B",
+          "Vernarbungsphase"
+        ],
+        "es": [
+          "pcl-B"
+        ],
+        "en": [
+          "pcl-B"
+        ]
+      },
+      "skos:definition": {
+        "es": "Fase diurética posterior a la Epicrisis hasta la normalización vegetativa y cicatrización glial."
+      },
+      "gh:epistemicScope": "GH-only"
+    },
+    {
+      "@id": "gh:BiologicalSense",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Biologischer Sinn",
+        "es": "Sentido Biológico (5ª Ley)",
+        "en": "Biological Sense (5th Biological Law)"
+      },
+      "skos:altLabel": {
+        "de": [
+          "5. Biologisches Naturgesetz"
+        ],
+        "es": [
+          "Quinta Ley Biológica"
+        ],
+        "en": [
+          "Fifth Biological Law"
+        ]
+      },
+      "skos:definition": {
+        "es": "Utilidad adaptativa evolutiva de cada SBS (en ca-Phase en Tronco/Cerebelo/Corteza y al final de pcl-B en Sustancia Blanca)."
+      }
+    },
+    {
+      "@id": "gh:TheSyndrome",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Das Syndrom (Nierensammelrohre)",
+        "es": "El Síndrome (Túbulos Colectores Renales)",
+        "en": "The Syndrome (Kidney Collecting Tubules)"
+      },
+      "skos:altLabel": {
+        "de": [
+          "TCR",
+          "Syndrom"
+        ],
+        "es": [
+          "TCR",
+          "Síndrome TCR"
+        ],
+        "en": [
+          "KCT Syndrome",
+          "The Syndrome"
+        ]
+      },
+      "skos:definition": {
+        "es": "Coincidencia de TCR en ca-Phase con la fase pcl de otro SBS: retención hídrica aguda y agravamiento edematoso."
+      }
+    },
+    {
+      "@id": "gh:LateralHandedness",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Biologische Händigkeit (Klatschtest)",
+        "es": "Lateralidad biológica (test del aplauso)",
+        "en": "Biological Handedness (Clap Test)"
+      },
+      "skos:altLabel": {
+        "de": [
+          "Rechtshändigkeit / Linkshändigkeit"
+        ],
+        "es": [
+          "Diestro / Zurdo por aplauso"
+        ],
+        "en": [
+          "Right- / Left-handedness"
+        ]
+      },
+      "skos:definition": {
+        "es": "Determina la correlación cruzada hemisferio-órgano y madre/hijo vs pareja en Cerebelo, Sustancia Blanca y Corteza."
+      }
+    },
+    {
+      "@id": "gh:Constellation",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Schizophrene Konstellation",
+        "es": "Constelación cerebral / esquizofrénica",
+        "en": "Brain / Schizophrenic Constellation"
+      },
+      "skos:altLabel": {
+        "de": [
+          "Konstellation"
+        ],
+        "es": [
+          "Constelación bihemisférica"
+        ],
+        "en": [
+          "Bihemispheric Constellation"
+        ]
+      },
+      "skos:definition": {
+        "es": "Presencia simultánea de dos o más Focos de Hamer activos en hemisferios opuestos del mismo nivel cerebral."
+      }
+    },
+    {
+      "@id": "gh:Track",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Schiene",
+        "es": "Raíl / Pista conflictual",
+        "en": "Track"
+      },
+      "skos:altLabel": {
+        "de": [
+          "Schienen"
+        ],
+        "es": [
+          "Raíles",
+          "Alergias"
+        ],
+        "en": [
+          "Tracks",
+          "Allergy tracks"
+        ]
+      },
+      "skos:definition": {
+        "es": "Estímulo sensorial memorizado en el segundo del DHS cuya reexposición reactiva el SBS o precipita recidivas."
+      }
+    },
+    {
+      "@id": "gh:Brainstem",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Stammhirn",
+        "es": "Tronco Cerebral",
+        "en": "Brainstem"
+      },
+      "skos:altLabel": {
+        "de": [
+          "Althirn (Stammhirn)"
+        ],
+        "es": [
+          "Endodermo / Tronco"
+        ],
+        "en": [
+          "Endoderm Relay"
+        ]
+      },
+      "skos:definition": {
+        "es": "Relés arcaicos de Endodermo (y mesencéfalo para musculatura lisa); proliferación celular en ca-Phase."
+      }
+    },
+    {
+      "@id": "gh:Cerebellum",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Kleinhirn",
+        "es": "Cerebelo",
+        "en": "Cerebellum"
+      },
+      "skos:altLabel": {
+        "de": [
+          "Althirn (Kleinhirn)"
+        ],
+        "es": [
+          "Mesodermo Antiguo"
+        ],
+        "en": [
+          "Old Mesoderm Relay"
+        ]
+      },
+      "skos:definition": {
+        "es": "Relés de Mesodermo Antiguo (protección/nido); proliferación adenoide en ca-Phase y cruce lateral."
+      }
+    },
+    {
+      "@id": "gh:CerebralMedulla",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Großhirnmarklager",
+        "es": "Sustancia Blanca Cerebral",
+        "en": "Cerebral Medulla"
+      },
+      "skos:altLabel": {
+        "de": [
+          "Marklager"
+        ],
+        "es": [
+          "Mesodermo Nuevo"
+        ],
+        "en": [
+          "New Mesoderm Relay"
+        ]
+      },
+      "skos:definition": {
+        "es": "Relés de Mesodermo Nuevo (desvalorización); necrosis en ca-Phase y Grupo de Lujo en pcl-B."
+      }
+    },
+    {
+      "@id": "gh:CerebralCortex",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Großhirnrinde (Cortex)",
+        "es": "Corteza Cerebral",
+        "en": "Cerebral Cortex"
+      },
+      "skos:altLabel": {
+        "de": [
+          "Cortex",
+          "Revierbereich"
+        ],
+        "es": [
+          "Ectodermo"
+        ],
+        "en": [
+          "Ectoderm Relay",
+          "Territorial Area"
+        ]
+      },
+      "skos:definition": {
+        "es": "Relés de Ectodermo (separación/territorio); ulceración o alteración funcional en ca-Phase."
+      }
+    },
+    {
+      "@id": "gh:SBS_ECTO_CORONARIAS_ART",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Herzkranzarterien",
+        "es": "Íntima de arterias coronarias",
+        "en": "Coronary artery intima"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Revierverlust",
+        "es": "Pérdida de territorio",
+        "en": "Territorial loss conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f"
+    },
+    {
+      "@id": "gh:SBS_ECTO_CORONARIAS_VEN",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Koronarvenen",
+        "es": "Íntima de venas coronarias y cuello uterino",
+        "en": "Coronary vein intima and ectocervix"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Sexueller Konflikt",
+        "es": "Frustración sexual / no ser poseída",
+        "en": "Sexual conflict (Sexueller Konflikt)"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_MIOCARDIO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Myokard",
+        "es": "Miocardio estriado",
+        "en": "Myocardium (striated heart muscle)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Überforderungskonflikt",
+        "es": "Sobrecarga ('esto me supera / no puedo soportarlo')",
+        "en": "Overwhelm conflict ('I cannot cope with it')"
+      },
+      "gh:germLayer": "Mesodermo Nuevo",
+      "gh:brainRelay": "Sustancia Blanca",
+      "gh:sourceSha256": "60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f"
+    },
+    {
+      "@id": "gh:SBS_MESO_ANT_PERICARDIO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Perikard / Herzbeutel",
+        "es": "Pericardio (hoja serosa cardíaca)",
+        "en": "Pericardium"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Attacke gegen das Herz",
+        "es": "Ataque contra el corazón",
+        "en": "Attack against the heart conflict"
+      },
+      "gh:germLayer": "Mesodermo Antiguo",
+      "gh:brainRelay": "Cerebelo",
+      "gh:sourceSha256": "60bb4e8b7d01a6c671802df5e8c6ab8023deb7d2097c6f0eaaccb47b5078697f"
+    },
+    {
+      "@id": "gh:SBS_ENDO_TCR",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Nierensammelrohre",
+        "es": "Túbulos colectores renales (TCR)",
+        "en": "Kidney collecting tubules (KCT)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Flüchtlings- / Existenzkonflikt",
+        "es": "Refugiado, existencia, abandono ('pez fuera del agua')",
+        "en": "Refugee / abandonment / existence conflict"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "3050629d5f70beb6ae9f3b765211f23db1ed61758582826984131868c10b0d60"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_RINON_PAR",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Nierenparenchym",
+        "es": "Parénquima renal",
+        "en": "Renal parenchyma"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Wasserkonflikt",
+        "es": "Conflicto de agua o líquido (inundación, ahogamiento, fuga)",
+        "en": "Water or fluid conflict"
+      },
+      "gh:germLayer": "Mesodermo Nuevo",
+      "gh:brainRelay": "Sustancia Blanca",
+      "gh:sourceSha256": "3050629d5f70beb6ae9f3b765211f23db1ed61758582826984131868c10b0d60"
+    },
+    {
+      "@id": "gh:SBS_ECTO_PELVIS_RENAL",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Nierenbecken / Harnleiter",
+        "es": "Epitelio plano de pelvis renal / uréter",
+        "en": "Renal pelvis and ureter"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Reviermarkierungskonflikt",
+        "es": "No poder delimitar internamente el territorio",
+        "en": "Territorial marking conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "3050629d5f70beb6ae9f3b765211f23db1ed61758582826984131868c10b0d60"
+    },
+    {
+      "@id": "gh:SBS_ENDO_ALVEOLOS",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Lungenalveolen",
+        "es": "Alvéolos pulmonares",
+        "en": "Pulmonary alveoli"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Todesangst-Konflikt",
+        "es": "Miedo a morir (Todesangst)",
+        "en": "Death-fright conflict"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "20abed14fb09e6712117dc3e7b3547df6965d82410444c299a687cf2938ce1b5"
+    },
+    {
+      "@id": "gh:SBS_ECTO_BRONQUIOS",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Bronchialschleimhaut",
+        "es": "Mucosa bronquial (epitelio plano)",
+        "en": "Bronchial squamous mucosa"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Revierangst / Schreckangst",
+        "es": "Amenaza territorial (Revierangst) o susto-miedo según sexo/hormonas",
+        "en": "Territorial fear or scare-fright conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "20abed14fb09e6712117dc3e7b3547df6965d82410444c299a687cf2938ce1b5"
+    },
+    {
+      "@id": "gh:SBS_ECTO_LARINGE",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Kehlkopfschleimhaut",
+        "es": "Mucosa laríngea y cuerdas vocales",
+        "en": "Laryngeal squamous mucosa"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Schreckangst-Konflikt",
+        "es": "Susto-miedo inesperado (Schreckangst) o amenaza territorial en zurdo/hormonas",
+        "en": "Scare-fright conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "7415411966d6b8dc91da8883c071602f957e94a36fa941cce45a3b681c893be3"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_HUESOS",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Knochen / Knochenmark",
+        "es": "Huesos y médula ósea",
+        "en": "Bones and joints"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Selbstwerteinbruch (SWE)",
+        "es": "Desvalorización profunda de sí mismo (SWE)",
+        "en": "Severe self-devaluation conflict"
+      },
+      "gh:germLayer": "Mesodermo Nuevo",
+      "gh:brainRelay": "Sustancia Blanca",
+      "gh:sourceSha256": "721e5898abcb22e8e4d94f09b944f9a5a81a91d8a908880956830fe75c805e07"
+    },
+    {
+      "@id": "gh:SBS_ENDO_HIGADO_PAR",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Leberparenchym",
+        "es": "Parénquima hepático",
+        "en": "Liver parenchyma"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Verhungerungsangst",
+        "es": "Miedo a morir de hambre (escasez alimentaria o económica)",
+        "en": "Starvation fear conflict"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "3d680a85c640cf3fc9b69a68e523a9fa1345cf0f44253baa2f7018b9e084d912"
+    },
+    {
+      "@id": "gh:SBS_ECTO_VIAS_BILIARES",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Gallengänge",
+        "es": "Epitelio de vías biliares y vesícula",
+        "en": "Bile ducts (squamous mucosa)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Revierärger-Konflikt",
+        "es": "Contrariedad / rencor territorial (Revierärger)",
+        "en": "Territorial anger conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "3d680a85c640cf3fc9b69a68e523a9fa1345cf0f44253baa2f7018b9e084d912"
+    },
+    {
+      "@id": "gh:SBS_ENDO_ESTOMAGO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Magenschleimhaut (große Kurvatur)",
+        "es": "Submucosa y glándulas gástricas (curvatura mayor)",
+        "en": "Gastric submucosa and glands (greater curvature)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Unverdaulicher Brocken",
+        "es": "Bocado indigesto no digerible (contrariedad familiar/herencia)",
+        "en": "Indigestible morsel conflict"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "5ea970e4b2fc49263f9031b2016249eb5e6eb3562ecb61f4967553d2a923e1c4"
+    },
+    {
+      "@id": "gh:SBS_ECTO_ESTOMAGO_MENOR",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Kleine Magenkurvatur / Zwölffingerdarm",
+        "es": "Mucosa pavimentosa gástrica (curvatura menor y bulbo duodenal)",
+        "en": "Stomach lesser curvature and duodenum"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Revierärger-Konflikt",
+        "es": "Contrariedad territorial injusta (Revierärger)",
+        "en": "Territorial anger conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "5ea970e4b2fc49263f9031b2016249eb5e6eb3562ecb61f4967553d2a923e1c4"
+    },
+    {
+      "@id": "gh:SBS_ENDO_COLON",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Dickdarm",
+        "es": "Mucosa de intestino grueso / colon",
+        "en": "Colon and cecum"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Häßlicher unverdaulicher Ärger",
+        "es": "Marranada fea e indigesta ('porquería inmunda')",
+        "en": "Ugly indigestible anger/morsel conflict"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "aa97b68756a137f55de051fd1dcbbe0c232217ac0d261fd8cc09cf3056134d0c"
+    },
+    {
+      "@id": "gh:SBS_ECTO_RECTO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Rektumschleimhaut",
+        "es": "Mucosa ectodérmica del recto (12 cm distales)",
+        "en": "Rectal squamous mucosa"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Identitätskonflikt",
+        "es": "Conflicto de identidad ('no saber cuál es mi lugar / adónde pertenezco')",
+        "en": "Identity conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "aa97b68756a137f55de051fd1dcbbe0c232217ac0d261fd8cc09cf3056134d0c"
+    },
+    {
+      "@id": "gh:SBS_ENDO_PANCREAS",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Bauchspeicheldrüse",
+        "es": "Parénquima exocrino pancreático",
+        "en": "Exocrine pancreas"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Ärger mit Familienangehörigen / Erbstreit",
+        "es": "Disputa por el bocado ('herencia, reparto injusto con familiares')",
+        "en": "Ugly dispute with family members / inheritance conflict"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "349f85afd895628749b3fe4fef19f26898f1f4fe9eeb884cb69550405efefad2"
+    },
+    {
+      "@id": "gh:SBS_ECTO_ISLOTES_BETA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Inselzellen (Beta)",
+        "es": "Células beta de los islotes de Langerhans (corteza funcional)",
+        "en": "Pancreatic beta-islet cells (insulin)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Sich-Sträuben-Konflikt",
+        "es": "Resistencia y asco ('defenderse de alguien repugnante')",
+        "en": "Resistance conflict (Sich-Sträuben-Konflikt; handedness/hormone dependent)"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "349f85afd895628749b3fe4fef19f26898f1f4fe9eeb884cb69550405efefad2"
+    },
+    {
+      "@id": "gh:SBS_MESO_ANT_MAMA_GLAND",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Brustdrüsen (Brustkrebs)",
+        "es": "Glándulas mamarias (corion invaginado)",
+        "en": "Mammary glands"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Sorgekonflikt",
+        "es": "Preocupación o pelea en el nido (hijo/madre vs. pareja según aplauso)",
+        "en": "Worry or nest-dispute conflict"
+      },
+      "gh:germLayer": "Mesodermo Antiguo",
+      "gh:brainRelay": "Cerebelo",
+      "gh:sourceSha256": "52de170130878486d7620d6d1d9ecc5aa67ebfdcd6f2538decd058102d1f55c0"
+    },
+    {
+      "@id": "gh:SBS_ECTO_MAMA_DUCTAL",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Milchgänge (Intraduktal)",
+        "es": "Epitelio plano de conductos galactóforos",
+        "en": "Lactiferous ducts"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Trennungskonflikt",
+        "es": "Conflicto de separación ('me arrancaron a mi hijo/pareja del pecho')",
+        "en": "Separation conflict (torn from breast/partner)"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "52de170130878486d7620d6d1d9ecc5aa67ebfdcd6f2538decd058102d1f55c0"
+    },
+    {
+      "@id": "gh:SBS_ECTO_EPIDERMIS",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Epidermis / Oberhaut",
+        "es": "Epidermis (capa superficial cutánea)",
+        "en": "Epidermis"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Trennungskonflikt",
+        "es": "Conflicto de separación (pérdida de contacto físico deseado o no deseado)",
+        "en": "Separation conflict (loss of physical contact)"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "00d203a83b30eca5b6d1a53a1a8c4d91117e6f29e02dec3b1e5b3a69cc6ad43e"
+    },
+    {
+      "@id": "gh:SBS_MESO_ANT_DERMIS",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Lederhaut / Corium",
+        "es": "Corion / dermis profunda",
+        "en": "Dermis / Corium"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Verunstaltungs- / Besudelungskonflikt",
+        "es": "Ataque contra la integridad o mancillamiento ('sentirse ensuciado/desfigurado')",
+        "en": "Attack against integrity / disfigurement / soiling conflict"
+      },
+      "gh:germLayer": "Mesodermo Antiguo",
+      "gh:brainRelay": "Cerebelo",
+      "gh:sourceSha256": "00d203a83b30eca5b6d1a53a1a8c4d91117e6f29e02dec3b1e5b3a69cc6ad43e"
+    },
+    {
+      "@id": "gh:SBS_ECTO_RETINA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Netzhaut / Retina",
+        "es": "Retina visual (corteza visual)",
+        "en": "Retina"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Angst im Nacken",
+        "es": "Miedo en la nuca (peligro invisible por detrás)",
+        "en": "Fear from behind ('neck fear') conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "ec933570fac88abecbbb2ff89d87af45010243a917c005d08cfcd039bf62bf6a"
+    },
+    {
+      "@id": "gh:SBS_ECTO_OIDO_TINNITUS",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Innenohr / Hörorgan",
+        "es": "Oído interno (cóclea / corteza auditiva)",
+        "en": "Inner ear / auditory cortex"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Hörkonflikt",
+        "es": "Conflicto auditivo ('no puedo creer lo que oigo / esto no puede ser verdad')",
+        "en": "Hearing conflict ('I cannot believe what I hear')"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "de3d9e2f5fb0c957bd6e3991e3c42624f98cf570d0a18566fef9231cef4731cd"
+    },
+    {
+      "@id": "gh:SBS_ECTO_DIENTE_ESMALTE",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Zahnschmelz",
+        "es": "Esmalte dental",
+        "en": "Dental enamel"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Nicht-zubeißen-Dürfen",
+        "es": "No poder o no deber morder (inhibición del mordisco)",
+        "en": "Not being allowed to bite conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "c8ab52748ea8ed562138dbc3c641389d34a7fe022852e507f45c12cd30808308"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_DENTINA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Zahnbein (Dentin) / Kieferknochen",
+        "es": "Dentina y hueso maxilar/alveolar",
+        "en": "Dentin and jawbone"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Nicht-zubeißen-Können",
+        "es": "No poder morder al adversario por ser más débil (desvalorización oral)",
+        "en": "Not being able to bite conflict"
+      },
+      "gh:germLayer": "Mesodermo Nuevo",
+      "gh:brainRelay": "Sustancia Blanca",
+      "gh:sourceSha256": "c8ab52748ea8ed562138dbc3c641389d34a7fe022852e507f45c12cd30808308"
+    },
+    {
+      "@id": "gh:SBS_ENDO_VEJIGA_SUBMUC",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Blasensubmukosa (Trigonum)",
+        "es": "Submucosa vesical (trígono vesical)",
+        "en": "Bladder submucosa (trigone)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Häßlicher Konflikt",
+        "es": "Conflicto feo, sucio y marrano ('guarrada indecente')",
+        "en": "Ugly conflict (Häßlicher Konflikt)"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "3129e649d08a9149780a2cef1d2bcae71ce62c63c92fc1d5badd56a2bfa48ca1"
+    },
+    {
+      "@id": "gh:SBS_ECTO_VEJIGA_MUCOSA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Blasenschleimhaut",
+        "es": "Mucosa pavimentosa vesical",
+        "en": "Bladder transitional mucosa"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Reviermarkierungskonflikt",
+        "es": "No poder delimitar el territorio (marcaje territorial)",
+        "en": "Territorial boundary marking conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "3129e649d08a9149780a2cef1d2bcae71ce62c63c92fc1d5badd56a2bfa48ca1"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_GONADA_INTER",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Hoden- / Ovarialinterstitium",
+        "es": "Tejido intersticial de testículo / ovario",
+        "en": "Testicular / ovarian interstitial tissue"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Verlustkonflikt",
+        "es": "Pérdida grave de un ser querido o cría (o golpe bajo en testículo/ovario)",
+        "en": "Profound loss conflict"
+      },
+      "gh:germLayer": "Mesodermo Nuevo",
+      "gh:brainRelay": "Sustancia Blanca",
+      "gh:sourceSha256": "d2e600b9f2d6463bc17f21a2beef223bf3cd6ed5def2f12d4e0531f51fab4c3a"
+    },
+    {
+      "@id": "gh:SBS_ENDO_TERATOMA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Keimzellen (Teratom)",
+        "es": "Células germinales primitivas",
+        "en": "Primitive germ cells (teratoma)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Schwerer Verlustkonflikt",
+        "es": "Pérdida gravísima de un descendiente o ser cercano",
+        "en": "Profound loss conflict (midbrain exception)"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "d2e600b9f2d6463bc17f21a2beef223bf3cd6ed5def2f12d4e0531f51fab4c3a"
+    },
+    {
+      "@id": "gh:SBS_ENDO_PROSTATA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Prostata",
+        "es": "Glándula prostática",
+        "en": "Prostate gland"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Häßlicher halbgenitaler Konflikt",
+        "es": "Conflicto semigenital feo ('rechazo, disputa sucia con mujer / por hijos/nietos')",
+        "en": "Ugly half-genital conflict"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f"
+    },
+    {
+      "@id": "gh:SBS_ECTO_UTERO_CUELLO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Gebärmutterhals / -mund",
+        "es": "Cuello y boca del útero (ectocérvix)",
+        "en": "Uterine cervix"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Sexueller Konflikt",
+        "es": "Frustración sexual ('no ser poseída por el macho deseado')",
+        "en": "Female sexual conflict / not being possessed"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f"
+    },
+    {
+      "@id": "gh:SBS_ENDO_TIROIDES",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Schilddrüse",
+        "es": "Acinos tiroideos (parénquima glandular)",
+        "en": "Thyroid acini"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Konflikt des nicht-schnell-genug-Seins",
+        "es": "No ser suficientemente rápido para atrapar el bocado (o soltarlo)",
+        "en": "Not-fast-enough morsel conflict"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "d89f2613af998761b127c901268795462b965f462836473bf22f34f7757180d8"
+    },
+    {
+      "@id": "gh:SBS_ENDO_ESOFAGO_INF",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Ösophagus (Speiseröhre), unteres Drittel",
+        "es": "Tercio inferior del esófago",
+        "en": "Esophagus lower third (adenoid)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "den-Brocken-nicht-herunterschlucken-Könnens",
+        "es": "No poder tragar un bocado ya atrapado",
+        "en": "Inability to swallow the morsel conflict"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "078b6ea0d85471e160ed493d1d7736248ee48f63df562386f676c183958b729a"
+    },
+    {
+      "@id": "gh:SBS_MESO_NUE_GANGLIOS",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Lymphknoten",
+        "es": "Ganglios linfáticos",
+        "en": "Lymph nodes"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Selbstwerteinbruch-Konflikt",
+        "es": "Desvalorización leve en la zona orgánica drenada",
+        "en": "Mild self-devaluation conflict"
+      },
+      "gh:germLayer": "Mesodermo Nuevo",
+      "gh:brainRelay": "Sustancia Blanca",
+      "gh:sourceSha256": "94681515918af53712be38402fc67ea69647fc253190dde6aab766bc52e16adc"
+    },
+    {
+      "@id": "gh:SBS_ECTO_CORTEZA_MOTORA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Motorische Rinde",
+        "es": "Corteza motora (motricidad muscular estriada)",
+        "en": "Motor cortex / striated muscle innervation"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Motorischer Konflikt",
+        "es": "Conflicto motor ('no poder escapar, seguir el paso, sujetar o defenderse')",
+        "en": "Motor conflict (not being able to escape or hold)"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "5eb94cd9a7fc9a371e9f72b4b91abad60b6f2ea5069ba731c14cba7875d72d3c"
+    },
+    {
+      "@id": "gh:SBS_ECTO_MUCOSA_BUCAL",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Mundschleimhaut",
+        "es": "Mucosa pavimentosa oral (encías, lengua superficial, labios)",
+        "en": "Oral mucosa"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Oraler Trennungs- / Bissenkonflikt",
+        "es": "No poder sacar o mantener algo en la boca / separación oral",
+        "en": "Oral separation / morsel-mouth conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "08905e67fd9efa434bf9dafd8bdea4e2d616d45c799b6ffd1b20d3994e0f5f7f"
+    },
+    {
+      "@id": "gh:SBS_ECTO_MUCOSA_NASAL",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Nasenschleimhaut",
+        "es": "Mucosa nasal (pituitaria)",
+        "en": "Nasal mucosa"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Stinke-Konflikt",
+        "es": "Conflicto de mal olor / algo que apesta ('no puedo oler/soportar esto')",
+        "en": "Stink conflict ('this stinks / foreboding')"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "f959b36d836e5567887564c1ff0fd2006991be24e3cf7e817330d892d9ae1375"
+    },
+    {
+      "@id": "gh:SBS_MESO_ANT_PLEURA_PERITONEO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Pleura / Peritoneum",
+        "es": "Pleura y Peritoneo",
+        "en": "Pleura and peritoneum"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Attacke gegen Brust- oder Bauchraum",
+        "es": "Ataque contra la cavidad torácica o abdominal",
+        "en": "Attack against chest or abdominal cavity"
+      },
+      "gh:germLayer": "Mesodermo Antiguo",
+      "gh:brainRelay": "Cerebelo",
+      "gh:sourceSha256": "c4095c044974f0d9ecafc46e6a79b638fa4dba5f23301d2918530c873a2db7b8"
+    },
+    {
+      "@id": "gh:SBS_ECTO_ASMA_BRONQUIAL",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Bronchialasthma",
+        "es": "Musculatura bronquial en constelación motora+sensorial",
+        "en": "Bronchial asthma constellation"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Revierangst + motorische Konstellation",
+        "es": "Constelación motora/amenaza territorial bilateral en corteza motora+sensorial",
+        "en": "Territorial fear + cortical motor constellation"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "7415411966d6b8dc91da8883c071602f957e94a36fa941cce45a3b681c893be3"
+    },
+    {
+      "@id": "gh:SBS_ECTO_PANCREAS_ALFA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Inselzellen (Alpha / Glukagon)",
+        "es": "Células alfa de los islotes de Langerhans (glucagón)",
+        "en": "Pancreatic alpha-islet cells (glucagon)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Angst-Ekel-Konflikt",
+        "es": "Miedo con asco / repugnancia ('no quiero esto, me da asco y miedo')",
+        "en": "Fear-disgust conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "349f85afd895628749b3fe4fef19f26898f1f4fe9eeb884cb69550405efefad2"
+    },
+    {
+      "@id": "gh:SBS_ECTO_CORNEA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Hornhaut (Cornea)",
+        "es": "Córnea ocular (epitelio pavimentoso)",
+        "en": "Cornea"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "visueller Trennungskonflikt",
+        "es": "Separación visual severa ('perder de vista a alguien')",
+        "en": "Severe visual separation conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "ec933570fac88abecbbb2ff89d87af45010243a917c005d08cfcd039bf62bf6a"
+    },
+    {
+      "@id": "gh:SBS_ECTO_CRISTALINO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Augenlinse",
+        "es": "Cristalino ocular",
+        "en": "Eye lens"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "visueller Trennungskonflikt",
+        "es": "Separación visual muy grave ('perder completamente de vista')",
+        "en": "Very severe visual separation conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "ec933570fac88abecbbb2ff89d87af45010243a917c005d08cfcd039bf62bf6a"
+    },
+    {
+      "@id": "gh:SBS_ENDO_UTERO_CUERPO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Gebärmutterschleimhaut (Endometrium)",
+        "es": "Mucosa del cuerpo uterino (endometrio)",
+        "en": "Endometrium (uterine corpus mucosa)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Häßlicher halbgenitaler Konflikt",
+        "es": "Conflicto feo semigenital o pérdida con la pareja / no implantación",
+        "en": "Ugly half-genital / implantation conflict"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f"
+    },
+    {
+      "@id": "gh:SBS_MESO_TRONCO_MIOMETRIO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Gebärmuttermuskulatur",
+        "es": "Musculatura lisa del cuerpo uterino (miometrio)",
+        "en": "Myometrium (uterine smooth muscle)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Selbstwerteinbruch-Konflikt des «Nicht-schwanger-seins»",
+        "es": "Desvalorización específica ('no poder quedar embarazada')",
+        "en": "Self-devaluation of 'not being pregnant' (midbrain)"
+      },
+      "gh:germLayer": "Mesodermo (Mittelhirn / Musculatura lisa)",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "bcb22b460337e19d1d22ea34ee2aa3f071f158d32087d3606a09cb92be30936f"
+    },
+    {
+      "@id": "gh:SBS_ECTO_TIROIDES_DUCT",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Schilddrüsen-Ausführungsgänge",
+        "es": "Conductos excretores tiroideos (epitelio plano)",
+        "en": "Thyroid excretory ducts"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Ohnmächtigkeits-Konflikt",
+        "es": "Conflicto de impotencia ('tengo las manos atadas, hay que hacer algo y nadie hace nada')",
+        "en": "Powerlessness conflict ('hands are tied')"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "d89f2613af998761b127c901268795462b965f462836473bf22f34f7757180d8"
+    },
+    {
+      "@id": "gh:SBS_ECTO_ESOFAGO_SUP",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Obere 2/3 Speiseröhre",
+        "es": "Mucosa pavimentosa de 2/3 superiores del esófago",
+        "en": "Upper 2/3 esophagus (squamous)"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Nicht-schlucken-Wollen",
+        "es": "No querer tragar algo impuesto a la fuerza",
+        "en": "Not wanting to swallow conflict"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "078b6ea0d85471e160ed493d1d7736248ee48f63df562386f676c183958b729a"
+    },
+    {
+      "@id": "gh:SBS_ENDO_CONST_TRONCO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Stammhirn-Konstellation",
+        "es": "Constelación de Tronco Cerebral (focos bilaterales en tronco)",
+        "en": "Brainstem constellation"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Doppelter Stammhirn-Konflikt",
+        "es": "Dos conflictos arcaicos de supervivencia activos simultáneamente a ambos lados del tronco",
+        "en": "Double brainstem survival conflict"
+      },
+      "gh:germLayer": "Endodermo",
+      "gh:brainRelay": "Tronco Cerebral",
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:SBS_MESO_ANT_CONST_CEREBELO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Kleinhirn-Konstellation",
+        "es": "Constelación del Cerebelo (focos bilaterales cerebelosos)",
+        "en": "Cerebellar constellation"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Kleinhirn-Konstellation",
+        "es": "Dos impactos de ataque o preocupación de nido en ambos hemisferios del cerebelo",
+        "en": "Bilateral cerebellum conflict"
+      },
+      "gh:germLayer": "Mesodermo Antiguo",
+      "gh:brainRelay": "Cerebelo",
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:SBS_ECTO_CONST_TERRITORIAL",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Revierbereichs-Konstellation",
+        "es": "Constelaciones corticales territoriales (periinsulares bilaterales)",
+        "en": "Territorial cortical constellation"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Territoriale Konstellation",
+        "es": "Dos conflictos territoriales activos en ambos lóbulos temporales (maníaco-depresiva, post-mortal, agresiva, mitomanía)",
+        "en": "Bilateral temporal territorial conflicts"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:SBS_ECTO_BULIMIA_CONST",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Bulimie-Konstellation",
+        "es": "Constelación de Bulimia (estómago/vías biliares + células alfa páncreas)",
+        "en": "Bulimia constellation"
+      },
+      "gh:biologicalConflictLabel": {
+        "de": "Revierärgerkonflikt / Angst-Ekel-Konflikt",
+        "es": "Contrariedad territorial (corteza der.) + miedo con asco (corteza izq.)",
+        "en": "Territorial anger + fear-disgust constellation"
+      },
+      "gh:germLayer": "Ectodermo",
+      "gh:brainRelay": "Corteza Cerebral",
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:CONST_GH_01_TRONCO_CONSTERNACION",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Stammhirn-Konstellation (Konsterniertheit)",
+        "es": "Constelación de Tronco Cerebral (Consternación / Desorientación)",
+        "en": "Brainstem Constellation (Consternation / Disorientation)"
+      },
+      "gh:sbsPair": [
+        "SBS_ENDO_TCR",
+        "SBS_ENDO_ALVEOLOS"
+      ],
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:CONST_GH_02_CEREBELO_MUERTE_EMOCIONAL",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Kleinhirn-Konstellation (Emotionaler Tod — unbestätigt in 02_SBS_23)",
+        "es": "Constelación del Cerebelo ('Muerte Emocional' / Emotionaler Tod)",
+        "en": "Cerebellar Constellation ('Emotional Death' — unverified direct link in 02_SBS_23)"
+      },
+      "gh:sbsPair": [
+        "SBS_MESO_ANT_DERMIS",
+        "SBS_MESO_ANT_MAMA_GLAND"
+      ],
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:CONST_GH_03_MEDULA_MEGALOMANIA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Marklager-Konstellation (Größenwahn)",
+        "es": "Constelación de Sustancia Blanca (Megalomanía / Größenwahn)",
+        "en": "Cerebral Medulla Constellation (Megalomania)"
+      },
+      "gh:sbsPair": [
+        "SBS_MESO_NUE_HUESOS",
+        "SBS_MESO_NUE_GONADA_INTER"
+      ],
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:CONST_GH_04_TERRITORIAL_MANIACO_DEPRESIVA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Schizophrene Revierbereichs-Konstellation (Manisch-depressiv / Waage)",
+        "es": "Constelación Esquizofrénica Territorial (Balanza Maníaco-Depresiva)",
+        "en": "Territorial Manic-Depressive Constellation (Scale Principle)"
+      },
+      "gh:sbsPair": [
+        "SBS_ECTO_CORONARIAS_ART",
+        "SBS_ECTO_CORONARIAS_VEN"
+      ],
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:CONST_GH_05_TERRITORIAL_POST_MORTAL",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Postmortale Konstellation",
+        "es": "Constelación Post-Mortal (Pensamiento Obsesivo sobre la Propia Muerte)",
+        "en": "Post-Mortal Constellation"
+      },
+      "gh:sbsPair": [
+        "SBS_ECTO_CORONARIAS_VEN",
+        "SBS_ECTO_CORONARIAS_ART"
+      ],
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:CONST_GH_06_TERRITORIAL_AGRESIVA_BIOMANIACA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Aggressiv-biomanische Konstellation",
+        "es": "Constelación Agresiva-Biomaníaca",
+        "en": "Aggressive-Biomanic Constellation"
+      },
+      "gh:sbsPair": [
+        "SBS_ECTO_VIAS_BILIARES",
+        "SBS_ECTO_RECTO"
+      ],
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:CONST_GH_07_ASMA_BRONQUIAL",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Bronchial-Asthma-Konstellation",
+        "es": "Constelación de Asma Bronquial (Motora + Sensorial Territorial)",
+        "en": "Bronchial Asthma Constellation"
+      },
+      "gh:sbsPair": [
+        "SBS_ECTO_BRONQUIOS",
+        "SBS_ECTO_CORTEZA_MOTORA"
+      ],
+      "gh:sourceSha256": "7415411966d6b8dc91da8883c071602f957e94a36fa941cce45a3b681c893be3"
+    },
+    {
+      "@id": "gh:CONST_GH_08_ASMA_LARINGEO",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Larynx-Asthma-Konstellation",
+        "es": "Constelación de Asma Laríngeo",
+        "en": "Laryngeal Asthma Constellation"
+      },
+      "gh:sbsPair": [
+        "SBS_ECTO_LARINGE",
+        "SBS_ECTO_BRONQUIOS"
+      ],
+      "gh:sourceSha256": "7415411966d6b8dc91da8883c071602f957e94a36fa941cce45a3b681c893be3"
+    },
+    {
+      "@id": "gh:CONST_GH_09_BULIMIA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Bulimie-Konstellation",
+        "es": "Constelación de Bulimia (Hipoglucemia + Úlcera Gástrica)",
+        "en": "Bulimia Constellation"
+      },
+      "gh:sbsPair": [
+        "SBS_ECTO_ESTOMAGO_MENOR",
+        "SBS_ECTO_PANCREAS_ALFA"
+      ],
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:CONST_GH_10_AUDICION_STIMMENHOEREN",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Auditorische Konstellation (Stimmenhören)",
+        "es": "Constelación Auditiva (Escuchar Voces / Stimmenhören)",
+        "en": "Auditory Voices Constellation (Hearing Voices)"
+      },
+      "gh:sbsPair": [
+        "SBS_ECTO_OIDO_TINNITUS",
+        "SBS_ECTO_OIDO_TINNITUS"
+      ],
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:CONST_GH_11_VISUAL_PERSECUCION_RETINA",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Visuelle Retina-Konstellation (Verfolgungswahn)",
+        "es": "Constelación Visual de Retina (Manía Persecutoria / Verfolgungswahn)",
+        "en": "Retinal Persecution Constellation (Paranoia)"
+      },
+      "gh:sbsPair": [
+        "SBS_ECTO_RETINA",
+        "SBS_ECTO_RETINA"
+      ],
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    },
+    {
+      "@id": "gh:CONST_GH_12_STOP_MADURACION",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "gh:ConceptScheme"
+      },
+      "skos:prefLabel": {
+        "de": "Ausreifungshemmung / Reifestopp (Revierbereichs-Konstellation)",
+        "es": "Constelación Cortical Territorial de Detención de Maduración (Ausreifungshemmung / Reifestop)",
+        "en": "Territorial Maturation Arrest Constellation (Reifestop)"
+      },
+      "gh:sbsPair": [
+        "SBS_ECTO_CORONARIAS_ART",
+        "SBS_ECTO_LARINGE"
+      ],
+      "gh:sourceSha256": "9facc4df0f908d9fa5f31c3d491d07b6f391f30bd1dd9b6847938295ce56ddea"
+    }
+  ]
+}

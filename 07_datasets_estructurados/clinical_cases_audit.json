@@ -1,0 +1,9 @@
+{
+  "paradigma": "Germanische Heilkunde (GH)",
+  "total_casos": 20,
+  "desglose_completitud": {
+    "evidencia_triple_completa": 6,
+    "caso_parcial": 11,
+    "referencia_historica": 3
+  }
+}

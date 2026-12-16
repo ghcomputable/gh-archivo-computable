@@ -1,0 +1,2100 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Germanische Heilkunde (GH) — Archivo Computable y Verificable</title>
+  <style>
+    :root {
+      --bg: #f5f3ee;
+      --bg-pattern: rgba(19, 41, 61, 0.035);
+      --surface: #ffffff;
+      --surface-alt: #efece4;
+      --surface-elevated: #faf9f6;
+      --ink: #18222b;
+      --muted: #52606d;
+      --border: #ddd7c9;
+      --accent: #1b4d89;
+      --accent-2: #0f766e;
+      --accent-soft: #e7f0fa;
+      --gold: #c9a227;
+      --gold-soft: #fbf5df;
+      --ok: #186340;
+      --ok-soft: #e5f4ec;
+      --warn: #8a5300;
+      --warn-soft: #fdf2dc;
+      --shadow-sm: 0 2px 8px rgba(18, 34, 52, 0.05);
+      --shadow-md: 0 12px 30px rgba(18, 34, 52, 0.08);
+      --shadow-lg: 0 20px 45px rgba(12, 26, 44, 0.14);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --radius: 16px;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0c131b;
+      --bg-pattern: rgba(148, 179, 214, 0.04);
+      --surface: #131d29;
+      --surface-alt: #192636;
+      --surface-elevated: #172331;
+      --ink: #e8eef5;
+      --muted: #9eb0c4;
+      --border: #25364a;
+      --accent: #5fa3f5;
+      --accent-2: #3dd6c4;
+      --accent-soft: rgba(95, 163, 245, 0.14);
+      --gold: #e0b948;
+      --gold-soft: rgba(224, 185, 72, 0.14);
+      --ok: #58d196;
+      --ok-soft: rgba(24, 99, 64, 0.24);
+      --warn: #f0b557;
+      --warn-soft: rgba(138, 83, 0, 0.24);
+      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.25);
+      --shadow-md: 0 14px 34px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 22px 48px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(var(--bg-pattern) 1px, transparent 1px),
+        radial-gradient(var(--bg-pattern) 1px, transparent 1px);
+      background-size: 26px 26px;
+      background-position: 0 0, 13px 13px;
+      color: var(--ink);
+      line-height: 1.65;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* Barra de progreso de lectura superior */
+    #read-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold), var(--accent-2), var(--accent));
+      z-index: 100;
+      transition: width 0.08s linear;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    /* CABECERA HERO EDITORIAL */
+    header.hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0b1b2b 0%, #14365a 55%, #194572 100%);
+      color: #ffffff;
+      padding: 2.75rem 1.25rem 2.5rem;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .hero-bg-grid {
+      position: absolute;
+      inset: 0;
+      opacity: 0.14;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .badge-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 0.32rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+      backdrop-filter: blur(6px);
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4ade80;
+      box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7);
+      animation: pulse-ring 2.2s infinite;
+    }
+
+    @keyframes pulse-ring {
+      0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.65); }
+      70% { box-shadow: 0 0 0 8px rgba(74, 222, 128, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+    }
+
+    header.hero h1 {
+      margin: 0 0 0.65rem;
+      font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    header.hero p.subtitle {
+      margin: 0 0 1.25rem;
+      max-width: 660px;
+      color: #dbe8f5;
+      font-size: 1.04rem;
+    }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #eef5fc;
+      background: rgba(11, 24, 39, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 0.35rem 0.75rem;
+      border-radius: 10px;
+    }
+
+    .hero-visual {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: var(--shadow-lg);
+      background: #0d1c2b;
+      transform: translateY(0);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .hero-visual:hover {
+      transform: translateY(-4px);
+    }
+
+    .hero-visual img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.65rem 0.95rem;
+      font-size: 0.8rem;
+      color: #cfe0f0;
+      background: rgba(9, 20, 32, 0.88);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* BARRA DE PESTAÑAS */
+    .tabs-bar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: var(--shadow-sm);
+      backdrop-filter: blur(10px);
+    }
+
+    .tabs-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.75rem 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .tablist {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 650;
+      padding: 0.62rem 1.15rem;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(27, 77, 137, 0.28);
+    }
+
+    .theme-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 0.52rem 0.9rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--gold);
+    }
+
+    .theme-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    main {
+      padding: 2rem 1.25rem 4.5rem;
+    }
+
+    .tab-panel {
+      display: none;
+      animation: panelFade 0.28s ease;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* REVEAL AL SCROLL */
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.48s ease, transform 0.48s ease;
+    }
+
+    .js-ready .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+
+    .js-ready .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* TARJETAS Y ENCABEZADOS CON ICONOS SVG */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.6rem;
+      margin-bottom: 1.4rem;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .card:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .icon-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(27, 77, 137, 0.16);
+      flex-shrink: 0;
+    }
+
+    .icon-badge.gold {
+      background: var(--gold-soft);
+      color: #9e7507;
+      border-color: rgba(201, 162, 39, 0.3);
+    }
+
+    html[data-theme="dark"] .icon-badge.gold {
+      color: var(--gold);
+    }
+
+    .icon-badge.teal {
+      background: rgba(15, 118, 110, 0.12);
+      color: var(--accent-2);
+      border-color: rgba(15, 118, 110, 0.24);
+    }
+
+    .icon-badge svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 1.34rem;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .section-sub {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+
+    .card h3 {
+      margin-top: 0.9rem;
+      margin-bottom: 0.4rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.05rem;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+      gap: 0.95rem;
+      margin-bottom: 1.35rem;
+    }
+
+    /* MODULOS DE VALOR */
+    .feature-card {
+      position: relative;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.2rem;
+      overflow: hidden;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .feature-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    }
+
+    .feature-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .feature-top {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .feature-top svg {
+      width: 22px;
+      height: 22px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .feature-card h3 {
+      margin: 0;
+      font-size: 1.03rem;
+      color: var(--ink);
+    }
+
+    .feature-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    /* PASOS + IMAGEN LATERAL */
+    .split-media {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.35rem;
+      align-items: start;
+    }
+
+    .media-frame {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .media-frame img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .media-frame:hover img {
+      transform: scale(1.03);
+    }
+
+    .media-caption {
+      padding: 0.75rem 0.95rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    .step-btn {
+      width: 100%;
+      text-align: left;
+      appearance: none;
+      display: flex;
+      gap: 0.85rem;
+      align-items: flex-start;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--border);
+      border-radius: 12px;
+      padding: 0.95rem 1.05rem;
+      margin-bottom: 0.7rem;
+      cursor: pointer;
+      color: var(--ink);
+      font-family: inherit;
+      transition: all 0.2s ease;
+    }
+
+    .step-btn:hover,
+    .step-btn.active {
+      border-color: var(--accent);
+      border-left-color: var(--accent);
+      background: var(--accent-soft);
+      transform: translateX(3px);
+    }
+
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .step-body strong {
+      display: block;
+      font-size: 0.98rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .step-body span {
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: block;
+    }
+
+    .step-proof {
+      margin-top: 0.75rem;
+      padding: 0.85rem 1rem;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      border: 1px dashed var(--accent);
+      font-size: 0.89rem;
+    }
+
+    /* SELECTOR DE HOJAS EMBRIONARIAS (PESTAÑA 1) */
+    .germ-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin: 0.9rem 0;
+    }
+
+    .germ-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 0.52rem 0.9rem;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: all 0.2s ease;
+    }
+
+    .germ-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .germ-btn[aria-selected="true"] {
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .germ-btn[data-germ="endo"][aria-selected="true"] { background: #b58500; }
+    .germ-btn[data-germ="meso-ant"][aria-selected="true"] { background: #c25e12; }
+    .germ-btn[data-germ="meso-med"][aria-selected="true"] { background: #7b4b1a; }
+    .germ-btn[data-germ="meso-nuevo"][aria-selected="true"] { background: #b23824; }
+    .germ-btn[data-germ="ecto"][aria-selected="true"] { background: #8f2244; }
+
+    .germ-panel {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.15rem 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .germ-metric {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.75rem 0.9rem;
+    }
+
+    .germ-metric small {
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+
+    /* CALLOUTS Y REPOSITORIOS */
+    .callout {
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      margin: 0.95rem 0 0;
+      font-size: 0.94rem;
+      display: flex;
+      gap: 0.8rem;
+      align-items: flex-start;
+    }
+
+    .callout svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .callout.warn {
+      background: var(--warn-soft);
+      border: 1px solid rgba(196, 132, 29, 0.45);
+      color: var(--warn);
+    }
+
+    .callout.ok {
+      background: var(--ok-soft);
+      border: 1px solid rgba(24, 99, 64, 0.35);
+      color: var(--ok);
+    }
+
+    .callout.info {
+      background: var(--accent-soft);
+      border: 1px solid rgba(27, 77, 137, 0.3);
+      color: var(--ink);
+    }
+
+    .repo-card {
+      position: relative;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.15rem;
+      background: var(--surface-elevated);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .repo-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    .repo-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .repo-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      background: var(--warn-soft);
+      color: var(--warn);
+    }
+
+    .repo-status.ready {
+      background: var(--ok-soft);
+      color: var(--ok);
+    }
+
+    .copy-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.28rem 0.65rem;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: all 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .copy-btn.copied {
+      background: var(--ok-soft);
+      border-color: var(--ok);
+      color: var(--ok);
+    }
+
+    /* KPIS PESTAÑA TÉCNICA */
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.1rem 1.15rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease;
+    }
+
+    .kpi:hover {
+      transform: translateY(-2px);
+    }
+
+    .kpi-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.35rem;
+    }
+
+    .kpi-top svg {
+      width: 22px;
+      height: 22px;
+      color: var(--accent-2);
+    }
+
+    .kpi .num {
+      font-size: 1.62rem;
+      font-weight: 850;
+      color: var(--accent);
+      line-height: 1.15;
+    }
+
+    .kpi .lbl {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 0.3rem;
+    }
+
+    /* EXPLORADOR INTERACTIVO DE CAPAS DEL PIPELINE */
+    .pipeline-flow {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      margin: 1rem 0;
+    }
+
+    .pipe-node {
+      appearance: none;
+      flex: 1 1 135px;
+      text-align: left;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.75rem 0.85rem;
+      cursor: pointer;
+      color: var(--ink);
+      font-family: inherit;
+      transition: all 0.2s ease;
+    }
+
+    .pipe-node:hover,
+    .pipe-node.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      transform: translateY(-2px);
+    }
+
+    .pipe-node code {
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .pipe-node small {
+      display: block;
+      margin-top: 0.25rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .pipe-arrow {
+      color: var(--muted);
+      font-weight: 700;
+      user-select: none;
+    }
+
+    .pipe-detail {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent-2);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.1rem;
+      font-size: 0.93rem;
+    }
+
+    /* FILTRO Y TABLA */
+    .filter-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin: 0.9rem 0 0.5rem;
+    }
+
+    .filter-group {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 650;
+      padding: 0.38rem 0.78rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin-top: 0.4rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.7rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    tr.hidden-row {
+      display: none;
+    }
+
+    .scope-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.18rem 0.5rem;
+      border-radius: 6px;
+    }
+
+    .scope-tag.pub { background: var(--ok-soft); color: var(--ok); }
+    .scope-tag.priv { background: var(--warn-soft); color: var(--warn); }
+
+    /* ACORDEONES DE FIDELIDAD DOCTRINAL */
+    .acc-toolbar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.5rem;
+      margin: 0.5rem 0 0.85rem;
+    }
+
+    .acc-item {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface-elevated);
+      margin-bottom: 0.6rem;
+      overflow: hidden;
+    }
+
+    .acc-trigger {
+      width: 100%;
+      appearance: none;
+      background: transparent;
+      border: 0;
+      padding: 0.9rem 1.05rem;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .acc-trigger:hover {
+      background: var(--accent-soft);
+    }
+
+    .acc-left {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .acc-left svg {
+      width: 18px;
+      height: 18px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .acc-chevron {
+      width: 18px;
+      height: 18px;
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .acc-item.open .acc-chevron {
+      transform: rotate(180deg);
+    }
+
+    .acc-body {
+      display: none;
+      padding: 0 1.05rem 0.95rem 2.75rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .acc-item.open .acc-body {
+      display: block;
+    }
+
+    /* CHIPS MCP */
+    .mcp-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+    }
+
+    .mcp-chip {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.65rem;
+      border-radius: 8px;
+      color: var(--accent);
+    }
+
+    code, pre {
+      font-family: var(--mono);
+      font-size: 0.85em;
+    }
+
+    code {
+      background: var(--surface-alt);
+      padding: 0.14rem 0.38rem;
+      border-radius: 5px;
+    }
+
+    pre {
+      background: #101923;
+      color: #e6edf3;
+      padding: 1.05rem;
+      border-radius: 12px;
+      overflow-x: auto;
+      line-height: 1.5;
+      margin: 0.75rem 0 0;
+      border: 1px solid #243447;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+      margin: 0.4rem 0;
+    }
+
+    li {
+      margin-bottom: 0.38rem;
+    }
+
+    .back-top {
+      position: fixed;
+      right: 1.15rem;
+      bottom: 1.15rem;
+      z-index: 45;
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .back-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .back-top:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      padding: 1.75rem 1.25rem 2.75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid,
+      .split-media {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .js-ready .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div id="read-progress" aria-hidden="true"></div>
+
+<header class="hero">
+  <!-- Malla geométrica SVG decorativa sutil -->
+  <svg class="hero-bg-grid" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <pattern id="net" width="60" height="60" patternUnits="userSpaceOnUse">
+        <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#9ac2eb" stroke-width="0.7" />
+        <circle cx="0" cy="0" r="2" fill="#e0b948" />
+      </pattern>
+    </defs>
+    <rect width="1200" height="420" fill="url(#net)" />
+  </svg>
+
+  <div class="container hero-grid">
+    <div>
+      <div class="badge-top">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Archivo Computable &amp; Documental · 2026
+      </div>
+      <h1>Germanische Heilkunde (GH) — Base Estructurada y Verificable</h1>
+      <p class="subtitle">
+        Cómo hemos convertido los textos originales del Dr. med. Mag. theol. Ryke Geerd Hamer en un mapa ordenado, multilingüe y comprobable sin alucinaciones ni distorsiones.
+      </p>
+      <div class="hero-pills">
+        <span class="hero-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          211 archivos maestros
+        </span>
+        <span class="hero-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          52 SBS · 12 constelaciones · 20 casos
+        </span>
+        <span class="hero-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          208 / 208 SHA-256 verificados
+        </span>
+      </div>
+    </div>
+
+    <figure class="hero-visual" style="margin:0;">
+      <img src="./assets/hero_archive.jpg" alt="Mesa de estudio de archivo europeo con libros médicos encuadernados y pantalla con grafo de conocimiento verificable" loading="eager">
+      <figcaption class="hero-caption">
+        <span>Textos originales intactos + mapa computable verificable</span>
+        <code>v1.0 · E2E OK</code>
+      </figcaption>
+    </figure>
+  </div>
+</header>
+
+<nav class="tabs-bar" aria-label="Selector de vista">
+  <div class="container tabs-inner">
+    <div class="tablist" role="tablist">
+      <button
+        id="tab-btn-general"
+        class="tab-btn"
+        role="tab"
+        aria-selected="true"
+        aria-controls="panel-general"
+        type="button"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+        1. Explicación clara (para todo el mundo)
+      </button>
+      <button
+        id="tab-btn-tecnico"
+        class="tab-btn"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-tecnico"
+        type="button"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        2. Realidad técnica (arquitectura, datos y auditoría)
+      </button>
+    </div>
+
+    <button id="theme-toggle" class="theme-btn" type="button" aria-label="Cambiar entre tema claro y oscuro">
+      <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <span id="theme-label">Modo oscuro</span>
+    </button>
+  </div>
+</nav>
+
+<main class="container">
+
+  <!-- ===================================================================== -->
+  <!-- PESTAÑA 1: EXPLICACIÓN SENCILLA (NIVEL 12 AÑOS, CLARO Y DIRECTO)      -->
+  <!-- ===================================================================== -->
+  <section id="panel-general" class="tab-panel active" role="tabpanel" aria-labelledby="tab-btn-general">
+
+    <article class="card reveal">
+      <div class="section-head">
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <div>
+          <h2>¿Qué es este proyecto?</h2>
+          <div class="section-sub">Ordenar casi dos millones de palabras en fichas exactas y comprobables</div>
+        </div>
+      </div>
+
+      <p>
+        Este proyecto es una <strong>enciclopedia ordenada y comprobable</strong> sobre la <strong>Germanische Heilkunde (GH)</strong>, el sistema de 5 Leyes Biológicas descubierto por el médico alemán Dr. Ryke Geerd Hamer.
+      </p>
+      <p>
+        En lugar de dejar casi dos millones de palabras sueltas en decenas de archivos largos difíciles de leer y comparar, hemos extraído sus reglas, tablas y casos reales a <strong>fichas estructuradas</strong> que tanto las personas como los programas informáticos pueden consultar con exactitud.
+      </p>
+
+      <div class="callout info">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 0 0 8 11a4 4 0 1 1 8 0c0 1.017-.07 2.019-.203 3m-2.118 6.844A21.88 21.88 0 0 0 15.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 0 0 8 4.07M3 15.364c.64-1.319 1-2.8 1-4.364 0-1.457.39-2.823 1.07-4"/></svg>
+        <div>
+          <strong>La idea clave:</strong> cada dato de la ficha indica exactamente de qué texto original viene y lleva una «huella digital» matemática (un código SHA-256 único). Si alguien cambia una coma en los textos originales, el sistema lo detecta al instante.
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="section-head">
+        <div class="icon-badge teal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </div>
+        <div>
+          <h2>¿Para qué sirve?</h2>
+          <div class="section-sub">Cuatro utilidades concretas para estudiar y construir herramientas fiables</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="feature-card">
+          <div class="feature-top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="9" y1="9" x2="15" y2="15"/><line x1="15" y1="9" x2="9" y2="15"/></svg>
+            <h3>1. Evitar que la Inteligencia Artificial invente datos</h3>
+          </div>
+          <p>
+            Si le preguntas a una IA normal sobre GH, suele mezclar teorías ajenas (como psicología convencional o biodescodificación) o inventarse respuestas para rellenar huecos. Con esta base ordenada, un programa conectado solo responde lo que está escrito y avisa cuando algo no figura en los documentos.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            <h3>2. Conectar con la anatomía estándar</h3>
+          </div>
+          <p>
+            Hemos enlazado los nombres de órganos y microorganismos que usaba Hamer con códigos anatómicos internacionales (como los de las facultades de medicina), separando con claridad la parte anatómica de las leyes biológicas de la GH.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            <h3>3. Estudiar con rigor y sin atajos falsos</h3>
+          </div>
+          <p>
+            En GH un mismo síntoma no significa lo mismo en todo el mundo: importa si la persona es diestra o zurda (test del aplauso), su estado hormonal, si hay retención de líquidos en los riñones (El Síndrome) o dos conflictos activos a la vez (constelaciones). El sistema recuerda estas reglas automáticamente.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <h3>4. Preservar el conocimiento en varios idiomas</h3>
+          </div>
+          <p>
+            Unifica en un mismo vocabulario los términos originales en alemán, español e inglés (por ejemplo, que <em>Hamerscher Herd</em>, <em>Foco de Hamer</em>, <em>Hamer Focus</em>, <em>HH</em> y <em>FH</em> apunten exactamente al mismo concepto).
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="section-head">
+        <div class="icon-badge gold">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        </div>
+        <div>
+          <h2>¿Cómo se ha hecho? (En 4 pasos)</h2>
+          <div class="section-sub">Pulsa cada paso para ver el dato real que lo respalda</div>
+        </div>
+      </div>
+
+      <div class="split-media">
+        <div>
+          <button type="button" class="step-btn active" data-step="1">
+            <span class="step-num">1</span>
+            <span class="step-body">
+              <strong>Guardar los textos originales sin tocarlos</strong>
+              <span>Se reunieron 211 archivos maestros en alemán y español con su huella SHA-256 bloqueada en modo «solo lectura».</span>
+            </span>
+          </button>
+
+          <button type="button" class="step-btn" data-step="2">
+            <span class="step-num">2</span>
+            <span class="step-body">
+              <strong>Limpiar basura de páginas web sin cambiar palabras</strong>
+              <span>Programas automáticos retiraron menús repetidos y enlaces pegados comprobando que no se perdiera ni un solo término médico.</span>
+            </span>
+          </button>
+
+          <button type="button" class="step-btn" data-step="3">
+            <span class="step-num">3</span>
+            <span class="step-body">
+              <strong>Ordenar las 5 Leyes en tablas y relaciones</strong>
+              <span>Se organizaron 52 Programas Biológicos Especiales (SBS), 12 constelaciones cerebrales y 20 casos clínicos anónimos.</span>
+            </span>
+          </button>
+
+          <button type="button" class="step-btn" data-step="4">
+            <span class="step-num">4</span>
+            <span class="step-body">
+              <strong>Auditorías estrictas y pruebas automáticas</strong>
+              <span>Auditorías cruzadas revisaron cada dato línea por línea contra el alemán original y pasaron verificación E2E completa.</span>
+            </span>
+          </button>
+
+          <div id="step-proof-box" class="step-proof" aria-live="polite">
+            <strong>Verificación del Paso 1:</strong> 210 archivos fuente + 1 índice general en <code>02_corpus_hamer_reestructurado/</code> sumando <strong>1.964.006 palabras</strong> con paridad 1:1 respecto al cuaderno de estudio en NotebookLM.
+          </div>
+        </div>
+
+        <figure class="media-frame" style="margin:0;">
+          <img src="./assets/archival_verification.jpg" alt="Documentos de archivo con lupa óptica de latón junto a una tableta digital con tabla estructurada" loading="lazy">
+          <figcaption class="media-caption">
+            <strong>Cotejo documental directo:</strong> cada tabla estructurada enlaza con el archivo fuente y su rango de líneas exacto, sin reescribir la obra original.
+          </figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- MÓDULO INTERACTIVO DIDÁCTICO: HOJAS EMBRIONARIAS -->
+    <article class="card reveal">
+      <div class="section-head">
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"/></svg>
+        </div>
+        <div>
+          <h2>Cómo ordena el sistema los 52 Programas Biológicos (SBS)</h2>
+          <div class="section-sub">Pulsa una hoja embrionaria para ver cómo responde el tejido según la 3.ª y 4.ª Ley de la GH</div>
+        </div>
+      </div>
+
+      <div class="germ-tabs" role="tablist" aria-label="Hojas embrionarias en GH">
+        <button type="button" class="germ-btn" role="tab" aria-selected="true" data-germ="endo">
+          <span class="germ-dot" style="background:#d9a300;"></span> Endodermo
+        </button>
+        <button type="button" class="germ-btn" role="tab" aria-selected="false" data-germ="meso-ant">
+          <span class="germ-dot" style="background:#d96d1a;"></span> Mesodermo Antiguo
+        </button>
+        <button type="button" class="germ-btn" role="tab" aria-selected="false" data-germ="meso-med">
+          <span class="germ-dot" style="background:#8f5a24;"></span> Mesodermo (Mesencéfalo)
+        </button>
+        <button type="button" class="germ-btn" role="tab" aria-selected="false" data-germ="meso-nuevo">
+          <span class="germ-dot" style="background:#c43e29;"></span> Mesodermo Nuevo
+        </button>
+        <button type="button" class="germ-btn" role="tab" aria-selected="false" data-germ="ecto">
+          <span class="germ-dot" style="background:#9e2348;"></span> Ectodermo
+        </button>
+      </div>
+
+      <div id="germ-panel" class="germ-panel" aria-live="polite">
+        <div class="germ-metric">
+          <small>Zona cerebral que lo dirige</small>
+          <strong id="germ-brain">Tronco Cerebral (Stammhirn)</strong>
+        </div>
+        <div class="germ-metric">
+          <small>Fase Activa (ca-Phase)</small>
+          <strong id="germ-ca">Aumento celular (adenocarcinoma / función reforzada)</strong>
+        </div>
+        <div class="germ-metric">
+          <small>Fase de Solución (pcl-Phase)</small>
+          <strong id="germ-pcl">Reducción caseosa por hongos y micobacterias (Tbc)</strong>
+        </div>
+        <div class="germ-metric">
+          <small>Ejemplos en la matriz (52 SBS)</small>
+          <strong id="germ-ex">Alvéolos pulmonares, túbulos colectores renales (TCR), mucosa gástrica/intestinal</strong>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="section-head">
+        <div class="icon-badge teal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <div>
+          <h2>¿Qué incluye y qué NO incluye?</h2>
+          <div class="section-sub">Límites legales, éticos y científicos claros desde el primer día</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="callout ok" style="margin-top:0;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <div>
+            <strong>Lo que SÍ se publicará en abierto</strong>
+            <ul>
+              <li>Tablas lógicas con los 52 programas biológicos y sus 5 leyes.</li>
+              <li>Mapa de 12 constelaciones y diccionario trilingüe (alemán, inglés, español).</li>
+              <li>20 resúmenes de casos clínicos anónimos con cita de archivo y línea.</li>
+              <li>Puentes anatómicos estándar y código fuente del buscador (MCP).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout warn" style="margin-top:0;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <div>
+            <strong>Lo que NO se incluye ni se debe hacer</strong>
+            <ul>
+              <li><strong>No incluye libros completos:</strong> los textos íntegros del Dr. Hamer conservan sus derechos de autor (<em>Amici di Dirk</em>) y no se suben a repositorios abiertos.</li>
+              <li><strong>No es un consultor médico:</strong> ninguna máquina ni base de datos sustituye la lectura directa de la obra ni el criterio humano responsable.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="section-head">
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </div>
+        <div>
+          <h2>Próximos enlaces públicos del proyecto</h2>
+          <div class="section-sub">Paquete verificado y listo para publicarse; aquí añadiremos las URLs definitivas</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="repo-card">
+          <div class="repo-head">
+            <span class="repo-status ready">Listo para subir</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>Hugging Face Datasets</h3>
+          <p>Tablas Parquet de los 52 programas SBS, 12 constelaciones y 20 casos probadas con <code>datasets.load_dataset</code>.</p>
+          <code>Enlace pendiente de publicación</code>
+        </div>
+
+        <div class="repo-card">
+          <div class="repo-head">
+            <span class="repo-status ready">Listo para subir</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          </div>
+          <h3>GitHub (Código, Esquemas y MCP)</h3>
+          <p>Scripts reproducibles (MIT), esquemas JSON/LinkML, diccionario SKOS y servidor de consulta MCP.</p>
+          <code>Enlace pendiente de publicación</code>
+        </div>
+
+        <div class="repo-card">
+          <div class="repo-head">
+            <span class="repo-status ready">Activo en NotebookLM</span>
+            <button type="button" class="copy-btn" data-copy="379a2207-6049-43d9-be7f-bca53ee35051">Copiar ID</button>
+          </div>
+          <h3>Cuaderno Documental de Estudio (Solo Lectura)</h3>
+          <p>Archivo público en NotebookLM sobre las 211 fuentes originales con reglas estrictas contra distorsiones.</p>
+          <code>ID: 379a2207-6049-43d9-be7f-bca53ee35051</code>
+        </div>
+
+        <div class="repo-card">
+          <div class="repo-head">
+            <span class="repo-status">Roadmap P2</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          </div>
+          <h3>Archivo Descentralizado (IPFS)</h3>
+          <p>Empaquetado en bloques IPLD/CIDv1 a partir de los manifiestos criptográficos ya generados.</p>
+          <code>Enlace futuro IPFS / Gateway</code>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PESTAÑA 2: REALIDAD TÉCNICA (ARQUITECTURA, DATOS Y AUDITORÍA)        -->
+  <!-- ===================================================================== -->
+  <section id="panel-tecnico" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-tecnico">
+
+    <div class="grid-4 reveal">
+      <div class="kpi">
+        <div class="kpi-top">
+          <span class="num" data-count="211">211 / 210</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <div class="lbl">Archivos <code>.md</code> en <code>02_</code> (210 fuentes + índice; paridad con NLM <code>379a2207</code>)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-top">
+          <span class="num">52 · 12 · 20</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+        </div>
+        <div class="lbl">SBS en matriz · Aristas constelación · Casos clínicos graduados</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-top">
+          <span class="num">197</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+        </div>
+        <div class="lbl">Mapeos SSSOM (51 FMA exactos, Fungi 4751, 7 MeSH fases, SNOMED pending)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-top">
+          <span class="num">208 / 208</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        </div>
+        <div class="lbl">Artefactos verificados SHA-256 en <code>MANIFEST_GLOBAL</code> (E2E OK)</div>
+      </div>
+    </div>
+
+    <article class="card reveal">
+      <div class="section-head">
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <div>
+          <h2>1. Arquitectura real en disco y linaje del pipeline</h2>
+          <div class="section-sub">Orquestación acíclica determinista mediante <code>python scripts_computabilidad/run_all.py</code></div>
+        </div>
+      </div>
+
+      <p>
+        Todo el pipeline computable vive en <code>scripts_computabilidad/</code> con rutas relativas portables y admite <code>--with-clean</code> y <code>--skip-ontology-api</code> con reinyección <code>--offline-from-bridge</code>. Pulsa cualquier etapa del flujo para inspeccionar su contrato:
+      </p>
+
+      <div class="pipeline-flow" role="group" aria-label="Etapas del pipeline">
+        <button type="button" class="pipe-node active" data-pipe="01">
+          <code>01_fuentes</code>
+          <small>Backup crudo (229+230)</small>
+        </button>
+        <span class="pipe-arrow" aria-hidden="true">→</span>
+        <button type="button" class="pipe-node" data-pipe="02">
+          <code>02_corpus</code>
+          <small>211 .md inmutables</small>
+        </button>
+        <span class="pipe-arrow" aria-hidden="true">→</span>
+        <button type="button" class="pipe-node" data-pipe="06">
+          <code>06_limpio</code>
+          <small>143 libros + 27 SBS</small>
+        </button>
+        <span class="pipe-arrow" aria-hidden="true">→</span>
+        <button type="button" class="pipe-node" data-pipe="07">
+          <code>07_datasets</code>
+          <small>Parquet · SSSOM · SKOS</small>
+        </button>
+        <span class="pipe-arrow" aria-hidden="true">→</span>
+        <button type="button" class="pipe-node" data-pipe="08">
+          <code>08_agentes</code>
+          <small>MCP · IPLD · MANIFEST</small>
+        </button>
+      </div>
+
+      <div id="pipe-detail" class="pipe-detail" aria-live="polite">
+        <strong><code>01_fuentes_originales_backup/</code> · Capa de origen crudo:</strong> 229 archivos <code>.txt</code> + 230 <code>.json</code> sin normalización Markdown previa. Se excluye del paquete público en <code>.gitignore</code> por copyright original.
+      </div>
+
+      <div class="filter-row">
+        <strong>Inventario completo por carpeta:</strong>
+        <div class="filter-group" role="group" aria-label="Filtrar capas por visibilidad">
+          <button type="button" class="filter-pill active" data-filter="all">Todas (7)</button>
+          <button type="button" class="filter-pill" data-filter="public">Públicas (3)</button>
+          <button type="button" class="filter-pill" data-filter="private">Privadas / Excluidas (4)</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Capa / Carpeta</th>
+              <th>Contenido real verificado</th>
+              <th>Estado de publicación</th>
+            </tr>
+          </thead>
+          <tbody id="layers-tbody">
+            <tr data-scope="private">
+              <td><code>01_fuentes_originales_backup/</code></td>
+              <td>229 <code>.txt</code> + 230 <code>.json</code> crudos originales (sin tablas Markdown ni HTML previas).</td>
+              <td><span class="scope-tag priv">Privado · Excluido (<code>.gitignore</code>)</span></td>
+            </tr>
+            <tr data-scope="private">
+              <td><code>02_corpus_hamer_reestructurado/</code></td>
+              <td>211 <code>.md</code> + <code>MANIFEST_REESTRUCTURADO.json</code> (212 ficheros, 1.964.006 palabras, paridad 1:1 con NLM <code>379a2207</code>).</td>
+              <td><span class="scope-tag priv">Privado · Inmutable · Excluido</span></td>
+            </tr>
+            <tr data-scope="private">
+              <td><code>06_corpus_limpio_multilingue/</code></td>
+              <td>Limpieza determinista (sin LLM): 143 libros (similitud mín. 0,9976; 701 <code>U+FFFD</code> heredados de fuente solo en <em>Kurze Einführung</em>) + 27 SBS (fidelidad palabra a palabra 27/27).</td>
+              <td><span class="scope-tag priv">Privado · Excluido (<code>.gitignore</code>)</span></td>
+            </tr>
+            <tr data-scope="public">
+              <td><code>07_datasets_estructurados/</code></td>
+              <td>Parquet + JSON + JSON-LD + LinkML + SSSOM + SKOS + DuckPGQ SQL + Croissant + Dataset Card HF. Cargado con <code>datasets.load_dataset</code> v5.2.0 (3/3 configs OK).</td>
+              <td><span class="scope-tag pub">Público (CC BY 4.0)</span></td>
+            </tr>
+            <tr data-scope="public">
+              <td><code>08_publicacion_agentes/</code></td>
+              <td><code>llms.txt</code>, <code>llms-full.txt</code> (incl. 12 constelaciones), <code>mcp_server_gh.py</code> (6 tools), <code>ro-crate-metadata.json</code>, <code>ipld_manifest_dag.json</code>, <code>MANIFEST_GLOBAL</code>.</td>
+              <td><span class="scope-tag pub">Público (CC BY 4.0 / MIT)</span></td>
+            </tr>
+            <tr data-scope="public">
+              <td><code>scripts_computabilidad/</code></td>
+              <td>Scripts <code>00..09</code> + <code>run_all.py</code> (orquestador + batería E2E + carga HF).</td>
+              <td><span class="scope-tag pub">Público (MIT License)</span></td>
+            </tr>
+            <tr data-scope="private">
+              <td><code>04_</code> / <code>05_</code> / <code>_legacy/</code> / <code>cerebro/</code></td>
+              <td>Prototipos lúdicos, 16 scripts ETL iniciales archivados (0 imports activos) y memoria operativa/configuración NLM.</td>
+              <td><span class="scope-tag priv">Fuera del paquete abierto</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="section-head">
+        <div class="icon-badge gold">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div>
+          <h2>2. Fidelidad doctrinal GH y blindaje epistemológico (<code>AGENTS.md</code>)</h2>
+          <div class="section-sub">Hallazgos auditados contra el corpus alemán de la Germanische Heilkunde (GH)</div>
+        </div>
+      </div>
+
+      <div class="split-media" style="margin-bottom:1rem;">
+        <div>
+          <p style="margin-top:0;">
+            Durante las auditorías cruzadas (Sonnet 5.5 Medium / Opus 5.5 Medium) y el saneamiento posterior se validaron y corrigieron los 6 ejes doctrinales críticos frente a los textos originales.
+          </p>
+          <div class="acc-toolbar">
+            <button type="button" class="copy-btn" id="acc-expand-all">Expandir todo</button>
+            <button type="button" class="copy-btn" id="acc-collapse-all">Contraer todo</button>
+          </div>
+        </div>
+        <figure class="media-frame" style="margin:0;">
+          <img src="./assets/neuroanatomy_atlas.jpg" alt="Modelo anatómico sagital translúcido del cerebro humano: corteza, sustancia blanca, cerebelo y tronco cerebral" loading="lazy">
+          <figcaption class="media-caption">
+            Relés cerebrales en GH: Tronco Cerebral, Mesencéfalo, Cerebelo, Sustancia Blanca y Corteza Cerebral.
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="acc-item open">
+        <button type="button" class="acc-trigger" aria-expanded="true">
+          <span class="acc-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+            Reclasificación del miometrio (<code>SBS_MESO_TRONCO_MIOMETRIO</code>)
+          </span>
+          <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="acc-body">
+          Corregido frente a <code>02_SBS_18_PROSTATA_Y_UTERO.md:450-454, 714-746</code>. Pertenece a la 5.ª categoría documentada <code>Mesodermo (Mittelhirn / Musculatura lisa)</code>, regido por Mesencéfalo/Tronco Cerebral, con crecimiento en <code>ca-Phase</code> (mioma), conflicto literal <code>Selbstwerteinbruch-Konflikt des «Nicht-schwanger-seins»</code>, sin Grupo de Lujo ni lateralidad cruzada.
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button type="button" class="acc-trigger" aria-expanded="false">
+          <span class="acc-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg>
+            Trazabilidad literal por término (<code>provenance_terminologica</code>)
+          </span>
+          <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="acc-body">
+          El indexador excluye cabeceras YAML (0 anclas en frontmatter, todas <code>linea &gt; 20</code>). Resultado verificado sobre los 52 SBS: <code>organo_de</code> (35 literales exactos + 17 subtérminos parciales, 0 sin verificar) y <code>dhs_de</code> (41 literales exactos + 3 subtérminos + 8 glosas descriptivas marcadas explícitamente como no literales).
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button type="button" class="acc-trigger" aria-expanded="false">
+          <span class="acc-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Honestidad de procedencia (<code>procedencia_facetas</code>)
+          </span>
+          <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="acc-body">
+          Las facetas estructuradas de fases y sentido biológico se declaran explícitamente como canon curado de GH frente a la monografía citada, evitando simular extracción automática línea a línea. En <code>tabla_cientifica_coverage.json</code>, <code>completitud_de_campos_pct: 100.0</code> (260/260 celdas) va separado de <code>ancla_literal_por_eje</code> (<code>0/260</code>).
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button type="button" class="acc-trigger" aria-expanded="false">
+          <span class="acc-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>
+            Microbios de 4.ª Ley y saneamiento taxonómico
+          </span>
+          <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="acc-body">
+          Cerebelo restringido a micobacterias Tbc y bacterias auxiliares (<code>05_DOCTRINA_05_P02:201, 239</code>); retirado <code>NCBITaxon</code> de constelaciones psíquicas; retirado <code>Candida albicans</code> por órgano manteniendo <code>Fungi</code> (<code>NCBITaxon:4751</code>) únicamente en Endodermo.
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button type="button" class="acc-trigger" aria-expanded="false">
+          <span class="acc-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M8.59 7.41 15.42 16.59"/><path d="M15.41 7.41 8.59 16.59"/></svg>
+            Constelaciones cerebrales (<code>constellation_edges</code>)
+          </span>
+          <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="acc-body">
+          Corregida <code>CONST_GH_12_STOP_MADURACION</code> a par territorial (<code>CORONARIAS_ART</code> + <code>LARINGE</code>), marcada <code>CONST_GH_02</code> (<em>Emotionaler Tod</em>) como <code>no_documentado_explicitamente_en_02_sbs_23</code>, y añadidas citas reales para <em>Consecutio</em>, <em>Rösselsprung</em> y <em>Hängende Heilung</em>.
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button type="button" class="acc-trigger" aria-expanded="false">
+          <span class="acc-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg>
+            Casos clínicos graduados y bifurcación A/B (<code>clinical_cases</code>)
+          </span>
+          <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="acc-body">
+          20/20 <code>cita_breve</code> verificadas dentro de su rango de líneas; 15/15 casos sin lateralidad o estado hormonal completo generan automáticamente <code>bifurcacion_obligatoria_gh</code> (Hipótesis A diestro / Hipótesis B zurdo), incluyendo <code>CASE_GH_TEST_03_GICHT_TCR_CT</code> corregido a <code>no_consta</code>.
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="section-head">
+        <div class="icon-badge teal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <div>
+          <h2>3. Puente ontológico, SKOS y servidor MCP</h2>
+          <div class="section-sub">Interoperabilidad semántica sin contaminar la semántica clínica propia de GH</div>
+        </div>
+      </div>
+
+      <ul>
+        <li><strong>Puente anatómico/taxonómico/fisiológico (<code>gh_ontology_mappings.sssom.tsv</code>, 197 filas):</strong> FMA exacto en 51/52 SBS (<code>Dentin-enamel junction</code> degradado a <code>relatedMatch</code> 0.65); MeSH anatómico filtrado antipatología; SNOMED CT explícitamente <code>semapv:Unmapped</code> (requiere licencia UMLS); 7 descriptores MeSH fisiológicos (<em>Sympathetic</em> <code>D013564</code>, <em>Parasympathetic</em> <code>D010275</code>, <em>Hyperplasia</em>, <em>Osteolysis</em>, <em>Ulcer</em>, <em>Edema</em>, <em>Necrosis</em>) ligados a sujetos reales (<code>gh:CaPhase</code>/<code>gh:PclAPhase</code>) como <code>skos:relatedMatch</code> (0.65) con <code>gh:epistemicScope="GH-only"</code>.</li>
+        <li><strong>Vocabulario SKOS trilingüe (<code>gh_terminology_skos.jsonld</code>):</strong> 17 conceptos nucleares con URIs canónicas (incl. <code>gh:epistemicScope="GH-only"</code> en fases) + 52 SBS + 12 constelaciones alineadas en <code>de</code>, <code>en</code> y <code>es</code>.</li>
+        <li><strong>Servidor MCP de solo lectura (<code>mcp_server_gh.py</code>):</strong> 6 herramientas verificadas en ejecución, con cita literal verificable y campo explícito <code>alcance_cita</code>:</li>
+      </ul>
+
+      <div class="mcp-chips" aria-label="Herramientas del servidor MCP">
+        <span class="mcp-chip">consultar_sbs</span>
+        <span class="mcp-chip">listar_por_hoja_embrionaria</span>
+        <span class="mcp-chip">consultar_puente_ontologico</span>
+        <span class="mcp-chip">consultar_casos_clinicos</span>
+        <span class="mcp-chip">consultar_constelaciones</span>
+        <span class="mcp-chip">obtener_cita_literal</span>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="section-head">
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <div>
+          <h2>4. Trazabilidad criptográfica (<code>ipld_manifest_dag.json</code> y <code>MANIFEST_GLOBAL</code>)</h2>
+          <div class="section-sub">Raíces deterministas re-derivables por terceros sin herramientas propietarias</div>
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+        <span style="font-size:0.9rem; color:var(--muted);">Definición canónica de las tres raíces SHA-256:</span>
+        <button type="button" class="copy-btn" id="copy-roots-btn">Copiar fórmulas</button>
+      </div>
+
+      <pre id="roots-code">claimRoot         = sha256("\n".join(sorted(f"{id_archivo}:{sha256_literal}")))       # 210 fuentes MANIFEST_REESTRUCTURADO
+corpusRoot_actual = sha256("\n".join(sorted(f"{file_name}:{sha256_archivo_actual}")))  # 210 .md reales en 02_ (+ indice_general_sha256 aparte)
+derivativesRoot   = sha256("\n".join(sorted(f"{relative_path}:{sha256}")))             # 206 artefactos (06_+07_+08_+scripts+LICENSE+README)</pre>
+
+      <div class="callout ok">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        <div>
+          <strong>Estado de certificación (Claude Opus 5.5 Medium · <code>auditoria_e1_e2_prepublicacion.md</code>):</strong><br>
+          <code>APROBADO PARA PUBLICACIÓN DE DERIVADOS (HF / GitHub) — SIN RESERVAS P0 NI DE HIGIENE.</code>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="section-head">
+        <div class="icon-badge gold">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18"/><path d="M3 7h18"/><path d="M5 7l-2 7h4l-2-7z"/><path d="M19 7l-2 7h4l-2-7z"/></svg>
+        </div>
+        <div>
+          <h2>5. Licenciamiento dual y Roadmap P1/P2</h2>
+          <div class="section-sub">Separación estricta entre derivados estructurados abiertos y obra protegida</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="feature-card">
+          <h3>Licencia Dual (<code>LICENSE</code>)</h3>
+          <p>
+            <strong><code>CC BY 4.0</code></strong> sobre estructura, esquemas y anotaciones de <code>07_</code>/<code>08_</code> y documentación; <strong><code>MIT License</code></strong> (texto completo) sobre <code>scripts_computabilidad/</code> y <code>mcp_server_gh.py</code>. Quedan expresamente fuera de cesión abierta <code>01_</code>, <code>02_</code>, <code>06_</code>, <code>00_INDICE_GENERAL_HAMER.md</code>, <code>04_</code>, <code>05_</code> y el texto literal de las 20 <code>cita_breve</code> (~985 palabras bajo derecho de cita documental, copyright <em>Amici di Dirk</em>).
+          </p>
+        </div>
+        <div class="feature-card">
+          <h3>Roadmap P1/P2 (no bloqueante v1.0)</h3>
+          <p>
+            Relaciones SKOS <code>broader/narrower</code> y URIs resolubles (<code>w3id</code>/Pages); <code>url</code>, <code>citeAs</code> y <code>recordSets</code> adicionales en Croissant validados con <code>mlcroissant</code>; ejecución de <code>load_dataset</code> en CI de GitHub Actions; traducción EN párrafo a párrafo de textos completos (sujeta a derechos) y empaquetado IPFS CAR/CIDv1 real.
+          </p>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+</main>
+
+<button id="back-top" class="back-top" type="button" aria-label="Volver arriba">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<footer>
+  Germanische Heilkunde (GH) — Proyecto de Preservación y Computabilidad · Documentación verificada E2E (208/208 SHA-256).
+</footer>
+
+<script>
+  (function () {
+    document.documentElement.classList.add("js-ready");
+
+    // 1. PESTAÑAS + HASH URL + NAVEGACIÓN POR TECLADO
+    const btnGeneral = document.getElementById("tab-btn-general");
+    const btnTecnico = document.getElementById("tab-btn-tecnico");
+    const panelGeneral = document.getElementById("panel-general");
+    const panelTecnico = document.getElementById("panel-tecnico");
+
+    const pairs = [
+      { btn: btnGeneral, panel: panelGeneral, key: "general" },
+      { btn: btnTecnico, panel: panelTecnico, key: "tecnico" }
+    ];
+
+    function revealVisibleItems() {
+      document.querySelectorAll(".tab-panel.active .reveal").forEach(function (el) {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.96) {
+          el.classList.add("is-visible");
+        }
+      });
+    }
+
+    function activateTab(targetKey, updateHash) {
+      pairs.forEach(function (item) {
+        const isActive = item.key === targetKey;
+        item.btn.setAttribute("aria-selected", isActive ? "true" : "false");
+        item.panel.classList.toggle("active", isActive);
+      });
+      if (updateHash) {
+        history.replaceState(null, "", "#" + targetKey);
+      }
+      setTimeout(revealVisibleItems, 30);
+    }
+
+    btnGeneral.addEventListener("click", function () { activateTab("general", true); });
+    btnTecnico.addEventListener("click", function () { activateTab("tecnico", true); });
+
+    [btnGeneral, btnTecnico].forEach(function (btn, idx, arr) {
+      btn.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+          const next = arr[(idx + 1) % arr.length];
+          next.click();
+          next.focus();
+        }
+      });
+    });
+
+    if (window.location.hash === "#tecnico") {
+      activateTab("tecnico", false);
+    }
+
+    // 2. TEMA CLARO / OSCURO PERSISTENTE
+    const themeToggle = document.getElementById("theme-toggle");
+    const iconSun = document.getElementById("theme-icon-sun");
+    const iconMoon = document.getElementById("theme-icon-moon");
+    const themeLabel = document.getElementById("theme-label");
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      const isDark = theme === "dark";
+      iconSun.style.display = isDark ? "block" : "none";
+      iconMoon.style.display = isDark ? "none" : "block";
+      themeLabel.textContent = isDark ? "Modo claro" : "Modo oscuro";
+    }
+
+    const savedTheme = localStorage.getItem("gh_portal_theme");
+    if (savedTheme === "dark" || savedTheme === "light") {
+      applyTheme(savedTheme);
+    }
+
+    themeToggle.addEventListener("click", function () {
+      const current = document.documentElement.getAttribute("data-theme");
+      const next = current === "dark" ? "light" : "dark";
+      localStorage.setItem("gh_portal_theme", next);
+      applyTheme(next);
+    });
+
+    // 3. INTERACTION OBSERVER + PROGRESO + VOLVER ARRIBA
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+    } else {
+      document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("is-visible"); });
+    }
+    revealVisibleItems();
+
+    const progressBar = document.getElementById("read-progress");
+    const backTopBtn = document.getElementById("back-top");
+
+    window.addEventListener("scroll", function () {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+      progressBar.style.width = pct + "%";
+      backTopBtn.classList.toggle("visible", window.scrollY > 360);
+    }, { passive: true });
+
+    backTopBtn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // 4. PASOS INTERACTIVOS (PESTAÑA 1)
+    const stepProofs = {
+      "1": "<strong>Verificación del Paso 1:</strong> 210 archivos fuente + 1 índice general en <code>02_corpus_hamer_reestructurado/</code> sumando <strong>1.964.006 palabras</strong> con paridad 1:1 respecto al cuaderno de estudio en NotebookLM.",
+      "2": "<strong>Verificación del Paso 2:</strong> limpieza determinista sin IA generativa sobre <strong>143 libros</strong> (similitud mínima de texto <strong>0,9976</strong>) y <strong>27 monografías SBS</strong> con fidelidad palabra a palabra verificada 27/27.",
+      "3": "<strong>Verificación del Paso 3:</strong> generación de tablas Parquet, JSON, JSON-LD, LinkML, SSSOM (<strong>197 mapeos</strong>) y vocabulario trilingüe SKOS sobre <strong>52 SBS</strong>, <strong>12 constelaciones</strong> y <strong>20 casos</strong>.",
+      "4": "<strong>Verificación del Paso 4:</strong> ejecución completa del pipeline <code>run_all.py</code>, comprobación de carga real con <code>datasets.load_dataset</code> v5.2.0 (3/3 configs OK) y <strong>208/208</strong> huellas SHA-256 intactas."
+    };
+
+    const stepBtns = document.querySelectorAll(".step-btn");
+    const stepProofBox = document.getElementById("step-proof-box");
+    stepBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        stepBtns.forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        const key = btn.getAttribute("data-step");
+        stepProofBox.innerHTML = stepProofs[key] || "";
+      });
+    });
+
+    // 5. EXPLORADOR DE HOJAS EMBRIONARIAS (PESTAÑA 1)
+    const germData = {
+      "endo": {
+        brain: "Tronco Cerebral (Stammhirn)",
+        ca: "Aumento celular (adenocarcinoma / función reforzada)",
+        pcl: "Reducción caseosa por hongos y micobacterias (Tbc)",
+        ex: "Alvéolos pulmonares, túbulos colectores renales (TCR), mucosa gástrica e intestinal"
+      },
+      "meso-ant": {
+        brain: "Cerebelo (Kleinhirn)",
+        ca: "Aumento celular (mesotelioma / proliferación protectora)",
+        pcl: "Reducción caseosa por micobacterias Tbc y bacterias auxiliares",
+        ex: "Dermis (corion), pleura, peritoneo, pericardio, glándulas mamarias"
+      },
+      "meso-med": {
+        brain: "Mesencéfalo / Tronco Cerebral (5.ª categoría documentada)",
+        ca: "Aumento de masa muscular lisa y tono local (ej. mioma uterino)",
+        pcl: "Normalización funcional; el tejido engrosado permanece sin reducción Tbc",
+        ex: "Miometrio (musculatura lisa del útero) y musculatura lisa intestinal/arterial"
+      },
+      "meso-nuevo": {
+        brain: "Sustancia Blanca Cerebral (Marklager)",
+        ca: "Disminución celular (osteólisis, necrosis tisular)",
+        pcl: "Reconstrucción celular con bacterias (callo óseo / quistes); Grupo de Lujo en sentido biológico",
+        ex: "Huesos y cartílagos, ganglios linfáticos, parénquima renal, miocardio, ovarios/testículos"
+      },
+      "ecto": {
+        brain: "Corteza Cerebral (Großhirnrinde)",
+        ca: "Ulceración (pérdida de tejido) o alteración funcional (ej. parálisis motora)",
+        pcl: "Reconstrucción celular epitelial con inflamación en pcl-A (sin micobacterias ni hongos); crisis epileptoide marcada",
+        ex: "Epidermis, conductos galactóforos, arterias coronarias, bronquios, laringe, esmalte dental"
+      }
+    };
+
+    const germBtns = document.querySelectorAll(".germ-btn");
+    const elBrain = document.getElementById("germ-brain");
+    const elCa = document.getElementById("germ-ca");
+    const elPcl = document.getElementById("germ-pcl");
+    const elEx = document.getElementById("germ-ex");
+
+    germBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        germBtns.forEach(function (b) { b.setAttribute("aria-selected", "false"); });
+        btn.setAttribute("aria-selected", "true");
+        const d = germData[btn.getAttribute("data-germ")];
+        if (d) {
+          elBrain.textContent = d.brain;
+          elCa.textContent = d.ca;
+          elPcl.textContent = d.pcl;
+          elEx.textContent = d.ex;
+        }
+      });
+    });
+
+    // 6. EXPLORADOR DE PIPELINE (PESTAÑA 2)
+    const pipeDetails = {
+      "01": "<strong><code>01_fuentes_originales_backup/</code> · Capa de origen crudo:</strong> 229 archivos <code>.txt</code> + 230 <code>.json</code> sin normalización Markdown previa. Se excluye del paquete público en <code>.gitignore</code> por copyright original.",
+      "02": "<strong><code>02_corpus_hamer_reestructurado/</code> · Corpus maestro inmutable:</strong> 211 archivos <code>.md</code> + <code>MANIFEST_REESTRUCTURADO.json</code> (1.964.006 palabras). Solo lectura; base de las citas literales y del ancla <code>corpusRoot_actual</code>.",
+      "06": "<strong><code>06_corpus_limpio_multilingue/</code> · Saneamiento determinista:</strong> 143 libros limpios (similitud mín. 0,9976) + 27 monografías SBS (fidelidad palabra a palabra 27/27) procesados por script <code>01_clean_corpus.py</code> sin LLM.",
+      "07": "<strong><code>07_datasets_estructurados/</code> · Capa abierta de datos y ontologías:</strong> Parquet + JSON + JSON-LD + LinkML + <code>gh_ontology_mappings.sssom.tsv</code> (197 filas) + <code>gh_terminology_skos.jsonld</code> + DuckPGQ + Croissant. Carga real verificada en <code>datasets</code> v5.2.0.",
+      "08": "<strong><code>08_publicacion_agentes/</code> · Publicación verificable para agentes:</strong> <code>llms.txt</code>, <code>llms-full.txt</code>, <code>mcp_server_gh.py</code> (6 tools solo lectura), <code>ro-crate-metadata.json</code>, <code>ipld_manifest_dag.json</code> y <code>MANIFEST_GLOBAL_COMPUTABILIDAD.json</code> (208/208 SHA-256)."
+    };
+
+    const pipeNodes = document.querySelectorAll(".pipe-node");
+    const pipeDetailEl = document.getElementById("pipe-detail");
+    pipeNodes.forEach(function (node) {
+      node.addEventListener("click", function () {
+        pipeNodes.forEach(function (n) { n.classList.remove("active"); });
+        node.classList.add("active");
+        const key = node.getAttribute("data-pipe");
+        pipeDetailEl.innerHTML = pipeDetails[key] || "";
+      });
+    });
+
+    // 7. FILTRO DE TABLA DE CAPAS (PESTAÑA 2)
+    const filterPills = document.querySelectorAll(".filter-pill");
+    const layerRows = document.querySelectorAll("#layers-tbody tr");
+    filterPills.forEach(function (pill) {
+      pill.addEventListener("click", function () {
+        filterPills.forEach(function (p) { p.classList.remove("active"); });
+        pill.classList.add("active");
+        const filter = pill.getAttribute("data-filter");
+        layerRows.forEach(function (row) {
+          const scope = row.getAttribute("data-scope");
+          row.classList.toggle("hidden-row", filter !== "all" && scope !== filter);
+        });
+      });
+    });
+
+    // 8. ACORDEONES DE FIDELIDAD DOCTRINAL (PESTAÑA 2)
+    const accItems = document.querySelectorAll(".acc-item");
+    accItems.forEach(function (item) {
+      const trigger = item.querySelector(".acc-trigger");
+      trigger.addEventListener("click", function () {
+        const isOpen = item.classList.toggle("open");
+        trigger.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      });
+    });
+
+    document.getElementById("acc-expand-all").addEventListener("click", function () {
+      accItems.forEach(function (item) {
+        item.classList.add("open");
+        item.querySelector(".acc-trigger").setAttribute("aria-expanded", "true");
+      });
+    });
+
+    document.getElementById("acc-collapse-all").addEventListener("click", function () {
+      accItems.forEach(function (item) {
+        item.classList.remove("open");
+        item.querySelector(".acc-trigger").setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // 9. BOTONES COPIAR AL PORTAPAPELES
+    function wireCopy(btn, getTextFn) {
+      if (!btn) return;
+      const originalText = btn.textContent;
+      btn.addEventListener("click", function () {
+        const val = getTextFn(btn);
+        if (!navigator.clipboard) return;
+        navigator.clipboard.writeText(val).then(function () {
+          btn.textContent = "Copiado ✓";
+          btn.classList.add("copied");
+          setTimeout(function () {
+            btn.textContent = originalText;
+            btn.classList.remove("copied");
+          }, 1800);
+        });
+      });
+    }
+
+    document.querySelectorAll(".copy-btn[data-copy]").forEach(function (b) {
+      wireCopy(b, function (el) { return el.getAttribute("data-copy"); });
+    });
+
+    wireCopy(document.getElementById("copy-roots-btn"), function () {
+      return document.getElementById("roots-code").textContent;
+    });
+  })();
+</script>
+
+</body>
+</html>

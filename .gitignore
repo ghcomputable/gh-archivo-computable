@@ -1,0 +1,17 @@
+# Exclusiones obligatorias de copyright y archivos privados (solo publicar derivados 07_, 08_, scripts_computabilidad/, LICENSE, README.md)
+01_fuentes_originales_backup/
+02_corpus_hamer_reestructurado/
+06_corpus_limpio_multilingue/
+00_INDICE_GENERAL_HAMER.md
+
+# Proyectos lúdicos aparte y archivos históricos/operativos locales
+04_proyectos_ludicos/
+05_juego_oca_trivial_5lb/
+_legacy/
+cerebro/
+tmp*/
+__pycache__/
+*.pyc
+.vercel/
+04_proyectos_ludicos.zip
+.agents/

@@ -1,0 +1,1888 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.1/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.1"
+      },
+      "about": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "name": "Germanische Heilkunde (GH) — Research Object Crate",
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "hasPart": [
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P01.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P02.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P03.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P04.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P05.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P06.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P07.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P08.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P01.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P02.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P03.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P04.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P05.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P06.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P07.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P08.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P09.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P10.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P11.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P12.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P13.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P14.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P15.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P16.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P17.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P18.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P19.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P20.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_2_P01.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_2_P02.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P01.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P02.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P03.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P04.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P05.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P06.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P07.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P08.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P09.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P10.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P11.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P12.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P13.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P14.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P15.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P16.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P17.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P18.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P19.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P01.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P02.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P03.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P04.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P05.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P06.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P07.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P08.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P09.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P10.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P11.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P12.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P13.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P14.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P15.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P16.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P17.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P18.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P19.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P20.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_2_P01.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_2_P02.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P01.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P02.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P03.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P04.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P05.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P06.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P07.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P08.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P09.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P10.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P11.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P12.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P01.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P02.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P03.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P04.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P05.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P06.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P07.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P08.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P09.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P10.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P01.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P02.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P03.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P04.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P05.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P06.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P07.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P08.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P09.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P10.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P11.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P12.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P13.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P14.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P15.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P16.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P17.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P18.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P19.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P20.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P01.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P02.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P03.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P04.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P05.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P06.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P07.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P08.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P09.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P10.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P11.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P12.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P13.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P14.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P15.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P16.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P17.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P01.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P02.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P03.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P04.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P05.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P06.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P07.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P08.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P09.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P10.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P11.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P12.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P13.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/01_libros_limpios/BOOKS_OCR_AUDIT_MANIFEST.json"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_00_PRINCIPIOS_GENERALES_PROGRAMAS_SBS.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_01_CORAZON_INFARTO_Y_CORONARIAS.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_02_RINON_COLECTORES_Y_PARENQUIMA.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_03_PULMON_ALVEOLOS_Y_BRONQUIOS.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_04_LARINGE_BRONQUIOS_Y_ASMA.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_05_HUESOS_ARTICULACIONES_Y_LEUCEMIA.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_06_HIGADO_Y_VIAS_BILIARES.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_07_ESTOMAGO_Y_DUODENO.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_08_INTESTINO_DELGADO_Y_COLON.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_10_PANCREAS_Y_DIABETES.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_11_MAMA_DUCTAL_Y_LOBULILLAR.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_12_PIEL_EPIDERMIS_DERMIS_Y_MELANOMA.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_13_OJOS_RETINA_CORNEA_Y_CRISTALINO.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_14_OIDO_Y_TINNITUS.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_15_DIENTES_ESMALTE_Y_DENTINA.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_16_VEJIGA_Y_VIAS_URINARIAS.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_17_TESTICULOS_Y_OVARIOS.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_18_PROSTATA_Y_UTERO.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_19_TIROIDES_Y_PARATIROIDES.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_20_ESOFAGO.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_21_GANGLIOS_LINFATICOS_Y_HODGKIN.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_22_SISTEMA_NERVIOSO_Y_MOTRICIDAD.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_23_PSIQUISMO_Y_CONSTELACIONES.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_24_SINDROME_TUBULOS_COLECTORES.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_25_BOCA_Y_FARINGE.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_26_NARIZ_Y_SENOS_PARANASALES.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_27_MESOTELIOS_PLEURA_Y_PERITONEO.md"
+        },
+        {
+          "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/CLEANING_AUDIT_MANIFEST.json"
+        },
+        {
+          "@id": "07_datasets_estructurados/clinical_cases.jsonl"
+        },
+        {
+          "@id": "07_datasets_estructurados/clinical_cases.parquet"
+        },
+        {
+          "@id": "07_datasets_estructurados/clinical_cases_audit.json"
+        },
+        {
+          "@id": "07_datasets_estructurados/constellation_edges.json"
+        },
+        {
+          "@id": "07_datasets_estructurados/constellation_edges.parquet"
+        },
+        {
+          "@id": "07_datasets_estructurados/croissant_gh_metadata.json"
+        },
+        {
+          "@id": "07_datasets_estructurados/gh_ontology_mappings.sssom.tsv"
+        },
+        {
+          "@id": "07_datasets_estructurados/gh_terminology_skos.jsonld"
+        },
+        {
+          "@id": "07_datasets_estructurados/ontology_bridge.jsonld"
+        },
+        {
+          "@id": "07_datasets_estructurados/README.md"
+        },
+        {
+          "@id": "07_datasets_estructurados/sbs_knowledge_graph.jsonld"
+        },
+        {
+          "@id": "07_datasets_estructurados/sbs_matrix.json"
+        },
+        {
+          "@id": "07_datasets_estructurados/sbs_matrix.parquet"
+        },
+        {
+          "@id": "07_datasets_estructurados/schemas/clinical_cases.schema.json"
+        },
+        {
+          "@id": "07_datasets_estructurados/schemas/gh_schema.yaml"
+        },
+        {
+          "@id": "07_datasets_estructurados/schemas/sbs_matrix.schema.json"
+        },
+        {
+          "@id": "07_datasets_estructurados/sql/duckpgq_constellations.sql"
+        },
+        {
+          "@id": "07_datasets_estructurados/tabla_cientifica_coverage.json"
+        },
+        {
+          "@id": "08_publicacion_agentes/ipld_manifest_dag.json"
+        },
+        {
+          "@id": "08_publicacion_agentes/llms-full.txt"
+        },
+        {
+          "@id": "08_publicacion_agentes/llms.txt"
+        },
+        {
+          "@id": "08_publicacion_agentes/mcp_server_gh.py"
+        },
+        {
+          "@id": "scripts_computabilidad/00_clean_sbs_sources.py"
+        },
+        {
+          "@id": "scripts_computabilidad/01_extract_sbs_matrix.py"
+        },
+        {
+          "@id": "scripts_computabilidad/02_map_medical_ontologies.py"
+        },
+        {
+          "@id": "scripts_computabilidad/03_extract_clinical_cases.py"
+        },
+        {
+          "@id": "scripts_computabilidad/04_build_llms_txt_and_manifest.py"
+        },
+        {
+          "@id": "scripts_computabilidad/05_build_constellation_graph.py"
+        },
+        {
+          "@id": "scripts_computabilidad/06_build_sssom_mappings.py"
+        },
+        {
+          "@id": "scripts_computabilidad/07_clean_books_ocr_diff.py"
+        },
+        {
+          "@id": "scripts_computabilidad/08_build_ipld_bundle.py"
+        },
+        {
+          "@id": "scripts_computabilidad/09_build_multilingual_skos.py"
+        },
+        {
+          "@id": "scripts_computabilidad/run_all.py"
+        },
+        {
+          "@id": "LICENSE"
+        },
+        {
+          "@id": "README.md"
+        }
+      ]
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P01.md",
+      "@type": "File",
+      "contentSize": 77236,
+      "sha256": "77958c6f11a4ec28928c1f67296d9815a05095e52011809b2f33906447c4020c"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P02.md",
+      "@type": "File",
+      "contentSize": 77175,
+      "sha256": "944cdf25a12a76da4a20c0baee32c6e17db98c0291ce095eb1fbb8f9d1009512"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P03.md",
+      "@type": "File",
+      "contentSize": 76651,
+      "sha256": "3719792680c1606a8314875b598ff1f6f761367f0aef0ca9a39202f36416464c"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P04.md",
+      "@type": "File",
+      "contentSize": 75885,
+      "sha256": "9b9a49e192069a3a9e6bf9bf9deb02cbdbaace72a5a5bfed92ef17e0a4f2f020"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P05.md",
+      "@type": "File",
+      "contentSize": 76185,
+      "sha256": "6ffc2c34805202f3768c10abb27f21685ba22468a34d2aa3b716bcc13a7bea99"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P06.md",
+      "@type": "File",
+      "contentSize": 77103,
+      "sha256": "d59a4f00a64bcfe8ab9abebbf59629222025d0087a8ed5c131f7692391d293ef"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P07.md",
+      "@type": "File",
+      "contentSize": 77493,
+      "sha256": "3f81629122a42a66c9cc110299da2f79f7a51cc4c1fa97f05c530326e77550ce"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_AIDS_MYTHOS_P08.md",
+      "@type": "File",
+      "contentSize": 76632,
+      "sha256": "9b88a7867c64dc2805400290e01438218ee028cf2c17ad2e2ab11a08a6e88fa9"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P01.md",
+      "@type": "File",
+      "contentSize": 80674,
+      "sha256": "68126c1b2245864ad0917091e01aaf1cafc28de1ba7986f28f841179605ba3a3"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P02.md",
+      "@type": "File",
+      "contentSize": 79647,
+      "sha256": "61fd84139d11e1c2e98f24eb04119104d97a27f713b2d6a06e6503331b475ec1"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P03.md",
+      "@type": "File",
+      "contentSize": 79832,
+      "sha256": "b628518e01c69f34daa74c92a45afb00dfd26d09297f33b4dea11661b6d2e3f0"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P04.md",
+      "@type": "File",
+      "contentSize": 80081,
+      "sha256": "dfc7b25722bbfc3424d41734b244194dbd3c117e2c9ba7bb992f51182eecffa9"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P05.md",
+      "@type": "File",
+      "contentSize": 79850,
+      "sha256": "df52a7818ced0b5023b25400cf00bef17eabfb10ed3998e48ecd0844a31b1238"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P06.md",
+      "@type": "File",
+      "contentSize": 80917,
+      "sha256": "2836475ca92b92a8f3df8ed88ae2e07a60206f6e389e89b9183bc5f48d252464"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P07.md",
+      "@type": "File",
+      "contentSize": 80215,
+      "sha256": "0078bbb951f3674b90ba783231dbbe410e9fcb8f85a6a41eec48992c104c32b6"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P08.md",
+      "@type": "File",
+      "contentSize": 80455,
+      "sha256": "040f2deb518a4dc71725b6542c2d60a2d2dfa6c095c11d0fd2cf8cb441b14c4c"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P09.md",
+      "@type": "File",
+      "contentSize": 79782,
+      "sha256": "7e5758582d56130e86db41e1c2a499dab1ef55f1f12e0488c86c710ed8bfd141"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P10.md",
+      "@type": "File",
+      "contentSize": 80681,
+      "sha256": "4015ca08d40ee388d04bc1f2e5f40255f388ec689a94f75bda1a38e0f69dd42e"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P11.md",
+      "@type": "File",
+      "contentSize": 80428,
+      "sha256": "5876108a27e519636aa455b12c45568f79e1f2613cb31b63dfe81e114c7eba09"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P12.md",
+      "@type": "File",
+      "contentSize": 80818,
+      "sha256": "c3c898d2bec54dccd9d8b79abd8e15d6efee12494393b93a319001506b2801b8"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P13.md",
+      "@type": "File",
+      "contentSize": 81155,
+      "sha256": "4ea54c65eafb4bd74327185982e5655636bff4b046178521ab8db0cf2ea1dbd7"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P14.md",
+      "@type": "File",
+      "contentSize": 80020,
+      "sha256": "3b07e76aa7634a6f09195807086f23caa1eb823c7a04ca762111cbe212a985c1"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P15.md",
+      "@type": "File",
+      "contentSize": 81036,
+      "sha256": "2556030667d011514bfae7202eecd1bb4fd6edd64491b5d361235e6d18ee0ee5"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P16.md",
+      "@type": "File",
+      "contentSize": 80553,
+      "sha256": "165f2ba4493a93cfad93e1180acc3e0c6b425548aa0acb007ba962bbf3870916"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P17.md",
+      "@type": "File",
+      "contentSize": 80319,
+      "sha256": "da6f0d2ddc2299a0cc8c281b394b1943c334ac187a550caae5372b25daea4b5d"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P18.md",
+      "@type": "File",
+      "contentSize": 81135,
+      "sha256": "73212146eb91dfb39d06b88d256c27e1e0fdb6e15c03d1be3787d7da7494d1c9"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P19.md",
+      "@type": "File",
+      "contentSize": 79520,
+      "sha256": "6385e6f0f7bcdb7efb8cce7dcf6e40a785efeda023a163196250c86611b51abb"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_1_P20.md",
+      "@type": "File",
+      "contentSize": 77244,
+      "sha256": "9ec99c9a8d71e4aa8c25a9fabb30fafc3156d2d1d42da7581c53f2e6e47b5a03"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_2_P01.md",
+      "@type": "File",
+      "contentSize": 57333,
+      "sha256": "50f761ce7eee41def98a4376dea08aad89038a3207727fdc872b4511060bb147"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_BLOG_DR_HAMER_VOL_2_P02.md",
+      "@type": "File",
+      "contentSize": 56684,
+      "sha256": "43bd2f7ae2794dce23957c64d0906f49940e1dff054fd6665be4e12bb6dd98b7"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P01.md",
+      "@type": "File",
+      "contentSize": 85707,
+      "sha256": "2df7bdaeb71ce7b73dd9723828eeffc2e186facccbcc3cdcca3a48dd5d5b5bf4"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P02.md",
+      "@type": "File",
+      "contentSize": 78056,
+      "sha256": "b4388dc8db7efe87347bd1cfd051d0454d401ef5ea8c59e99c40078072c3893c"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P03.md",
+      "@type": "File",
+      "contentSize": 79257,
+      "sha256": "95712ba32c5b9d9b3c3540093ae5fd49468f4233639a2cedddc5b0563af18a8a"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P04.md",
+      "@type": "File",
+      "contentSize": 80289,
+      "sha256": "7c737f52027e79968796e0f70b209d51f14475dc50507f02d854f513aa90cf19"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P05.md",
+      "@type": "File",
+      "contentSize": 71721,
+      "sha256": "bd98783e04239224d83179c7e68e6942bd6195cff8bc5a94bfe9c34893abdabc"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P06.md",
+      "@type": "File",
+      "contentSize": 70900,
+      "sha256": "2ab592765fd14bf91d4b0b6dbe280be7300c452d714405dd8373e55efc957c30"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P07.md",
+      "@type": "File",
+      "contentSize": 73180,
+      "sha256": "39708e2ad7d3e4c4035ba5ae2d0a87ef927d552469dfc9165ec136000a8a6b73"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P08.md",
+      "@type": "File",
+      "contentSize": 73000,
+      "sha256": "85127cb57bf46a1a51318cb9b018176b10e5bd4e9ba4e0284a0223e4932324fc"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P09.md",
+      "@type": "File",
+      "contentSize": 70402,
+      "sha256": "3639f39202abeb650bf2f075e745809f428c0d34ea68cd20b07cc41d92c3dc37"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P10.md",
+      "@type": "File",
+      "contentSize": 82108,
+      "sha256": "0568a40d109ee739b815e478ce196a3523da68d771de25ffae787cf52accac42"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P11.md",
+      "@type": "File",
+      "contentSize": 83711,
+      "sha256": "2bcb067b5275c68983cb7123a6794bdeefa5ac290a5f90737b6b6a9fe8b9b603"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P12.md",
+      "@type": "File",
+      "contentSize": 83355,
+      "sha256": "aa5b6e183ec75caa0cf44f250771fe6a0fa882f623e600004750c0ec5da1140d"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P13.md",
+      "@type": "File",
+      "contentSize": 82191,
+      "sha256": "a30f5998f476a66b160fd03fb6219dabaa23e9c1e499fa38e65071cc552acd22"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P14.md",
+      "@type": "File",
+      "contentSize": 82224,
+      "sha256": "90a681641e5ba5da1d45610854592bf5122b3d632bfead679db9779882fb8960"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P15.md",
+      "@type": "File",
+      "contentSize": 83510,
+      "sha256": "89dc2583cbfc5162399b65720c97cc64675ee024079148877eea0d23dc0409b6"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P16.md",
+      "@type": "File",
+      "contentSize": 82489,
+      "sha256": "6e98e11e40883322e1061330e4f9d1b864867e921439928792e325d927ddcb3b"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P17.md",
+      "@type": "File",
+      "contentSize": 82654,
+      "sha256": "97e1057284a5b3c627c01fa5995abe293df35b9217858abfec67138234d931b3"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P18.md",
+      "@type": "File",
+      "contentSize": 82783,
+      "sha256": "5264d233e30259b5b335b4c14875fd421e9e9115e12b9ce98884927e84553105"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_CANCER_MAMA_ES_P19.md",
+      "@type": "File",
+      "contentSize": 74155,
+      "sha256": "8997418d67660b1ace417bcda900652c5a5d2ec988558cd7ac0ec098314818cb"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P01.md",
+      "@type": "File",
+      "contentSize": 80134,
+      "sha256": "a8f4acc75109520b6e0bbf006b1ae26df830887f37a7758aa74a3f5a3e5ae6fe"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P02.md",
+      "@type": "File",
+      "contentSize": 79878,
+      "sha256": "2786df42d5a2e74ffc324cdec82e34dda5eb94ffb54c342b2d21073d60587d85"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P03.md",
+      "@type": "File",
+      "contentSize": 80231,
+      "sha256": "159f37e7dcf318f5d81eef1f0fb49bc54c5f1fc24ca05cd94598971f10ae3d91"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P04.md",
+      "@type": "File",
+      "contentSize": 80155,
+      "sha256": "ff21f9b68c927769427acbb3354609931075051abe8dcc8e66693cd848a55977"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P05.md",
+      "@type": "File",
+      "contentSize": 80405,
+      "sha256": "fad9f6fe25a3e726843b1d91f81110dd9838a315b0a90372145652d84eca73b0"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P06.md",
+      "@type": "File",
+      "contentSize": 80003,
+      "sha256": "4322d6d6a0d2053d8528dc1eabbc4a57b182436021621508e8bf06e178866259"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P07.md",
+      "@type": "File",
+      "contentSize": 79996,
+      "sha256": "b37bb0f469662915d1bf5622f48ccd69fa22235a7ae63242309794ec9ea62e75"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P08.md",
+      "@type": "File",
+      "contentSize": 80156,
+      "sha256": "70937d3d64fe5f55cb2a78469bd20d36de43addbfb76d886d52cfd9259638794"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P09.md",
+      "@type": "File",
+      "contentSize": 80269,
+      "sha256": "5c6af7fe373515ff3275826430ebb0a8535d93cb734e824d07400f3a66900008"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P10.md",
+      "@type": "File",
+      "contentSize": 80146,
+      "sha256": "768318296432ede1a1ef7c61b98408cb17227fe0c5919a56af7d90eb7ffcb084"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P11.md",
+      "@type": "File",
+      "contentSize": 80071,
+      "sha256": "f35e992eed8868bf96a7d80174e7d7ebc2f3fd90bc0b442b5e747c91f9292099"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P12.md",
+      "@type": "File",
+      "contentSize": 80279,
+      "sha256": "26ce5100e7cd116e6c97ae92d7ad930b5182932da1dc0a6e4cd9b17c2ae6be76"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P13.md",
+      "@type": "File",
+      "contentSize": 80366,
+      "sha256": "accbe67b68c1638a52711e9982597c2a79ba06a80d73b06d0217eeee6121394f"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P14.md",
+      "@type": "File",
+      "contentSize": 80062,
+      "sha256": "55504b727daad0b50de12a1ab062f997541abad7f94ae1ad59a1ad8f0e0c4784"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P15.md",
+      "@type": "File",
+      "contentSize": 80024,
+      "sha256": "e57378bde75d4992428954aab163699404bea750b50a7aa32d75c54abe578330"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P16.md",
+      "@type": "File",
+      "contentSize": 80086,
+      "sha256": "b24a02db353a9338121670acc89feb9c320db985a41069dc8f2935778b51fb5c"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P17.md",
+      "@type": "File",
+      "contentSize": 80088,
+      "sha256": "506db6f58d26095a73a79bfd3574009287372fa52175a9fcf0faa7192948a965"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P18.md",
+      "@type": "File",
+      "contentSize": 80035,
+      "sha256": "1dd3b6f35e0461c59e9b55f6397d5fb6e1ac14a3f1a388d345a3740742ffa799"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P19.md",
+      "@type": "File",
+      "contentSize": 80381,
+      "sha256": "da547ff4de40da6eda03f6ad296aaaf63275e55336bb37fda4fbad846e95e8a8"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_1_P20.md",
+      "@type": "File",
+      "contentSize": 77156,
+      "sha256": "4b29aa278f5879016d6b1ef225b9bebd6bc71139fcf689fd404b7a7e7d01d35b"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_2_P01.md",
+      "@type": "File",
+      "contentSize": 57238,
+      "sha256": "4262db5c15d3d4beae5acf316476162b1ac382a0320908052ed2dac51c3b5b10"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_COMPENDIO_WEB_GNM_VOL_2_P02.md",
+      "@type": "File",
+      "contentSize": 56589,
+      "sha256": "018731c18ce1cf9477cd5c5ae2651e66ee99b2c9d6a26017bf728a529243b7b0"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P01.md",
+      "@type": "File",
+      "contentSize": 79049,
+      "sha256": "771494c930b15d19f19344216388fcc098ab808029e374aa2a6aba776e8b65c4"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P02.md",
+      "@type": "File",
+      "contentSize": 78796,
+      "sha256": "78512b7da6501729a56b298f8938d6f1e5b7c0aecd41f7a9ba19dfa46eef6f8e"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P03.md",
+      "@type": "File",
+      "contentSize": 78997,
+      "sha256": "7e2b347a588ed1484f8c226f92eb200481a4e312893ba4396e8878db75883005"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P04.md",
+      "@type": "File",
+      "contentSize": 78774,
+      "sha256": "c8f5618252a766d7862971171896c78ec18597c61d92c79bc0e3f29a522188a0"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P05.md",
+      "@type": "File",
+      "contentSize": 79332,
+      "sha256": "762e3a0281ca9358e26209f8b1afaf9b69616103917b95c979ec835c86b0a17a"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P06.md",
+      "@type": "File",
+      "contentSize": 78870,
+      "sha256": "df06d1176a19b68a88ad53780ff270b3d445a8a4cdd935f560af6b1e8c2cdbf4"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P07.md",
+      "@type": "File",
+      "contentSize": 79465,
+      "sha256": "a9843af319b5465cd67ca1b43e57853b35eac8d053b1c41df83e113576f28e6a"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P08.md",
+      "@type": "File",
+      "contentSize": 79484,
+      "sha256": "6ecd7aa4da6c48e171116897cb6ab02689571fc72e2fe02a437d4df14a5bb79f"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P09.md",
+      "@type": "File",
+      "contentSize": 80177,
+      "sha256": "8214067470cc2e1d4c9ad216b5a3d1902d2eb2fb47e3b6d7a1ea2db663b69c30"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P10.md",
+      "@type": "File",
+      "contentSize": 78599,
+      "sha256": "90cee976dadb76ea912a97897268bbc6f2ff7f60e3a596ba5c5def3444dcffa2"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P11.md",
+      "@type": "File",
+      "contentSize": 79235,
+      "sha256": "d022178ffc329b2e508092cec41efd7d85922147d9c657e3f1cb6776c43791b1"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_ERKENNTNISUNTERDRUECKUNG_P12.md",
+      "@type": "File",
+      "contentSize": 73298,
+      "sha256": "2f1e472a989f2639dbc0556fd8da1e93546ca440526121acb4143e1b5ee340a6"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P01.md",
+      "@type": "File",
+      "contentSize": 79857,
+      "sha256": "2cdeacecc31dc7af1ca9e7819da42cacf5ab7cad2c5e8dd6d018b2ce404b6575"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P02.md",
+      "@type": "File",
+      "contentSize": 79827,
+      "sha256": "19aea9694ad757e873f147c9eb9abd797d4a8b22cb847a6e087af63f892827f3"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P03.md",
+      "@type": "File",
+      "contentSize": 79524,
+      "sha256": "69a8c22d766660b226c4c1122e64f5a2fe8672395a0fdfac1fb1a1bf8a17f7be"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P04.md",
+      "@type": "File",
+      "contentSize": 79862,
+      "sha256": "ac4dc86c028033a04f06d8d40d5e367547089f809cd472be93c207a976f9cebe"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P05.md",
+      "@type": "File",
+      "contentSize": 79484,
+      "sha256": "c375ebd72c603a764325230479996f47275d8e9e6d860113f53db62be02bad3d"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P06.md",
+      "@type": "File",
+      "contentSize": 79723,
+      "sha256": "8584f96389ee954c6d10ff1289253b05acdd33607d016c6d8f029aad02f120e1"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P07.md",
+      "@type": "File",
+      "contentSize": 80971,
+      "sha256": "c15e6e18c7cb881b3dbc4e47c06d3fee6660dab358085697a1974f97a5d294dd"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P08.md",
+      "@type": "File",
+      "contentSize": 79655,
+      "sha256": "70fa2671b7198035cb10c72bb3b85484069137b5ac8853ab996e7ac46b9ced4c"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P09.md",
+      "@type": "File",
+      "contentSize": 80344,
+      "sha256": "0eea95e5bf0f0bde05660b3f62b7f91ae7d2332016a1be1509c71abc8c3ab5ba"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_KURZE_EINFUEHRUNG_P10.md",
+      "@type": "File",
+      "contentSize": 76586,
+      "sha256": "cca6642026bfadc24fc95d62b538d3c0a782564261114e7a000d062700984750"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P01.md",
+      "@type": "File",
+      "contentSize": 73890,
+      "sha256": "7b527e59f506bdc62a68f192fcb9a20239b660b19d35ff0dc81b871f1e79fbad"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P02.md",
+      "@type": "File",
+      "contentSize": 74722,
+      "sha256": "c4628647e84666c0e7194dd66a01e0f66dea2a2066438c8812236be08f4273b9"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P03.md",
+      "@type": "File",
+      "contentSize": 73583,
+      "sha256": "1ea521abf0f03b8e486b91225e7b57f22642118d7e664244decae7eac9003922"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P04.md",
+      "@type": "File",
+      "contentSize": 73861,
+      "sha256": "b64bea2c75e5c16d7b90c9e60403e01d67cc3462eb0ffca59b8bb175c9eef393"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P05.md",
+      "@type": "File",
+      "contentSize": 73137,
+      "sha256": "f9efbb374c6adb4f60cd9b5f3d2bc6a6c071ac8aa4e7e36192e7ee70709d38c1"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P06.md",
+      "@type": "File",
+      "contentSize": 73964,
+      "sha256": "f5e4e2a1aa1a3a41fc4cd19b45104977c7480ce7bc7054be1145bff6bafd99bd"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P07.md",
+      "@type": "File",
+      "contentSize": 73617,
+      "sha256": "46d571888567405c925bf03ff9b41fad04294d5212579eb0c3a06cc477cf78e8"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P08.md",
+      "@type": "File",
+      "contentSize": 70958,
+      "sha256": "64e321596ea2ae6ed3156164f2a53b926ac2b8aa5f598fec2c25dbc88b8a39ee"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P09.md",
+      "@type": "File",
+      "contentSize": 73564,
+      "sha256": "c6032c4819e2c4748ced7dd8b8c2b5c748b30a732274f62e4f7a8f2724e2e097"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P10.md",
+      "@type": "File",
+      "contentSize": 70958,
+      "sha256": "5de64258dbe21aa4e7d567c1ba1fbec01e2250fdc53ab8beee86bce76635f8fe"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P11.md",
+      "@type": "File",
+      "contentSize": 73300,
+      "sha256": "9dff62b2d05d3a4b5a0d82d6b9edfb97c2385e6ce54adc2fa667d4fa0f307ce0"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P12.md",
+      "@type": "File",
+      "contentSize": 74032,
+      "sha256": "5d3cf84934fb26ed2f0744fdc947122d47a1f93bc155367741374fe76d69df56"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P13.md",
+      "@type": "File",
+      "contentSize": 72905,
+      "sha256": "4098dc6b0b53f7e4b996cb44017be161701455030900faee86a66fa43339bbc7"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P14.md",
+      "@type": "File",
+      "contentSize": 72855,
+      "sha256": "f240e369ddd4fcb97e5bfe5b39fe74b4cea1f8e0321639eaa0ac4494b20f9d0b"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P15.md",
+      "@type": "File",
+      "contentSize": 71574,
+      "sha256": "ae426be0444c15c9967cad2d8fc71799215389ea938e38297e9defe978cc4e97"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P16.md",
+      "@type": "File",
+      "contentSize": 73093,
+      "sha256": "e2cabea329fa42cfd7f4fa6c28ace8fd44ace8617d2875d144f3933fc4d0e0e0"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P17.md",
+      "@type": "File",
+      "contentSize": 72840,
+      "sha256": "44087d663a86ab4d86b214ad322d8e3717368acd3dd904fa22e92dfb97f910a4"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P18.md",
+      "@type": "File",
+      "contentSize": 73468,
+      "sha256": "1ed94e3af88ec905da69d6a62ac92c81c8d7ba155952fa25c8912e8c4ea304c8"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P19.md",
+      "@type": "File",
+      "contentSize": 73976,
+      "sha256": "f4a408bb66288d303d6c6cdd1e2beee855b1317a3c9572c93ffd68677cb4e844"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_STUDENTENMAEDCHEN_P20.md",
+      "@type": "File",
+      "contentSize": 70913,
+      "sha256": "90d536bbd75582788ff58a1d9fca3b33d0cc2147b403446a74110667e2b948c6"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P01.md",
+      "@type": "File",
+      "contentSize": 79319,
+      "sha256": "068c53d1a23808eb24f4712c85fd494a0ab3c4470bc75ee300a156134124f07d"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P02.md",
+      "@type": "File",
+      "contentSize": 78577,
+      "sha256": "dc92d447ccdf7b38384850897936caee64de29a8089051cd89ff2f02b7fcd7b9"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P03.md",
+      "@type": "File",
+      "contentSize": 78686,
+      "sha256": "a017d6bc89cd68fc738a188ea5f353dcb13cf6b901ff1c4a28ee16b7d5d0c114"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P04.md",
+      "@type": "File",
+      "contentSize": 78384,
+      "sha256": "dce98ecb065897914a61db9b393bb44d36cab9c7f133acfdfd8f35dc9c074d9c"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P05.md",
+      "@type": "File",
+      "contentSize": 78885,
+      "sha256": "43e59625c703df1d7f59d7b0e1efa9ef13d3438983f2395b123386e4682b7989"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P06.md",
+      "@type": "File",
+      "contentSize": 78783,
+      "sha256": "438e95becf2cee13aa3a8c03ae2ccd078c896094d0482938de7404543e56aab8"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P07.md",
+      "@type": "File",
+      "contentSize": 78745,
+      "sha256": "69587a5d01645d9a7c888eb6a24cd7fae45f71ca00e688d5d50444912bc22afd"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P08.md",
+      "@type": "File",
+      "contentSize": 78658,
+      "sha256": "eca89e749ca61a96ba7d9db64f8fde8d92795ca1254b3b7f6ef28e22d0aa2741"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P09.md",
+      "@type": "File",
+      "contentSize": 78503,
+      "sha256": "2af74304d3cf071c2e14e1a670349f89928eeca9144fd58ad28ac106117a0534"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P10.md",
+      "@type": "File",
+      "contentSize": 78664,
+      "sha256": "18bafeabfef61027ccdcd808e36e7917294241e651f1d9684b210bee5d7d17ef"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P11.md",
+      "@type": "File",
+      "contentSize": 78684,
+      "sha256": "1464f0dd31270852634b980f590768be71f93beefd719e3fdd4a075dc7082159"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P12.md",
+      "@type": "File",
+      "contentSize": 79959,
+      "sha256": "1f6f5c8e220630f744c2fff838ce82e9882585b29ebe2e8a918f7506e350472a"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P13.md",
+      "@type": "File",
+      "contentSize": 78539,
+      "sha256": "a64b35c1d52510bd893a2dcbc59dc272ee2975926f6a08376789d1b51bcd00e7"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P14.md",
+      "@type": "File",
+      "contentSize": 78789,
+      "sha256": "79b6f6307d0bc7b98c97abfe5d2f253be673f7552893e82bfd7c2d335f8b884b"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P15.md",
+      "@type": "File",
+      "contentSize": 78905,
+      "sha256": "d281543fb91d50612656afe540c05925ea002ff824023ad6b7875169b128ef5e"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P16.md",
+      "@type": "File",
+      "contentSize": 78399,
+      "sha256": "c68c24a7d3cc02f576011f72ed6b7d08233f4a5539889b866786141d57ad7640"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_1_P17.md",
+      "@type": "File",
+      "contentSize": 71750,
+      "sha256": "6fbd801d37ab08f773aa594f1719293fc9886e15b47ebca8210810cc68adf781"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P01.md",
+      "@type": "File",
+      "contentSize": 76943,
+      "sha256": "913d676df61c4126a439e99f104f1f76d1c74b12274bca5c5d416b0e31b9c513"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P02.md",
+      "@type": "File",
+      "contentSize": 77212,
+      "sha256": "e27eddbc37276796734d2ceac7a7e3179954f1de1749762de4be539eaedd3f6b"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P03.md",
+      "@type": "File",
+      "contentSize": 77294,
+      "sha256": "b90648513e496deed6ee9da3d0ac3b424ff3bab7bb732a80f1f9c7797ab35f29"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P04.md",
+      "@type": "File",
+      "contentSize": 77112,
+      "sha256": "8f3938bfcf94be3600a439629be4500d16c01cc83d8a4efc4f00cfc02543ee48"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P05.md",
+      "@type": "File",
+      "contentSize": 77402,
+      "sha256": "708b03f42e2201362a0b2297436c6f213826baa7ec30d2a1b5b33d595a6d09e5"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P06.md",
+      "@type": "File",
+      "contentSize": 77243,
+      "sha256": "f19b7873536f9102b80c8620fb880993c522931a43173e34867a94d6bd131f79"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P07.md",
+      "@type": "File",
+      "contentSize": 77047,
+      "sha256": "9d02beee36b267004a7110cf80d56a0b68572502d0abf3cb7188b1f9f8ebf904"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P08.md",
+      "@type": "File",
+      "contentSize": 77120,
+      "sha256": "34410fa62554f4a6e787c685795bea1175db00a31071fd9081b6a69bc236724f"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P09.md",
+      "@type": "File",
+      "contentSize": 76990,
+      "sha256": "7971a189509c57d6128416fc78dc92aa78696c211bf58575c923a9f493d2e34d"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P10.md",
+      "@type": "File",
+      "contentSize": 77536,
+      "sha256": "1d15e18a3805114450bf1eae9e4831a1d5669ed3ef2cadb494134ec65a9571b9"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P11.md",
+      "@type": "File",
+      "contentSize": 77075,
+      "sha256": "ad23f8cf4425c99d272c176b9e1b5595be07ff9ad7952b465d22507b72b59f53"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P12.md",
+      "@type": "File",
+      "contentSize": 77517,
+      "sha256": "19716c8433b24329aa548702d37291d05b827fb75341fbe4c643bb3ffe743f5d"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/01_VERMAECHNIS_TEIL_2_P13.md",
+      "@type": "File",
+      "contentSize": 75021,
+      "sha256": "0d87b56caba770e44bd87af7ff8d620879e3162523e94e5ab5036b2a868543eb"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/01_libros_limpios/BOOKS_OCR_AUDIT_MANIFEST.json",
+      "@type": "File",
+      "contentSize": 60588,
+      "sha256": "1671cd33c915d57f6ab7d5cb640e8465afb67bf8f36eb47f6afde8901cb84405"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_00_PRINCIPIOS_GENERALES_PROGRAMAS_SBS.md",
+      "@type": "File",
+      "contentSize": 4989,
+      "sha256": "a6b3f7bad60c6789e089c7c19d46ec2f68d46a593e829e281572a2f56eaa8e98"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_01_CORAZON_INFARTO_Y_CORONARIAS.md",
+      "@type": "File",
+      "contentSize": 24214,
+      "sha256": "799872b36a99699f3edae0fcf2c0afa4f7120f43a9f3d3f027b1f6c51392b0e6"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_02_RINON_COLECTORES_Y_PARENQUIMA.md",
+      "@type": "File",
+      "contentSize": 41611,
+      "sha256": "9ce341df0a4f186938898c03bf1b2300f812237b418988c721a54f468a60deca"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_03_PULMON_ALVEOLOS_Y_BRONQUIOS.md",
+      "@type": "File",
+      "contentSize": 14678,
+      "sha256": "d229e9233398dbb1b50ba28115f81168bc182ca0a3c01c490133031d7d540d91"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_04_LARINGE_BRONQUIOS_Y_ASMA.md",
+      "@type": "File",
+      "contentSize": 28077,
+      "sha256": "61e1b9df71bdf93916f92b126f2a7dc3f07a1484681eea65a0d3e886289942eb"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_05_HUESOS_ARTICULACIONES_Y_LEUCEMIA.md",
+      "@type": "File",
+      "contentSize": 13082,
+      "sha256": "363df82e07807e4d24938d589c6def0f91ad61cb72ab844515c43008d9606a5a"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_06_HIGADO_Y_VIAS_BILIARES.md",
+      "@type": "File",
+      "contentSize": 19446,
+      "sha256": "59855f9799e4b551f9b81c0371b49d5093852b5fb8f733123967e2fb54aba21b"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_07_ESTOMAGO_Y_DUODENO.md",
+      "@type": "File",
+      "contentSize": 16043,
+      "sha256": "6067b615535a61958b35c8c78e7f56ecd2f20c008001372c6ebc38fd5957e537"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_08_INTESTINO_DELGADO_Y_COLON.md",
+      "@type": "File",
+      "contentSize": 16893,
+      "sha256": "1d3ca92716fa2958ca18efe88a3e51748212b88f1fe5c8ee533f508c7945c12f"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_10_PANCREAS_Y_DIABETES.md",
+      "@type": "File",
+      "contentSize": 47187,
+      "sha256": "27564fa5cab99a537a66e0577407f40fe85a7cb37453048358a388af43b7d3ac"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_11_MAMA_DUCTAL_Y_LOBULILLAR.md",
+      "@type": "File",
+      "contentSize": 14240,
+      "sha256": "56780e23317debde1d2af3d329b8fff3ca06d15df4b6d81c1174e4715cc5a46f"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_12_PIEL_EPIDERMIS_DERMIS_Y_MELANOMA.md",
+      "@type": "File",
+      "contentSize": 39958,
+      "sha256": "14ba0b227703ea20b6e647fc5a3c1beda8cc64c13ed8f2e174ef8f6928d43384"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_13_OJOS_RETINA_CORNEA_Y_CRISTALINO.md",
+      "@type": "File",
+      "contentSize": 14631,
+      "sha256": "f8df6c6b05f282127941648ffd66877eaa368def4b2fd7f26bf7b37d4f87b570"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_14_OIDO_Y_TINNITUS.md",
+      "@type": "File",
+      "contentSize": 18866,
+      "sha256": "a9967d8adc5c5b7081f100d5bd2e3ac8b96e7e6faa186373a7e0470d456286ec"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_15_DIENTES_ESMALTE_Y_DENTINA.md",
+      "@type": "File",
+      "contentSize": 11788,
+      "sha256": "4dfdde5269e32efffc1c7189cb6f87107be380c4d036734893833f5699f67038"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_16_VEJIGA_Y_VIAS_URINARIAS.md",
+      "@type": "File",
+      "contentSize": 19418,
+      "sha256": "5e0d5ea9631fb37ce41e35cfaa094f57b89b9c59973ff84fa0edb4e710fd1df3"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_17_TESTICULOS_Y_OVARIOS.md",
+      "@type": "File",
+      "contentSize": 28670,
+      "sha256": "157a7aebefae92b2854c257e90562970eddae755af590b0ad5e37938afe437a7"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_18_PROSTATA_Y_UTERO.md",
+      "@type": "File",
+      "contentSize": 27818,
+      "sha256": "4bb6ea6005dd903d3b5c2c52f8983f3a831924692399322a9485cc6a1b186588"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_19_TIROIDES_Y_PARATIROIDES.md",
+      "@type": "File",
+      "contentSize": 14714,
+      "sha256": "c87ef843a3969544aef96122a14597785bb334f3242c4a59738827a93a444b0a"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_20_ESOFAGO.md",
+      "@type": "File",
+      "contentSize": 20070,
+      "sha256": "ba5c9039f560d220355b738fc16e300074c3fc1e10e19ab217c6368285bebb0b"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_21_GANGLIOS_LINFATICOS_Y_HODGKIN.md",
+      "@type": "File",
+      "contentSize": 28074,
+      "sha256": "c5e85ef9c7bf78b046d352ef7c46ff64ce6903268fca8782a79608c4c087b5cd"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_22_SISTEMA_NERVIOSO_Y_MOTRICIDAD.md",
+      "@type": "File",
+      "contentSize": 31280,
+      "sha256": "78f31ad2e0571aff8db2a05947ef406c1da399a8e4330be7aa294be951c97171"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_23_PSIQUISMO_Y_CONSTELACIONES.md",
+      "@type": "File",
+      "contentSize": 47453,
+      "sha256": "3219f86642fd01c929e16a7b8d27ba5efbb5145a46917893264f4e3bb7c415b9"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_24_SINDROME_TUBULOS_COLECTORES.md",
+      "@type": "File",
+      "contentSize": 12625,
+      "sha256": "5c69553cfa713d00acb9379ade2710f9da0049150334b0ba86ff2ba96bf36d2e"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_25_BOCA_Y_FARINGE.md",
+      "@type": "File",
+      "contentSize": 15184,
+      "sha256": "4163b3975ace44059a2d45926a5f24b283f3b9118002a79b8aad96ff2c7bc4dd"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_26_NARIZ_Y_SENOS_PARANASALES.md",
+      "@type": "File",
+      "contentSize": 13427,
+      "sha256": "d537cfd4a2070d2835097cdcc002901a6e76d5a798d40175877546721a965da6"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/02_SBS_27_MESOTELIOS_PLEURA_Y_PERITONEO.md",
+      "@type": "File",
+      "contentSize": 13407,
+      "sha256": "02b84d0eea2c6d5c48e5004efff0e69c8b82d2010756624595028be2ca564231"
+    },
+    {
+      "@id": "06_corpus_limpio_multilingue/02_sbs_limpios/CLEANING_AUDIT_MANIFEST.json",
+      "@type": "File",
+      "contentSize": 10443,
+      "sha256": "59e7a3237201a60c94facf287624d9ce2ae7b70c4c9fdf92fb9bc0da2e691663"
+    },
+    {
+      "@id": "07_datasets_estructurados/clinical_cases.jsonl",
+      "@type": "File",
+      "contentSize": 62978,
+      "sha256": "3642d38c004c6801f7ee6eee8affc411d7606a8e0eecb76644423fd39abaf6fc"
+    },
+    {
+      "@id": "07_datasets_estructurados/clinical_cases.parquet",
+      "@type": "File",
+      "contentSize": 44973,
+      "sha256": "5ab19efed322e07d72b6d055566c123dc4a2dcc6e138a5522d2a2cadb4602ac7"
+    },
+    {
+      "@id": "07_datasets_estructurados/clinical_cases_audit.json",
+      "@type": "File",
+      "contentSize": 199,
+      "sha256": "cc395d5fafbaeb026bb8925cee9909552659c4bb923c774d7e2e44290d5a6370"
+    },
+    {
+      "@id": "07_datasets_estructurados/constellation_edges.json",
+      "@type": "File",
+      "contentSize": 22007,
+      "sha256": "edd0983eac01dd16cc813843d83a8c801ef4cd291e331594e9e27b4b5637b730"
+    },
+    {
+      "@id": "07_datasets_estructurados/constellation_edges.parquet",
+      "@type": "File",
+      "contentSize": 22650,
+      "sha256": "f07ad3a5140de61d8929d30a60e1257250181dbc45536c03bd8dd1942fb030e8"
+    },
+    {
+      "@id": "07_datasets_estructurados/croissant_gh_metadata.json",
+      "@type": "File",
+      "contentSize": 9796,
+      "sha256": "8cac08b4186f6a1a58eff3bb20630d6995d9f03f6e3836b09eb62742723196d3"
+    },
+    {
+      "@id": "07_datasets_estructurados/gh_ontology_mappings.sssom.tsv",
+      "@type": "File",
+      "contentSize": 51070,
+      "sha256": "a4524b080caaadb9673114a71a411389243838781b167321c4c0a8e66bb00a78"
+    },
+    {
+      "@id": "07_datasets_estructurados/gh_terminology_skos.jsonld",
+      "@type": "File",
+      "contentSize": 58602,
+      "sha256": "7ce513caa6bb83119cdfccf456ac89c99f0b7df8b6a67f33a4b66496f90d9d67"
+    },
+    {
+      "@id": "07_datasets_estructurados/ontology_bridge.jsonld",
+      "@type": "File",
+      "contentSize": 72387,
+      "sha256": "52da425a9208fc55294613e973301544d9229a054ab94748dfe6cdda2c7a6ad2"
+    },
+    {
+      "@id": "07_datasets_estructurados/README.md",
+      "@type": "File",
+      "contentSize": 4585,
+      "sha256": "e10e21078d6e221d89f3070eb4b98c556029f37d61906fc49def9f9097f03e77"
+    },
+    {
+      "@id": "07_datasets_estructurados/sbs_knowledge_graph.jsonld",
+      "@type": "File",
+      "contentSize": 241807,
+      "sha256": "bf9477f10c4072d13b33abf78377e3c3b323b2f13cdfed84ff564e773ad80681"
+    },
+    {
+      "@id": "07_datasets_estructurados/sbs_matrix.json",
+      "@type": "File",
+      "contentSize": 241629,
+      "sha256": "bf19cc40c6340c2a7de048d9635a5bafbc5111b9e145a0fceb691a3ba6811ba9"
+    },
+    {
+      "@id": "07_datasets_estructurados/sbs_matrix.parquet",
+      "@type": "File",
+      "contentSize": 38856,
+      "sha256": "402b5ee28b0f3d8123578ae7f7cc717b95db754eb1ffe4285e6ea644f1dc64e1"
+    },
+    {
+      "@id": "07_datasets_estructurados/schemas/clinical_cases.schema.json",
+      "@type": "File",
+      "contentSize": 4886,
+      "sha256": "42642cf165279b30824fc74952d26f4e1934d04efa1e11a55c2cd596e58076e8"
+    },
+    {
+      "@id": "07_datasets_estructurados/schemas/gh_schema.yaml",
+      "@type": "File",
+      "contentSize": 3409,
+      "sha256": "159af23fcfd13a9e832ebb5497e39d3ce3f11885005ba561dd101183393d9d5f"
+    },
+    {
+      "@id": "07_datasets_estructurados/schemas/sbs_matrix.schema.json",
+      "@type": "File",
+      "contentSize": 10531,
+      "sha256": "9a85535460865d7772e52b314fd0b0b5f4791391b643f597de27367ad86cec7a"
+    },
+    {
+      "@id": "07_datasets_estructurados/sql/duckpgq_constellations.sql",
+      "@type": "File",
+      "contentSize": 1139,
+      "sha256": "ea0c1eaa84f607e3a0d3e28cbad6fbeda031b2c101eaf6c737e6b48377809183"
+    },
+    {
+      "@id": "07_datasets_estructurados/tabla_cientifica_coverage.json",
+      "@type": "File",
+      "contentSize": 28697,
+      "sha256": "a5d92a31cc2cb3ad173ac565d3b3e30439612cda35b0e18aa846156efcd7056e"
+    },
+    {
+      "@id": "08_publicacion_agentes/ipld_manifest_dag.json",
+      "@type": "File",
+      "contentSize": 233627,
+      "sha256": "0cdb6d162509783da86fd0909ca8137bfb937dd1b73e7421ccddd6c0696d558c"
+    },
+    {
+      "@id": "08_publicacion_agentes/llms-full.txt",
+      "@type": "File",
+      "contentSize": 99028,
+      "sha256": "fd7c69759897438d57928f0f596f54fe2483abbc6e93ea63039496f1cdd8245e"
+    },
+    {
+      "@id": "08_publicacion_agentes/llms.txt",
+      "@type": "File",
+      "contentSize": 4321,
+      "sha256": "79899b52e9b3abbe5cee8bc7e8942851deb8e06dc3cfbe45ed4fa810b85be6ff"
+    },
+    {
+      "@id": "08_publicacion_agentes/mcp_server_gh.py",
+      "@type": "File",
+      "contentSize": 13015,
+      "sha256": "6ae98ea497f8f6a83fdbfb77fda84c0dea2bea85cacd3e745f1845707aacd5c8"
+    },
+    {
+      "@id": "scripts_computabilidad/00_clean_sbs_sources.py",
+      "@type": "File",
+      "contentSize": 8213,
+      "sha256": "c02d505c4d89f00663f65bf7bd034062b4280491bee0ee08697ff6b6cfd879c7"
+    },
+    {
+      "@id": "scripts_computabilidad/01_extract_sbs_matrix.py",
+      "@type": "File",
+      "contentSize": 69718,
+      "sha256": "55132ff00e1da3179ad2d1032907f1b42c56e2d099cf17d54beb1b93d1f3d4df"
+    },
+    {
+      "@id": "scripts_computabilidad/02_map_medical_ontologies.py",
+      "@type": "File",
+      "contentSize": 15608,
+      "sha256": "c683df60f9682507877ec862215a631b1439cc72fa80e1cf28dc22f7c3807695"
+    },
+    {
+      "@id": "scripts_computabilidad/03_extract_clinical_cases.py",
+      "@type": "File",
+      "contentSize": 39457,
+      "sha256": "568f55e5e4d84895b94aef3b810ff66e51c074c9cba0cbc18aadbb07b9b44449"
+    },
+    {
+      "@id": "scripts_computabilidad/04_build_llms_txt_and_manifest.py",
+      "@type": "File",
+      "contentSize": 23005,
+      "sha256": "1a2346816897693b5cae611362a36805e5b88deeaebdb2612fa0ce2917c4401c"
+    },
+    {
+      "@id": "scripts_computabilidad/05_build_constellation_graph.py",
+      "@type": "File",
+      "contentSize": 18639,
+      "sha256": "e6d97eb55ca6dc8e52b395479c27bacb67b8d1d48452eef5bcc488b6987ac880"
+    },
+    {
+      "@id": "scripts_computabilidad/06_build_sssom_mappings.py",
+      "@type": "File",
+      "contentSize": 13352,
+      "sha256": "415363aa85ea05ab363e9d1415c7e885f1d60492e94a9b7b083cf2cb7819a3e8"
+    },
+    {
+      "@id": "scripts_computabilidad/07_clean_books_ocr_diff.py",
+      "@type": "File",
+      "contentSize": 4576,
+      "sha256": "cada5a2de9ac39250d0b962cbc182a5e166e19ca615e9599083774ff1cd031ba"
+    },
+    {
+      "@id": "scripts_computabilidad/08_build_ipld_bundle.py",
+      "@type": "File",
+      "contentSize": 14991,
+      "sha256": "cc259a807d5a3b0389e930adb139ab7c031d64e2adaac0eb1143231259fcf483"
+    },
+    {
+      "@id": "scripts_computabilidad/09_build_multilingual_skos.py",
+      "@type": "File",
+      "contentSize": 18170,
+      "sha256": "357818c8713c6c0d4263ea890057a682991f1f4a993406300b20c06fc48707ae"
+    },
+    {
+      "@id": "scripts_computabilidad/run_all.py",
+      "@type": "File",
+      "contentSize": 10432,
+      "sha256": "48c01537d4e4cd05f4df11e83fb9375ea02fa3b8f2454f4b3c232f004daba857"
+    },
+    {
+      "@id": "LICENSE",
+      "@type": "File",
+      "contentSize": 2914,
+      "sha256": "fd40f77be92baab8afa84be9f966d19442a783973d4326659ff1bc2b6e5a2b62"
+    },
+    {
+      "@id": "README.md",
+      "@type": "File",
+      "contentSize": 3187,
+      "sha256": "823f5f830f71d6acb8d11a978db3bec1d41d69ff891253d3688a9ff95f406fa7"
+    }
+  ]
+}

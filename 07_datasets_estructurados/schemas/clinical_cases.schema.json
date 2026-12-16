@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gh-corpus.local/schemas/clinical_cases.schema.json",
+  "title": "Dataset de Casuística Clínica Verificable — Germanische Heilkunde (GH)",
+  "description": "Esquema estricto para extraer casos de 03_HISTORIA_* y 05_DOCTRINA_09_* graduados por completitud de triple correlación Psique-Cerebro-Órgano y anonimizados.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_id",
+    "denominacion_paradigma",
+    "nivel_completitud",
+    "anonimizado",
+    "sujeto_resumen",
+    "variables_individuales",
+    "bifurcacion_obligatoria_gh",
+    "correlacion_triple",
+    "sbs_ids_relacionados",
+    "trazabilidad_fuente"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "pattern": "^CASE_GH_[A-Z0-9_]+$"
+    },
+    "denominacion_paradigma": {
+      "type": "string",
+      "const": "Germanische Heilkunde (GH)"
+    },
+    "nivel_completitud": {
+      "type": "string",
+      "enum": ["evidencia_triple_completa", "caso_parcial", "referencia_historica"]
+    },
+    "anonimizado": { "type": "boolean" },
+    "sujeto_resumen": { "type": "string", "minLength": 5 },
+    "variables_individuales": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lateralidad_aplauso", "estado_hormonal", "sindrome_tcr_presente", "constelaciones_previas"],
+      "properties": {
+        "lateralidad_aplauso": {
+          "type": "string",
+          "enum": ["diestro", "zurdo", "no_consta"]
+        },
+        "estado_hormonal": { "type": "string", "minLength": 3 },
+        "sindrome_tcr_presente": {
+          "type": "string",
+          "enum": ["si", "no", "no_consta"]
+        },
+        "constelaciones_previas": { "type": "string", "minLength": 2 }
+      }
+    },
+    "bifurcacion_obligatoria_gh": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requiere_bifurcacion", "estado", "hipotesis_a_diestro", "hipotesis_b_zurdo"],
+      "properties": {
+        "requiere_bifurcacion": { "type": "boolean" },
+        "estado": { "type": "string", "minLength": 3 },
+        "hipotesis_a_diestro": { "type": "string", "minLength": 5 },
+        "hipotesis_b_zurdo": { "type": "string", "minLength": 5 }
+      }
+    },
+    "correlacion_triple": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nivel_psique_dhs_y_cronologia",
+        "nivel_cerebro_tac_fh",
+        "nivel_organo_histologia"
+      ],
+      "properties": {
+        "nivel_psique_dhs_y_cronologia": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["dhs_evento", "railes_identificados", "duracion_ca", "conflictolisis_cl", "evolucion_pcl"],
+          "properties": {
+            "dhs_evento": { "type": "string", "minLength": 3 },
+            "railes_identificados": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "duracion_ca": { "type": "string" },
+            "conflictolisis_cl": { "type": "string" },
+            "evolucion_pcl": { "type": "string" }
+          }
+        },
+        "nivel_cerebro_tac_fh": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["rele_o_area", "hallazgo_tac_foco_hamer", "verificado_en_fuente"],
+          "properties": {
+            "rele_o_area": { "type": "string" },
+            "hallazgo_tac_foco_hamer": { "type": "string" },
+            "verificado_en_fuente": { "type": "boolean" }
+          }
+        },
+        "nivel_organo_histologia": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["hoja_embrionaria", "organo_tejido", "manifestacion_histologica_y_microbios"],
+          "properties": {
+            "hoja_embrionaria": {
+              "type": "string",
+              "enum": ["Endodermo", "Mesodermo Antiguo", "Mesodermo Nuevo", "Ectodermo", "Múltiple / No especificado"]
+            },
+            "organo_tejido": { "type": "string" },
+            "manifestacion_histologica_y_microbios": { "type": "string" }
+          }
+        }
+      }
+    },
+    "sbs_ids_relacionados": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "trazabilidad_fuente": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["archivo_id", "archivo_origen", "sha256_literal", "linea_inicio", "linea_fin", "cita_breve"],
+      "properties": {
+        "archivo_id": { "type": "string", "minLength": 3 },
+        "archivo_origen": { "type": "string", "minLength": 3 },
+        "sha256_literal": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "linea_inicio": { "type": "integer", "minimum": 1 },
+        "linea_fin": { "type": "integer", "minimum": 1 },
+        "cita_breve": { "type": "string", "maxLength": 400 }
+      }
+    }
+  }
+}

@@ -1,0 +1,931 @@
+{
+  "tipo_auditoria": "doble_indice_02_sbs_00_y_matricial_52_sbs",
+  "fuente_referencia": "02_SBS_00_PRINCIPIOS_GENERALES_PROGRAMAS_SBS.md (L139-227) + sbs_matrix.json",
+  "nota_alcance": "Separa explícitamente la cobertura del índice temático alemán (45/45 tópicos) de la cobertura estructural matricial (52 SBS × 5 ejes de las 5 Leyes Biológicas en canon curado, declarando el grado de anclaje literal por término en 02_).",
+  "total_topicos_indice": 45,
+  "cobertura_indice_porcentual": 100.0,
+  "cobertura_porcentual": 100.0,
+  "auditoria_matricial_52_sbs": {
+    "total_sbs": 52,
+    "ejes_por_sbs": 5,
+    "celdas_totales": 260,
+    "celdas_cubiertas_canon": 260,
+    "completitud_de_campos_pct": 100.0,
+    "ancla_literal_por_eje": {
+      "hoja_y_rele": 0,
+      "curva_ca_pcl": 0,
+      "epicrisis": 0,
+      "microbios_4a_ley": 0,
+      "sentido_5a_ley": 0,
+      "total_anclas_ejes": 0,
+      "nota": "Los 5 ejes clínicos proceden de canon curado (procedencia_facetas); solo organo_de y dhs_de llevan ancla automática archivo:línea en 02_."
+    },
+    "dhs_de_literales_en_02": 41,
+    "organo_de_literales_en_02": 35,
+    "detalle_por_sbs": [
+      {
+        "sbs_id": "SBS_ECTO_CORONARIAS_ART",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_CORONARIAS_VEN",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_MESO_NUE_MIOCARDIO",
+        "hoja": "Mesodermo Nuevo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "glosa_o_no_verificado_02",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_MESO_ANT_PERICARDIO",
+        "hoja": "Mesodermo Antiguo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_ENDO_TCR",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_MESO_NUE_RINON_PAR",
+        "hoja": "Mesodermo Nuevo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ECTO_PELVIS_RENAL",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ENDO_ALVEOLOS",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_BRONQUIOS",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "subtermino_parcial_en_02",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ECTO_LARINGE",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_MESO_NUE_HUESOS",
+        "hoja": "Mesodermo Nuevo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ENDO_HIGADO_PAR",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_VIAS_BILIARES",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ENDO_ESTOMAGO",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_ESTOMAGO_MENOR",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ENDO_COLON",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ECTO_RECTO",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_ENDO_PANCREAS",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "subtermino_parcial_en_02",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ECTO_ISLOTES_BETA",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_MESO_ANT_MAMA_GLAND",
+        "hoja": "Mesodermo Antiguo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_MAMA_DUCTAL",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_EPIDERMIS",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_MESO_ANT_DERMIS",
+        "hoja": "Mesodermo Antiguo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_RETINA",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_OIDO_TINNITUS",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_DIENTE_ESMALTE",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_MESO_NUE_DENTINA",
+        "hoja": "Mesodermo Nuevo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ENDO_VEJIGA_SUBMUC",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_VEJIGA_MUCOSA",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_MESO_NUE_GONADA_INTER",
+        "hoja": "Mesodermo Nuevo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ENDO_TERATOMA",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ENDO_PROSTATA",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ECTO_UTERO_CUELLO",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ENDO_TIROIDES",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "glosa_o_no_verificado_02",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ENDO_ESOFAGO_INF",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_MESO_NUE_GANGLIOS",
+        "hoja": "Mesodermo Nuevo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ECTO_CORTEZA_MOTORA",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_MUCOSA_BUCAL",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "glosa_o_no_verificado_02",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ECTO_MUCOSA_NASAL",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_MESO_ANT_PLEURA_PERITONEO",
+        "hoja": "Mesodermo Antiguo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "glosa_o_no_verificado_02",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ECTO_ASMA_BRONQUIAL",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "glosa_o_no_verificado_02",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ECTO_PANCREAS_ALFA",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_CORNEA",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_CRISTALINO",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ENDO_UTERO_CUERPO",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_MESO_TRONCO_MIOMETRIO",
+        "hoja": "Mesodermo (Mittelhirn / Musculatura lisa)",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_monografia",
+        "estado_organo_de": "literal_en_monografia"
+      },
+      {
+        "sbs_id": "SBS_ECTO_TIROIDES_DUCT",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_ESOFAGO_SUP",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "glosa_o_no_verificado_02",
+        "estado_organo_de": "subtermino_parcial_en_02"
+      },
+      {
+        "sbs_id": "SBS_ENDO_CONST_TRONCO",
+        "hoja": "Endodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "glosa_o_no_verificado_02",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_MESO_ANT_CONST_CEREBELO",
+        "hoja": "Mesodermo Antiguo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "literal_en_corpus_02",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_CONST_TERRITORIAL",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "glosa_o_no_verificado_02",
+        "estado_organo_de": "literal_en_corpus_02"
+      },
+      {
+        "sbs_id": "SBS_ECTO_BULIMIA_CONST",
+        "hoja": "Ectodermo",
+        "dimensiones_5lb": {
+          "hoja_y_rele": true,
+          "curva_ca_pcl": true,
+          "epicrisis": true,
+          "microbios_4a_ley": true,
+          "sentido_5a_ley": true
+        },
+        "estado_dhs_de": "subtermino_parcial_en_02",
+        "estado_organo_de": "literal_en_monografia"
+      }
+    ]
+  },
+  "mapeos": [
+    {
+      "topico_02_sbs_00": "AIDS",
+      "tipo": "doctrinal_transversal",
+      "ref": "01_AIDS_MYTHOS + esmegma/alergia/desvalorización"
+    },
+    {
+      "topico_02_sbs_00": "Allergien",
+      "tipo": "mecanismo_railes",
+      "ref": "railes_schienen_tipicos en sbs_matrix.json"
+    },
+    {
+      "topico_02_sbs_00": "Asthma",
+      "tipo": "constelacion+sbs",
+      "ref": "SBS_ECTO_ASMA_BRONQUIAL, CONST_GH_07_ASMA_BRONQUIAL, CONST_GH_08_ASMA_LARINGEO"
+    },
+    {
+      "topico_02_sbs_00": "Augenleiden",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_RETINA, SBS_ECTO_CORNEA, SBS_ECTO_CRISTALINO"
+    },
+    {
+      "topico_02_sbs_00": "Blasenkrebs",
+      "tipo": "sbs",
+      "ref": "SBS_ENDO_VEJIGA_SUBMUC, SBS_ECTO_VEJIGA_MUCOSA"
+    },
+    {
+      "topico_02_sbs_00": "Brustkrebs",
+      "tipo": "sbs",
+      "ref": "SBS_MESO_ANT_MAMA_GLAND, SBS_ECTO_MAMA_DUCTAL"
+    },
+    {
+      "topico_02_sbs_00": "Bulimie",
+      "tipo": "constelacion+sbs",
+      "ref": "SBS_ECTO_BULIMIA_CONST / CONST_GH_09_BULIMIA"
+    },
+    {
+      "topico_02_sbs_00": "Darmkrebs",
+      "tipo": "sbs",
+      "ref": "SBS_ENDO_COLON"
+    },
+    {
+      "topico_02_sbs_00": "Rectum-Ca",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_RECTO"
+    },
+    {
+      "topico_02_sbs_00": "Eierstock",
+      "tipo": "sbs",
+      "ref": "SBS_MESO_NUE_GONADA_INTER, SBS_ENDO_TERATOMA"
+    },
+    {
+      "topico_02_sbs_00": "Hautveränderungen",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_EPIDERMIS, SBS_MESO_ANT_DERMIS"
+    },
+    {
+      "topico_02_sbs_00": "Neurodermitis",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_EPIDERMIS"
+    },
+    {
+      "topico_02_sbs_00": "Melanom",
+      "tipo": "sbs",
+      "ref": "SBS_MESO_ANT_DERMIS"
+    },
+    {
+      "topico_02_sbs_00": "Herz",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_CORONARIAS_ART, SBS_ECTO_CORONARIAS_VEN, SBS_MESO_NUE_MIOCARDIO, SBS_MESO_ANT_PERICARDIO"
+    },
+    {
+      "topico_02_sbs_00": "Hirntumoren",
+      "tipo": "mecanismo_fh_pcl",
+      "ref": "foco_hamer_tac en fase_pcl_a/b de sbs_matrix (glía reparadora, no tumor autónomo)"
+    },
+    {
+      "topico_02_sbs_00": "Hodenkarzinom",
+      "tipo": "sbs",
+      "ref": "SBS_MESO_NUE_GONADA_INTER, SBS_ENDO_TERATOMA"
+    },
+    {
+      "topico_02_sbs_00": "Kehlkopf",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_LARINGE"
+    },
+    {
+      "topico_02_sbs_00": "Knochenkrebs",
+      "tipo": "sbs",
+      "ref": "SBS_MESO_NUE_HUESOS"
+    },
+    {
+      "topico_02_sbs_00": "Leukämie",
+      "tipo": "sbs_fase_pcl",
+      "ref": "SBS_MESO_NUE_HUESOS (fase_pcl_a_vagotonia)"
+    },
+    {
+      "topico_02_sbs_00": "Leberkrebs",
+      "tipo": "sbs",
+      "ref": "SBS_ENDO_HIGADO_PAR, SBS_ECTO_VIAS_BILIARES"
+    },
+    {
+      "topico_02_sbs_00": "Lungenkrebs",
+      "tipo": "sbs",
+      "ref": "SBS_ENDO_ALVEOLOS, SBS_ECTO_BRONQUIOS"
+    },
+    {
+      "topico_02_sbs_00": "Lymphknoten",
+      "tipo": "sbs",
+      "ref": "SBS_MESO_NUE_GANGLIOS"
+    },
+    {
+      "topico_02_sbs_00": "Hodgkin/Non-Hodgkin",
+      "tipo": "sbs_fase_pcl",
+      "ref": "SBS_MESO_NUE_GANGLIOS (linfoma curativo en pcl)"
+    },
+    {
+      "topico_02_sbs_00": "Magenkrebs",
+      "tipo": "sbs",
+      "ref": "SBS_ENDO_ESTOMAGO, SBS_ECTO_ESTOMAGO_MENOR"
+    },
+    {
+      "topico_02_sbs_00": "Mesotheliom",
+      "tipo": "sbs",
+      "ref": "SBS_MESO_ANT_PLEURA_PERITONEO, SBS_MESO_ANT_PERICARDIO"
+    },
+    {
+      "topico_02_sbs_00": "Multiple Sklerose",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_CORTEZA_MOTORA"
+    },
+    {
+      "topico_02_sbs_00": "Epilepsie",
+      "tipo": "sbs_epicrisis",
+      "ref": "SBS_ECTO_CORTEZA_MOTORA (epicrisis)"
+    },
+    {
+      "topico_02_sbs_00": "Parkinson",
+      "tipo": "sbs_epicrisis",
+      "ref": "SBS_ECTO_CORTEZA_MOTORA (epicrisis crónica/recidivante)"
+    },
+    {
+      "topico_02_sbs_00": "Mundbereich",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_MUCOSA_BUCAL"
+    },
+    {
+      "topico_02_sbs_00": "Nase",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_MUCOSA_NASAL"
+    },
+    {
+      "topico_02_sbs_00": "Niere",
+      "tipo": "sbs",
+      "ref": "SBS_MESO_NUE_RINON_PAR, SBS_ECTO_PELVIS_RENAL"
+    },
+    {
+      "topico_02_sbs_00": "Nierensammelrohr-Ca",
+      "tipo": "sbs",
+      "ref": "SBS_ENDO_TCR"
+    },
+    {
+      "topico_02_sbs_00": "Wilms-Tumor",
+      "tipo": "sbs_fase_pcl",
+      "ref": "SBS_MESO_NUE_RINON_PAR (quiste renal en pcl)"
+    },
+    {
+      "topico_02_sbs_00": "Pankreas",
+      "tipo": "sbs",
+      "ref": "SBS_ENDO_PANCREAS"
+    },
+    {
+      "topico_02_sbs_00": "Prostata",
+      "tipo": "sbs",
+      "ref": "SBS_ENDO_PROSTATA"
+    },
+    {
+      "topico_02_sbs_00": "Psychosen",
+      "tipo": "constelacion+sbs",
+      "ref": "CONST_GH_01_TRONCO_CONSTERNACION .. CONST_GH_12_STOP_MADURACION (02_SBS_23)"
+    },
+    {
+      "topico_02_sbs_00": "Schilddrüse",
+      "tipo": "sbs",
+      "ref": "SBS_ENDO_TIROIDES, SBS_ECTO_TIROIDES_DUCT"
+    },
+    {
+      "topico_02_sbs_00": "Schizophrenie",
+      "tipo": "constelacion",
+      "ref": "CONST_GH_04_TERRITORIAL_MANIACO_DEPRESIVA .. CONST_GH_12_STOP_MADURACION, SBS_ECTO_CONST_TERRITORIAL"
+    },
+    {
+      "topico_02_sbs_00": "Speiseröhren-Ca",
+      "tipo": "sbs",
+      "ref": "SBS_ENDO_ESOFAGO_INF, SBS_ECTO_ESOFAGO_SUP"
+    },
+    {
+      "topico_02_sbs_00": "Syndrom",
+      "tipo": "mecanismo_tcr",
+      "ref": "SBS_ENDO_TCR + sindrome_tcr_efecto en los 52 SBS"
+    },
+    {
+      "topico_02_sbs_00": "Tinnitus",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_OIDO_TINNITUS"
+    },
+    {
+      "topico_02_sbs_00": "Uterus",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_UTERO_CUELLO, SBS_ENDO_UTERO_CUERPO, SBS_MESO_TRONCO_MIOMETRIO"
+    },
+    {
+      "topico_02_sbs_00": "Zähne",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_DIENTE_ESMALTE, SBS_MESO_NUE_DENTINA"
+    },
+    {
+      "topico_02_sbs_00": "Zuckerkrankheiten",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_ISLOTES_BETA, SBS_ECTO_PANCREAS_ALFA"
+    },
+    {
+      "topico_02_sbs_00": "Diabetes",
+      "tipo": "sbs",
+      "ref": "SBS_ECTO_ISLOTES_BETA"
+    }
+  ]
+}
