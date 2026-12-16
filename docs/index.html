@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -29,29 +29,6 @@
       --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
       --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       --radius: 16px;
-    }
-
-    html[data-theme="dark"] {
-      --bg: #0c131b;
-      --bg-pattern: rgba(148, 179, 214, 0.04);
-      --surface: #131d29;
-      --surface-alt: #192636;
-      --surface-elevated: #172331;
-      --ink: #e8eef5;
-      --muted: #9eb0c4;
-      --border: #25364a;
-      --accent: #5fa3f5;
-      --accent-2: #3dd6c4;
-      --accent-soft: rgba(95, 163, 245, 0.14);
-      --gold: #e0b948;
-      --gold-soft: rgba(224, 185, 72, 0.14);
-      --ok: #58d196;
-      --ok-soft: rgba(24, 99, 64, 0.24);
-      --warn: #f0b557;
-      --warn-soft: rgba(138, 83, 0, 0.24);
-      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.25);
-      --shadow-md: 0 14px 34px rgba(0, 0, 0, 0.35);
-      --shadow-lg: 0 22px 48px rgba(0, 0, 0, 0.45);
     }
 
     * { box-sizing: border-box; }
@@ -275,32 +252,6 @@
       box-shadow: 0 6px 16px rgba(27, 77, 137, 0.28);
     }
 
-    .theme-btn {
-      appearance: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      border: 1px solid var(--border);
-      background: var(--surface-alt);
-      color: var(--ink);
-      font-family: inherit;
-      font-size: 0.84rem;
-      font-weight: 600;
-      padding: 0.52rem 0.9rem;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .theme-btn:hover {
-      border-color: var(--gold);
-    }
-
-    .theme-btn svg {
-      width: 16px;
-      height: 16px;
-    }
-
     main {
       padding: 2rem 1.25rem 4.5rem;
     }
@@ -375,10 +326,6 @@
       background: var(--gold-soft);
       color: #9e7507;
       border-color: rgba(201, 162, 39, 0.3);
-    }
-
-    html[data-theme="dark"] .icon-badge.gold {
-      color: var(--gold);
     }
 
     .icon-badge.teal {
@@ -1184,12 +1131,6 @@
         2. Realidad técnica (arquitectura, datos y auditoría)
       </button>
     </div>
-
-    <button id="theme-toggle" class="theme-btn" type="button" aria-label="Cambiar entre tema claro y oscuro">
-      <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-      <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-      <span id="theme-label">Modo oscuro</span>
-    </button>
   </div>
 </nav>
 
@@ -1880,33 +1821,7 @@ derivativesRoot   = sha256("\n".join(sorted(f"{relative_path}:{sha256}")))      
       activateTab("tecnico", false);
     }
 
-    // 2. TEMA CLARO / OSCURO PERSISTENTE
-    const themeToggle = document.getElementById("theme-toggle");
-    const iconSun = document.getElementById("theme-icon-sun");
-    const iconMoon = document.getElementById("theme-icon-moon");
-    const themeLabel = document.getElementById("theme-label");
-
-    function applyTheme(theme) {
-      document.documentElement.setAttribute("data-theme", theme);
-      const isDark = theme === "dark";
-      iconSun.style.display = isDark ? "block" : "none";
-      iconMoon.style.display = isDark ? "none" : "block";
-      themeLabel.textContent = isDark ? "Modo claro" : "Modo oscuro";
-    }
-
-    const savedTheme = localStorage.getItem("gh_portal_theme");
-    if (savedTheme === "dark" || savedTheme === "light") {
-      applyTheme(savedTheme);
-    }
-
-    themeToggle.addEventListener("click", function () {
-      const current = document.documentElement.getAttribute("data-theme");
-      const next = current === "dark" ? "light" : "dark";
-      localStorage.setItem("gh_portal_theme", next);
-      applyTheme(next);
-    });
-
-    // 3. INTERACTION OBSERVER + PROGRESO + VOLVER ARRIBA
+    // 2. INTERACTION OBSERVER + PROGRESO + VOLVER ARRIBA
     if ("IntersectionObserver" in window) {
       const io = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
