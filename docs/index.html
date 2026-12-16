@@ -1247,56 +1247,6 @@
       </div>
     </article>
 
-    <!-- MÓDULO INTERACTIVO DIDÁCTICO: HOJAS EMBRIONARIAS -->
-    <article class="card reveal">
-      <div class="section-head">
-        <div class="icon-badge">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"/></svg>
-        </div>
-        <div>
-          <h2>Cómo ordena el sistema los 52 Programas Biológicos (SBS)</h2>
-          <div class="section-sub">Pulsa una hoja embrionaria para ver cómo responde el tejido según la 3.ª y 4.ª Ley de la GH</div>
-        </div>
-      </div>
-
-      <div class="germ-tabs" role="tablist" aria-label="Hojas embrionarias en GH">
-        <button type="button" class="germ-btn" role="tab" aria-selected="true" data-germ="endo">
-          <span class="germ-dot" style="background:#d9a300;"></span> Endodermo
-        </button>
-        <button type="button" class="germ-btn" role="tab" aria-selected="false" data-germ="meso-ant">
-          <span class="germ-dot" style="background:#d96d1a;"></span> Mesodermo Antiguo
-        </button>
-        <button type="button" class="germ-btn" role="tab" aria-selected="false" data-germ="meso-med">
-          <span class="germ-dot" style="background:#8f5a24;"></span> Mesodermo (Mesencéfalo)
-        </button>
-        <button type="button" class="germ-btn" role="tab" aria-selected="false" data-germ="meso-nuevo">
-          <span class="germ-dot" style="background:#c43e29;"></span> Mesodermo Nuevo
-        </button>
-        <button type="button" class="germ-btn" role="tab" aria-selected="false" data-germ="ecto">
-          <span class="germ-dot" style="background:#9e2348;"></span> Ectodermo
-        </button>
-      </div>
-
-      <div id="germ-panel" class="germ-panel" aria-live="polite">
-        <div class="germ-metric">
-          <small>Zona cerebral que lo dirige</small>
-          <strong id="germ-brain">Tronco Cerebral (Stammhirn)</strong>
-        </div>
-        <div class="germ-metric">
-          <small>Fase Activa (ca-Phase)</small>
-          <strong id="germ-ca">Aumento celular (adenocarcinoma / función reforzada)</strong>
-        </div>
-        <div class="germ-metric">
-          <small>Fase de Solución (pcl-Phase)</small>
-          <strong id="germ-pcl">Reducción caseosa por hongos y micobacterias (Tbc)</strong>
-        </div>
-        <div class="germ-metric">
-          <small>Ejemplos en la matriz (52 SBS)</small>
-          <strong id="germ-ex">Alvéolos pulmonares, túbulos colectores renales (TCR), mucosa gástrica/intestinal</strong>
-        </div>
-      </div>
-    </article>
-
     <article class="card reveal">
       <div class="section-head">
         <div class="icon-badge teal">
@@ -1444,61 +1394,7 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
-    // 2. EXPLORADOR DE HOJAS EMBRIONARIAS
-    const germData = {
-      "endo": {
-        brain: "Tronco Cerebral (Stammhirn)",
-        ca: "Aumento celular (adenocarcinoma / función reforzada)",
-        pcl: "Reducción caseosa por hongos y micobacterias (Tbc)",
-        ex: "Alvéolos pulmonares, túbulos colectores renales (TCR), mucosa gástrica e intestinal"
-      },
-      "meso-ant": {
-        brain: "Cerebelo (Kleinhirn)",
-        ca: "Aumento celular (mesotelioma / proliferación protectora)",
-        pcl: "Reducción caseosa por micobacterias Tbc y bacterias auxiliares",
-        ex: "Dermis (corion), pleura, peritoneo, pericardio, glándulas mamarias"
-      },
-      "meso-med": {
-        brain: "Mesencéfalo / Tronco Cerebral (5.ª categoría documentada)",
-        ca: "Aumento de masa muscular lisa y tono local (ej. mioma uterino)",
-        pcl: "Normalización funcional; el tejido engrosado permanece sin reducción Tbc",
-        ex: "Miometrio (musculatura lisa del útero) y musculatura lisa intestinal/arterial"
-      },
-      "meso-nuevo": {
-        brain: "Sustancia Blanca Cerebral (Marklager)",
-        ca: "Disminución celular (osteólisis, necrosis tisular)",
-        pcl: "Reconstrucción celular con bacterias (callo óseo / quistes); Grupo de Lujo en sentido biológico",
-        ex: "Huesos y cartílagos, ganglios linfáticos, parénquima renal, miocardio, ovarios/testículos"
-      },
-      "ecto": {
-        brain: "Corteza Cerebral (Großhirnrinde)",
-        ca: "Ulceración (pérdida de tejido) o alteración funcional (ej. parálisis motora)",
-        pcl: "Reconstrucción celular epitelial con inflamación en pcl-A (sin micobacterias ni hongos); crisis epileptoide marcada",
-        ex: "Epidermis, conductos galactóforos, arterias coronarias, bronquios, laringe, esmalte dental"
-      }
-    };
-
-    const germBtns = document.querySelectorAll(".germ-btn");
-    const elBrain = document.getElementById("germ-brain");
-    const elCa = document.getElementById("germ-ca");
-    const elPcl = document.getElementById("germ-pcl");
-    const elEx = document.getElementById("germ-ex");
-
-    germBtns.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        germBtns.forEach(function (b) { b.setAttribute("aria-selected", "false"); });
-        btn.setAttribute("aria-selected", "true");
-        const d = germData[btn.getAttribute("data-germ")];
-        if (d) {
-          elBrain.textContent = d.brain;
-          elCa.textContent = d.ca;
-          elPcl.textContent = d.pcl;
-          elEx.textContent = d.ex;
-        }
-      });
-    });
-
-    // 3. BOTONES COPIAR AL PORTAPAPELES
+    // 2. BOTONES COPIAR AL PORTAPAPELES
     function wireCopy(btn, getTextFn) {
       if (!btn) return;
       const originalText = btn.textContent;
