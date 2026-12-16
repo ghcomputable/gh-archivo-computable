@@ -397,6 +397,10 @@
       gap: 1.05rem;
     }
 
+    .grid-2 > * {
+      min-width: 0;
+    }
+
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -1082,6 +1086,9 @@
       border-radius: 12px;
       overflow: hidden;
       background: #101923;
+      align-self: start;
+      min-width: 0;
+      max-width: 100%;
     }
 
     .code-bar {
@@ -1102,6 +1109,8 @@
       border: 0;
       border-radius: 0;
       padding: 0.9rem 1rem;
+      white-space: pre-wrap;
+      word-break: break-word;
     }
 
     .agent-badges {
@@ -1548,7 +1557,7 @@ pip install mcp</pre>
         <p>
           Quienes trabajan con agentes de programación o investigación pueden conectar este repositorio de dos maneras para construir <strong>sus propias aplicaciones de estudio, buscadores temáticos, fichas interactivas o entornos de consulta acotada</strong>:
         </p>
-        <div class="grid-2" style="margin-top:0.8rem;">
+        <div class="grid-2" style="margin-top:0.8rem;align-items:start;">
           <div>
             <ul>
               <li><strong>Opción A · Conectar el servidor MCP (solo lectura):</strong> registra <code>08_publicacion_agentes/mcp_server_gh.py</code> en la configuración MCP de tu agente. El asistente consultará en tiempo real los 52 SBS, las hojas embrionarias, las constelaciones y los puentes anatómicos sin inventar datos.</li>
@@ -1565,14 +1574,16 @@ pip install mcp</pre>
           </div>
           <div class="code-box" style="margin-top:0;">
             <div class="code-bar">
-              <span>mcp_config.json (Antigravity / VS Code / Cursor / Claude / OpenCode / Hermes)</span>
+              <span>mcp_config.json (Clientes MCP)</span>
               <button type="button" class="copy-btn" data-copy-target="code-mcp-cfg">Copiar</button>
             </div>
             <pre id="code-mcp-cfg">{
   "mcpServers": {
     "gh-corpus-server": {
       "command": "python",
-      "args": ["/ruta/a/gh-archivo-computable/08_publicacion_agentes/mcp_server_gh.py"]
+      "args": [
+        "/ruta/a/gh-archivo-computable/08_publicacion_agentes/mcp_server_gh.py"
+      ]
     }
   }
 }</pre>
