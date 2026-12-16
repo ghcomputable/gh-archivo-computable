@@ -972,6 +972,58 @@
       transform: rotate(180deg);
     }
 
+    /* BOTÓN Y CAJÓN DESPLEGABLE TÉCNICO AL FINAL */
+    .tech-toggle-wrap {
+      text-align: center;
+      margin: 2rem 0 1.2rem;
+    }
+
+    .tech-toggle-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      background: linear-gradient(135deg, #13293d 0%, #1b4d89 100%);
+      color: #ffffff;
+      border: 2px solid var(--gold);
+      border-radius: 14px;
+      padding: 0.95rem 1.5rem;
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      max-width: 100%;
+    }
+
+    .tech-toggle-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .tech-toggle-btn svg.chevron {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      transition: transform 0.25s ease;
+    }
+
+    .tech-toggle-btn[aria-expanded="true"] svg.chevron {
+      transform: rotate(180deg);
+    }
+
+    .tech-drawer {
+      display: none;
+      margin-top: 1.25rem;
+      animation: panelFade 0.28s ease;
+    }
+
+    .tech-drawer.open {
+      display: block;
+    }
+
     .acc-body {
       display: none;
       padding: 0 1.05rem 0.95rem 2.75rem;
@@ -1541,6 +1593,204 @@ pip install mcp</pre>
       </div>
     </article>
 
+    <!-- BOTÓN DESPLEGABLE DE MEMORIA TÉCNICA COMPLETA -->
+    <div class="tech-toggle-wrap reveal">
+      <button
+        id="tech-toggle-btn"
+        class="tech-toggle-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="tech-drawer"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        <span id="tech-toggle-label">Ver versión técnica en detalle (qué se ha hecho, cómo, metodología, por qué, fin y eficacia)</span>
+        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+    </div>
+
+    <div id="tech-drawer" class="tech-drawer" aria-hidden="true">
+
+      <div class="grid-4">
+        <div class="kpi">
+          <div class="kpi-top">
+            <span class="num">52 · 12 · 20</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          </div>
+          <div class="lbl">SBS en matriz · Aristas de constelación · Casos clínicos anónimos graduados</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-top">
+            <span class="num">197</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          </div>
+          <div class="lbl">Mapeos ontológicos SSSOM (51 FMA exactos, Fungi 4751, 7 MeSH fisiológicos)</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-top">
+            <span class="num">6 tools</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <div class="lbl">Servidor MCP determinista en solo lectura (<code>mcp_server_gh.py</code>)</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-top">
+            <span class="num">208 / 208</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <div class="lbl">Artefactos verificados SHA-256 en <code>MANIFEST_GLOBAL_COMPUTABILIDAD.json</code></div>
+        </div>
+      </div>
+
+      <article class="card">
+        <div class="section-head">
+          <div class="icon-badge gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </div>
+          <div>
+            <h2>1. Por qué se ha hecho y con qué fin</h2>
+            <div class="section-sub">Blindaje epistemológico frente a la alucinación generativa y separación estricta entre datos abiertos y copyright</div>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="feature-card">
+            <h3>El problema técnico (Por qué)</h3>
+            <p>
+              Los modelos de lenguaje genéricos «alucinan» cuando reciben preguntas sobre <strong>Germanische Heilkunde (GH)</strong>: sustituyen los conceptos precisos (choque biológico / DHS) por psicologizaciones ajenas a la obra de Hamer, rellenan lagunas por estadística y mezclan corrientes incompatibles con la 3.ª y 4.ª Ley.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>El propósito final (Con qué fin)</h3>
+            <p>
+              Construir una <strong>capa de conocimiento computable, determinista, verificable y abierta</strong> que permita a investigadores, estudiantes y desarrolladores consultar la estructura exacta de las 5 Leyes Biológicas en varios idiomas, conectar agentes de IA bajo reglas estrictas (<code>AGENTS.md</code> + MCP) y preservar la trazabilidad sin redistribuir los libros completos protegidos por derechos de autor (<em>Amici di Dirk</em>).
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="section-head">
+          <div class="icon-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div>
+            <h2>2. Qué hemos hecho exactamente (Inventario público verificado)</h2>
+            <div class="section-sub">Artefactos abiertos generados en <code>07_datasets_estructurados/</code>, <code>08_publicacion_agentes/</code> y <code>scripts_computabilidad/</code></div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Componente publicado</th>
+                <th>Contenido técnico verificado</th>
+                <th>Licencia</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>07_datasets_estructurados/</code></td>
+                <td>
+                  <strong>Tablas Parquet / JSON / JSONL:</strong> <code>sbs_matrix</code> (52 SBS × 24 cols), <code>constellation_edges</code> (12 aristas × 18 cols) y <code>clinical_cases</code> (20 casos graduados anónimos).<br>
+                  <strong>Ontologías y esquemas:</strong> <code>gh_ontology_mappings.sssom.tsv</code> (197 filas SSSOM), <code>gh_terminology_skos.jsonld</code> (SKOS trilingüe <code>de/en/es</code>), <code>sbs_knowledge_graph.jsonld</code>, <code>ontology_bridge.jsonld</code>, LinkML (<code>gh_schema.yaml</code>), JSON Schemas, SQL DuckPGQ (<code>duckpgq_constellations.sql</code>) y metadatos <code>croissant_gh_metadata.json</code>.
+                </td>
+                <td><span class="scope-tag pub">CC BY 4.0</span></td>
+              </tr>
+              <tr>
+                <td><code>08_publicacion_agentes/</code></td>
+                <td>
+                  <strong>Interfaz para agentes IA:</strong> <code>llms.txt</code>, <code>llms-full.txt</code> y <code>mcp_server_gh.py</code> (servidor MCP en modo solo lectura con 6 herramientas deterministas).<br>
+                  <strong>Procedencia criptográfica:</strong> <code>ro-crate-metadata.json</code>, <code>ipld_manifest_dag.json</code> y <code>MANIFEST_GLOBAL_COMPUTABILIDAD.json</code> (208/208 SHA-256).
+                </td>
+                <td><span class="scope-tag pub">CC BY 4.0 / MIT</span></td>
+              </tr>
+              <tr>
+                <td><code>scripts_computabilidad/</code></td>
+                <td>Scripts Python reproducibles (<code>00..09</code> + orquestador acíclico <code>run_all.py</code>) para validar limpieza léxica, construir matrices, grafos, mapeos SSSOM/SKOS, manifiestos SHA-256 y batería de pruebas E2E + carga real con <code>datasets.load_dataset</code>.</td>
+                <td><span class="scope-tag pub">MIT License</span></td>
+              </tr>
+              <tr>
+                <td><code>AGENTS.md</code> &amp; <code>LICENSE</code></td>
+                <td>Contrato normativo de ortodoxia doctrinal para agentes e historial de exclusiones legales (deja expresamente fuera de los repositorios abiertos las fuentes completas originales).</td>
+                <td><span class="scope-tag pub">Abierto · Documental</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="section-head">
+          <div class="icon-badge teal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h2>3. Cómo se ha hecho y metodología científica</h2>
+            <div class="section-sub">Pipeline determinista sin IA generativa en la transformación de datos + auditoría cruzada contra el alemán original</div>
+          </div>
+        </div>
+
+        <div class="split-media">
+          <div>
+            <ul>
+              <li><strong>Limpieza determinista verificada sin LLM:</strong> normalización automatizada mediante scripts Python comprobando similitud léxica estricta (mín. <code>0,9976</code> en libros y fidelidad palabra a palabra <code>27/27</code> en monografías SBS) para no alterar ni un término médico de Hamer.</li>
+              <li><strong>Fidelidad embriológica y anatómica (5 categorías documentadas):</strong> clasificación de los 52 SBS en las hojas clásicas más la 5.ª categoría documentada <code>Mesodermo (Mittelhirn / Musculatura lisa)</code> para el miometrio (<code>SBS_MESO_TRONCO_MIOMETRIO</code>), diferenciando relé, comportamiento en <code>ca-Phase</code> / <code>pcl-Phase</code>, microbios de 4.ª Ley (Cerebelo restringido a Tbc/bacterias auxiliares; <code>Fungi NCBITaxon:4751</code> solo en Endodermo) y Sentido Biológico (5.ª Ley).</li>
+              <li><strong>Honestidad de procedencia (<code>provenance_terminologica</code> vs. <code>procedencia_facetas</code>):</strong> en los 52 SBS se audita cada ancla de texto en el cuerpo literal (excluyendo frontmatter, todas <code>linea &gt; 20</code>): <code>organo_de</code> (35 literales exactos + 17 subtérminos parciales, 0 sin verificar) y <code>dhs_de</code> (41 exactos + 3 subtérminos + 8 glosas marcadas explícitamente como no literales). Las facetas clínicas se declaran como canon curado (<code>260/260</code> campos completos en <code>tabla_cientifica_coverage.json</code>).</li>
+              <li><strong>Bifurcación clínica obligatoria A/B:</strong> en <code>clinical_cases</code> (20 casos anónimos), los 15/15 casos donde no consta lateralidad biológica o estado hormonal completo generan automáticamente la bifurcación condicional <em>Hipótesis A (diestro)</em> / <em>Hipótesis B (zurdo)</em>, y marcan <code>no_consta</code> cuando falta el dato.</li>
+              <li><strong>Puente ontológico sin contaminación (<code>gh:epistemicScope="GH-only"</code>):</strong> 197 mapeos SSSOM alinean 51/52 órganos con FMA exacto, dejan SNOMED CT como <code>semapv:Unmapped</code> (por licencia UMLS) y enlazan 7 descriptores MeSH fisiológicos únicamente como <code>skos:relatedMatch</code> (0.65) para no confundir anatomía/fisiología estándar con la etiología biológica de GH.</li>
+              <li><strong>Trazabilidad criptográfica y pruebas E2E reales:</strong> raíces SHA-256 reproducibles (<code>claimRoot</code>, <code>corpusRoot_actual</code>, <code>derivativesRoot</code>), verificación de carga real desde Hugging Face Hub (<code>datasets.load_dataset</code> v5.2.0, 3/3 configuraciones OK) y respaldo descentralizado IPFS (<code>CIDv1</code> sobre 42 archivos públicos abiertos).</li>
+            </ul>
+          </div>
+          <figure class="media-frame" style="margin:0;">
+            <img src="./assets/neuroanatomy_atlas.jpg" alt="Visualización neuroanatómica sagital limpia de corteza, sustancia blanca, cerebelo y tronco cerebral" loading="lazy">
+            <figcaption class="media-caption">
+              <strong>Eje Psique – Cerebro – Órgano:</strong> cada programa SBS vincula el conflicto biológico (DHS), el relé cerebral específico y la evolución bifásica tisular.
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="section-head">
+          <div class="icon-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <div>
+            <h2>4. Para qué sirve y cómo logra su eficacia práctica</h2>
+            <div class="section-sub">Por qué este diseño reduce errores frente a consultas libres a modelos de lenguaje</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="feature-card">
+            <h3>Eficacia por consulta determinista (MCP + <code>llms.txt</code>)</h3>
+            <p>
+              Al conectar un agente al servidor <code>mcp_server_gh.py</code> (solo lectura), las respuestas salen de registros indexados (<code>consultar_sbs</code>, <code>listar_por_hoja_embrionaria</code>, <code>consultar_constelaciones</code>, <code>consultar_casos_clinicos</code>, <code>consultar_puente_ontologico</code>, <code>obtener_cita_literal</code>) e incluyen la advertencia obligatoria y el alcance de cita, evitando inventos estadísticos.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Eficacia frente al reduccionismo superficial</h3>
+            <p>
+              Impide responder «síntoma = conflicto» en abstracto: la propia estructura de datos fuerza a considerar hoja embrionaria, fase activa frente a <code>pcl-A</code>/epicrisis/<code>pcl-B</code>, lateralidad por aplauso, estado hormonal, El Síndrome (TCR) y constelaciones activas (incluyendo marcas explícitas cuando un concepto no está documentado en una monografía).
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Eficacia científica e interoperable</h3>
+            <p>
+              Al publicar Parquet, JSON-LD, LinkML, SSSOM, SKOS trilingüe (<code>de/en/es</code>) y Croissant validado, cualquier investigador puede cruzar el vocabulario original de Hamer con ontologías anatómicas estándar sin contaminar la semántica propia de la GH.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Eficacia de preservación y resiliencia</h3>
+            <p>
+              Cada archivo derivado público cuenta con huella SHA-256 verificable por terceros (<code>208/208 OK</code>) y replicación en paralelo en Hugging Face Datasets, GitHub e IPFS (<code>CIDv1</code>), evitando la pérdida o alteración silenciosa si cambia una plataforma.
+            </p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
   </section>
 
 </main>
@@ -1624,6 +1874,26 @@ pip install mcp</pre>
         return target ? target.textContent : "";
       });
     });
+
+    // 3. DESPLEGABLE DE VERSIÓN TÉCNICA DETALLADA AL FINAL
+    const techBtn = document.getElementById("tech-toggle-btn");
+    const techDrawer = document.getElementById("tech-drawer");
+    const techLabel = document.getElementById("tech-toggle-label");
+    if (techBtn && techDrawer && techLabel) {
+      techBtn.addEventListener("click", function () {
+        const isOpen = techDrawer.classList.toggle("open");
+        techBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        techDrawer.setAttribute("aria-hidden", isOpen ? "false" : "true");
+        techLabel.textContent = isOpen
+          ? "Ocultar versión técnica en detalle"
+          : "Ver versión técnica en detalle (qué se ha hecho, cómo, metodología, por qué, fin y eficacia)";
+        if (isOpen) {
+          setTimeout(function () {
+            techDrawer.scrollIntoView({ behavior: "smooth", block: "start" });
+          }, 60);
+        }
+      });
+    }
   })();
 </script>
 
