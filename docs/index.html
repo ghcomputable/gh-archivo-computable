@@ -5,7 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Germanische Heilkunde (GH) — Archivo Computable y Verificable</title>
   <meta name="description" content="Base estructurada, verificable y abierta sobre la Germanische Heilkunde (GH): 52 Programas Biológicos (SBS), 12 constelaciones y diccionarios en Hugging Face Datasets y GitHub para estudio, investigación y agentes MCP.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="ghcomputable">
+  <meta name="keywords" content="Germanische Heilkunde, GH, Ryke Geerd Hamer, 5 Leyes Biológicas, Programas Biológicos Especiales, SBS, Nueva Medicina Germánica, NMG, MCP Server, Hugging Face Datasets, SSSOM, SKOS, LinkML, JSON-LD">
   <link rel="canonical" href="https://gh-archivo-computable.vercel.app/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="text/markdown" href="https://gh-archivo-computable.vercel.app/llms.txt" title="LLMs Context">
 
   <!-- Open Graph / WhatsApp / Facebook -->
   <meta property="og:type" content="website">
@@ -27,6 +32,130 @@
   <meta name="twitter:description" content="52 Programas Biológicos (SBS), constelaciones y diccionarios en Hugging Face Datasets y GitHub para estudio e investigación responsable.">
   <meta name="twitter:image" content="https://gh-archivo-computable.vercel.app/assets/og-preview.jpg">
   <meta name="twitter:image:alt" content="Archivo computable de Germanische Heilkunde (GH)">
+
+  <!-- Datos estructurados Schema.org (SEO / Google Dataset Search / GEO / AEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://gh-archivo-computable.vercel.app/#website",
+        "url": "https://gh-archivo-computable.vercel.app/",
+        "name": "Germanische Heilkunde (GH) — Archivo Computable",
+        "inLanguage": "es"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://gh-archivo-computable.vercel.app/#webpage",
+        "url": "https://gh-archivo-computable.vercel.app/",
+        "name": "Germanische Heilkunde (GH) — Base Estructurada y Verificable",
+        "description": "Base estructurada, verificable y abierta sobre las 5 Leyes Biológicas descubiertas por el Dr. Ryke Geerd Hamer para estudio documental, investigación y consulta mediante agentes MCP.",
+        "isPartOf": { "@id": "https://gh-archivo-computable.vercel.app/#website" },
+        "primaryImageOfPage": "https://gh-archivo-computable.vercel.app/assets/og-preview.jpg",
+        "dateModified": "2026-12-20",
+        "inLanguage": "es"
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://gh-archivo-computable.vercel.app/#dataset",
+        "name": "Germanische Heilkunde (GH) Computable Corpus Datasets",
+        "alternateName": [
+          "Archivo Computable GH",
+          "5 Leyes Biológicas — Base Computable",
+          "NMG — Dataset Estructurado (Germanische Heilkunde)"
+        ],
+        "description": "Datasets tabulares, ontologías SKOS trilingües (de/en/es), mapeos anatómicos SSSOM, 52 Programas Biológicos Especiales (SBS), 12 constelaciones cerebrales y 20 casos clínicos anónimos graduados de la Germanische Heilkunde (GH).",
+        "url": "https://huggingface.co/datasets/ghcomputable/germanische-heilkunde-computable",
+        "sameAs": [
+          "https://huggingface.co/datasets/ghcomputable/germanische-heilkunde-computable",
+          "https://github.com/ghcomputable/gh-archivo-computable",
+          "https://gateway.pinata.cloud/ipfs/bafybeifcayimlomnnhpesseuahgd5jhiodg5dswanrcsy6qgpb323pe63q/"
+        ],
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "isAccessibleForFree": true,
+        "inLanguage": ["es", "de", "en"],
+        "keywords": [
+          "Germanische Heilkunde",
+          "GH",
+          "Ryke Geerd Hamer",
+          "5 Leyes Biológicas",
+          "Programas Biológicos Especiales",
+          "SBS",
+          "SSSOM",
+          "SKOS",
+          "LinkML",
+          "Parquet",
+          "MCP"
+        ],
+        "creator": {
+          "@type": "Organization",
+          "name": "ghcomputable",
+          "url": "https://github.com/ghcomputable"
+        },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/vnd.apache.parquet",
+            "contentUrl": "https://huggingface.co/datasets/ghcomputable/germanische-heilkunde-computable"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/ld+json",
+            "contentUrl": "https://github.com/ghcomputable/gh-archivo-computable/tree/main/07_datasets_estructurados"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://gh-archivo-computable.vercel.app/#mcp",
+        "name": "gh-corpus-server (Servidor MCP de Germanische Heilkunde)",
+        "description": "Servidor Model Context Protocol (MCP) determinista en modo solo lectura para consultar 52 SBS, constelaciones, casos anónimos y puentes ontológicos de GH en Antigravity, OpenCode, VS Code, Cursor, Claude Code y Hermes Agent.",
+        "codeRepository": "https://github.com/ghcomputable/gh-archivo-computable",
+        "programmingLanguage": "Python",
+        "license": "https://opensource.org/licenses/MIT"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://gh-archivo-computable.vercel.app/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es el Archivo Computable de la Germanische Heilkunde (GH)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es una base de datos abierta, estructurada y verificable mediante huellas SHA-256 sobre las 5 Leyes Biológicas descubiertas por el Dr. Ryke Geerd Hamer. Reúne 52 Programas Biológicos Especiales (SBS), 12 constelaciones cerebrales, 20 casos anónimos y un vocabulario trilingüe (alemán, inglés y español) para estudio e investigación sin mezclar teorías ajenas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Incluye los libros completos del Dr. Hamer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Los textos íntegros del Dr. Hamer conservan sus derechos de autor (Amici di Dirk) y no se suben ni redistribuyen en Hugging Face, GitHub ni IPFS. Los repositorios abiertos publican únicamente tablas lógicas, esquemas, diccionarios trilingües, mapeos anatómicos y el servidor de consulta MCP."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Sirve como consultor médico o sustituye a un profesional?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Es exclusivamente una herramienta de estudio, investigación documental y desarrollo técnico responsable. En GH ningún síntoma se interpreta en abstracto: es obligatorio comprobar lateralidad biológica por aplauso, estado hormonal, cronología DHS/CL, El Síndrome (TCR) y posibles constelaciones."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo pueden usar este repositorio agentes como Antigravity, OpenCode, VS Code, Cursor, Claude Code o Hermes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Clonando el repositorio desde GitHub (ghcomputable/gh-archivo-computable), instalando el paquete mcp y conectando 08_publicacion_agentes/mcp_server_gh.py por protocolo MCP en modo solo lectura, o leyendo AGENTS.md y llms.txt como contexto base para construir aplicaciones de estudio."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #f5f3ee;

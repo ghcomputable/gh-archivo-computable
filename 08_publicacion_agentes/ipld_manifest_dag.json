@@ -8,13 +8,13 @@
   "nota_criptografica": "Fórmulas verificables por terceros: claimRoot = sha256('\\n'.join(sorted(f'{id_archivo}:{sha256_literal}'))) sobre 210 fuentes de MANIFEST_REESTRUCTURADO.json; corpusRoot_actual = sha256('\\n'.join(sorted(f'{file_name}:{sha256_archivo_actual}'))) sobre las 210 fuentes .md reales de 02_ (excluyendo 00_INDICE_GENERAL_HAMER.md, anclado aparte vía indice_general_sha256); derivativesRoot = sha256('\\n'.join(sorted(f'{relative_path}:{sha256}'))) sobre los ficheros derivados de 06_+07_+08_+scripts_computabilidad+LICENSE+README.md (excluyendo ipld_manifest_dag.json, MANIFEST_GLOBAL_COMPUTABILIDAD.json, ro-crate-metadata.json y *.pyc).",
   "cid_version": 1,
   "hash_algorithm": "sha2-256",
-  "generated_utc": "2026-12-15T17:12:50.340909+00:00",
+  "generated_utc": "2026-12-20T08:52:56.482296+00:00",
   "claimRoot": "26b307d2c49efffc7cca7b5b2b1a22da483ee1b60eb8f3128c601c663188938e",
   "claimRoot_multihash": "122026b307d2c49efffc7cca7b5b2b1a22da483ee1b60eb8f3128c601c663188938e",
   "corpusRoot_actual": "bd7cd4be6f8668792c60061cf9023fbaba615ca6d475383773cc4b3099b6c2fc",
   "corpusRoot_actual_multihash": "1220bd7cd4be6f8668792c60061cf9023fbaba615ca6d475383773cc4b3099b6c2fc",
-  "derivativesRoot": "f32a8fe1f943f25709ad48b37fe4c3a9ac72eaba64befcd866c05efb999516d9",
-  "derivativesRoot_multihash": "1220f32a8fe1f943f25709ad48b37fe4c3a9ac72eaba64befcd866c05efb999516d9",
+  "derivativesRoot": "d5e6386262688e19eed5b6163ed1a16862e5b1d2936c8070f68c94b8e0ace8ae",
+  "derivativesRoot_multihash": "1220d5e6386262688e19eed5b6163ed1a16862e5b1d2936c8070f68c94b8e0ace8ae",
   "indice_general_sha256": "f064836ab675dcfb6629ae4bad2fdf94089eb3df085d1cd6a229d5dc09f052f1",
   "total_immutable_sources": 210,
   "total_derived_datasets": 206,
@@ -3500,9 +3500,9 @@
     {
       "@id": "gh:derived:07_datasets_estructurados/README.md",
       "relative_path": "07_datasets_estructurados/README.md",
-      "bytes": 4585,
-      "sha256": "e10e21078d6e221d89f3070eb4b98c556029f37d61906fc49def9f9097f03e77",
-      "multihash_sha256": "1220e10e21078d6e221d89f3070eb4b98c556029f37d61906fc49def9f9097f03e77",
+      "bytes": 5177,
+      "sha256": "1c998351c2adc75544c61eeacae913552d6a86dffa548d745a9e8ee085c46619",
+      "multihash_sha256": "12201c998351c2adc75544c61eeacae913552d6a86dffa548d745a9e8ee085c46619",
       "derivedFromClaimRoot": "26b307d2c49efffc7cca7b5b2b1a22da483ee1b60eb8f3128c601c663188938e"
     },
     {
@@ -3549,16 +3549,16 @@
       "@id": "gh:derived:07_datasets_estructurados/croissant_gh_metadata.json",
       "relative_path": "07_datasets_estructurados/croissant_gh_metadata.json",
       "bytes": 9796,
-      "sha256": "8cac08b4186f6a1a58eff3bb20630d6995d9f03f6e3836b09eb62742723196d3",
-      "multihash_sha256": "12208cac08b4186f6a1a58eff3bb20630d6995d9f03f6e3836b09eb62742723196d3",
+      "sha256": "ec4760485d4997be648ca4cec95b60a5495d6cd69b5c66f34e8df5e61cb7ae9d",
+      "multihash_sha256": "1220ec4760485d4997be648ca4cec95b60a5495d6cd69b5c66f34e8df5e61cb7ae9d",
       "derivedFromClaimRoot": "26b307d2c49efffc7cca7b5b2b1a22da483ee1b60eb8f3128c601c663188938e"
     },
     {
       "@id": "gh:derived:07_datasets_estructurados/gh_ontology_mappings.sssom.tsv",
       "relative_path": "07_datasets_estructurados/gh_ontology_mappings.sssom.tsv",
       "bytes": 51070,
-      "sha256": "a4524b080caaadb9673114a71a411389243838781b167321c4c0a8e66bb00a78",
-      "multihash_sha256": "1220a4524b080caaadb9673114a71a411389243838781b167321c4c0a8e66bb00a78",
+      "sha256": "2888cd0c72127861019305a099ffb3c4ad62f08549392144147d60d465651953",
+      "multihash_sha256": "12202888cd0c72127861019305a099ffb3c4ad62f08549392144147d60d465651953",
       "derivedFromClaimRoot": "26b307d2c49efffc7cca7b5b2b1a22da483ee1b60eb8f3128c601c663188938e"
     },
     {
@@ -3676,9 +3676,9 @@
     {
       "@id": "gh:derived:README.md",
       "relative_path": "README.md",
-      "bytes": 3187,
-      "sha256": "823f5f830f71d6acb8d11a978db3bec1d41d69ff891253d3688a9ff95f406fa7",
-      "multihash_sha256": "1220823f5f830f71d6acb8d11a978db3bec1d41d69ff891253d3688a9ff95f406fa7",
+      "bytes": 4735,
+      "sha256": "0f5e0162da2dd965936ca2f3f633a6f54918cecfb08707aed482baad1a545f6d",
+      "multihash_sha256": "12200f5e0162da2dd965936ca2f3f633a6f54918cecfb08707aed482baad1a545f6d",
       "derivedFromClaimRoot": "26b307d2c49efffc7cca7b5b2b1a22da483ee1b60eb8f3128c601c663188938e"
     },
     {

@@ -73,7 +73,7 @@
       "name": "gh_ontology_mappings.sssom.tsv",
       "contentUrl": "gh_ontology_mappings.sssom.tsv",
       "encodingFormat": "text/tab-separated-values",
-      "sha256": "a4524b080caaadb9673114a71a411389243838781b167321c4c0a8e66bb00a78"
+      "sha256": "2888cd0c72127861019305a099ffb3c4ad62f08549392144147d60d465651953"
     },
     {
       "@type": "cr:FileObject",
@@ -113,7 +113,7 @@
       "name": "README.md",
       "contentUrl": "README.md",
       "encodingFormat": "text/markdown",
-      "sha256": "e10e21078d6e221d89f3070eb4b98c556029f37d61906fc49def9f9097f03e77"
+      "sha256": "1c998351c2adc75544c61eeacae913552d6a86dffa548d745a9e8ee085c46619"
     },
     {
       "@type": "cr:FileObject",

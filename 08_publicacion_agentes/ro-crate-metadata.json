@@ -1708,13 +1708,13 @@
       "@id": "07_datasets_estructurados/croissant_gh_metadata.json",
       "@type": "File",
       "contentSize": 9796,
-      "sha256": "8cac08b4186f6a1a58eff3bb20630d6995d9f03f6e3836b09eb62742723196d3"
+      "sha256": "ec4760485d4997be648ca4cec95b60a5495d6cd69b5c66f34e8df5e61cb7ae9d"
     },
     {
       "@id": "07_datasets_estructurados/gh_ontology_mappings.sssom.tsv",
       "@type": "File",
       "contentSize": 51070,
-      "sha256": "a4524b080caaadb9673114a71a411389243838781b167321c4c0a8e66bb00a78"
+      "sha256": "2888cd0c72127861019305a099ffb3c4ad62f08549392144147d60d465651953"
     },
     {
       "@id": "07_datasets_estructurados/gh_terminology_skos.jsonld",
@@ -1731,8 +1731,8 @@
     {
       "@id": "07_datasets_estructurados/README.md",
       "@type": "File",
-      "contentSize": 4585,
-      "sha256": "e10e21078d6e221d89f3070eb4b98c556029f37d61906fc49def9f9097f03e77"
+      "contentSize": 5177,
+      "sha256": "1c998351c2adc75544c61eeacae913552d6a86dffa548d745a9e8ee085c46619"
     },
     {
       "@id": "07_datasets_estructurados/sbs_knowledge_graph.jsonld",
@@ -1786,7 +1786,7 @@
       "@id": "08_publicacion_agentes/ipld_manifest_dag.json",
       "@type": "File",
       "contentSize": 233627,
-      "sha256": "0cdb6d162509783da86fd0909ca8137bfb937dd1b73e7421ccddd6c0696d558c"
+      "sha256": "9261cdaccdf182b33d894f8db0f31bd5ad4cb4c273042d81f3b8f78804c1515a"
     },
     {
       "@id": "08_publicacion_agentes/llms-full.txt",
@@ -1881,8 +1881,8 @@
     {
       "@id": "README.md",
       "@type": "File",
-      "contentSize": 3187,
-      "sha256": "823f5f830f71d6acb8d11a978db3bec1d41d69ff891253d3688a9ff95f406fa7"
+      "contentSize": 4735,
+      "sha256": "0f5e0162da2dd965936ca2f3f633a6f54918cecfb08707aed482baad1a545f6d"
     }
   ]
 }

@@ -1,21 +1,65 @@
-# Germanische Heilkunde (GH) — Repositorio del Corpus Computable
+# Germanische Heilkunde (GH) — Archivo Computable y Verificable
 
-Este espacio de trabajo preserva y estructura el corpus original de la **Germanische Heilkunde (GH)** del Dr. med. Mag. theol. Ryke Geerd Hamer bajo las reglas de ortodoxia de [AGENTS.md](file:///c:/Antigravity/GH/AGENTS.md).
+[![Portal Web](https://img.shields.io/badge/Portal_Web-Vercel-13293d?style=flat-square)](https://gh-archivo-computable.vercel.app/)
+[![Hugging Face Datasets](https://img.shields.io/badge/Hugging_Face-Datasets-ffd21e?style=flat-square)](https://huggingface.co/datasets/ghcomputable/germanische-heilkunde-computable)
+[![Licencia Datos](https://img.shields.io/badge/Datos-CC_BY_4.0-186340?style=flat-square)](./LICENSE)
+[![Licencia Código](https://img.shields.io/badge/Código-MIT-1b4d89?style=flat-square)](./LICENSE)
 
-## Mapa de carpetas (`01_` .. `08_`)
-- `01_fuentes_originales_backup/` — Respaldo crudo inicial (`.txt` y `.json`). Inmutable.
-- `02_corpus_hamer_reestructurado/` — Corpus maestro reestructurado (`211` `.md` + `MANIFEST_REESTRUCTURADO.json`). **Fuente de verdad inmutable** (paridad 1:1 con NotebookLM `379a2207`).
-- *(Hueco `03_`)* — `03_casos_estudio/` fue eliminada explícitamente del proyecto.
-- `04_proyectos_ludicos/` — Prototipos lúdicos familiares e imágenes.
-- `05_juego_oca_trivial_5lb/` — Juego de la Oca / Trivial de las 5 Leyes Biológicas (`web/`).
-- `06_corpus_limpio_multilingue/` — Limpieza determinista de libros (`143`) y fichas SBS (`27`) sin pérdida de terminología de GH.
-- `07_datasets_estructurados/` — Datasets computables (`sbs_matrix`, `constellation_edges`, `clinical_cases.jsonl`, SSSOM, LinkML, JSON-LD, Parquet, DuckPGQ SQL, `croissant_gh_metadata.json`).
-  - **Hojas embrionarias (`5` categorías):** además de las 4 hojas clásicas, incluye `Mesodermo (Mittelhirn / Musculatura lisa)` (`SBS_MESO_TRONCO_MIOMETRIO`, regido por Mesencéfalo/Tronco Cerebral en `02_SBS_18`).
-  - **Procedencia:** `procedencia_facetas` en `sbs_matrix.json` indica que las facetas clínicas son canon curado contra la monografía; solo `provenance_terminologica` lleva ancla automática `archivo:línea` (siempre sobre el cuerpo literal, nunca frontmatter).
-- `08_publicacion_agentes/` — Artefactos para agentes e integridad (`llms.txt`, `llms-full.txt`, `mcp_server_gh.py`, `ro-crate-metadata.json`, `ipld_manifest_dag.json`, `MANIFEST_GLOBAL_COMPUTABILIDAD.json`).
-  - Fórmula verificable en `ipld_manifest_dag.json`: `derivativesRoot = sha256("\n".join(sorted(f"{relative_path}:{sha256}")))` sobre `06_+07_+08_` (excluyendo `ipld_manifest_dag.json`, `MANIFEST_GLOBAL_COMPUTABILIDAD.json`, `ro-crate-metadata.json` y `*.pyc`). `corpusRoot_actual` verifica las `210` fuentes `.md` actuales de `02_` (y `00_INDICE_GENERAL_HAMER.md` va anclado aparte en `indice_general_sha256`).
-- `scripts_computabilidad/` — Scripts `00..09` + `run_all.py` que construyen `06_`, `07_` y `08_`.
-- [LICENSE](file:///c:/Antigravity/GH/LICENSE) y [07_datasets_estructurados/README.md](file:///c:/Antigravity/GH/07_datasets_estructurados/README.md) — Licencia `CC-BY-4.0` y Dataset Card para Hugging Face (exclusivamente sobre los artefactos derivados `07_`/`08_`, excluyendo los textos originales con copyright).
-- `cerebro/` — Memoria operativa (`ESTADO_ACTUAL.md`, `NOTEBOOK_CONFIG.json`, `computabilidad_gh/`).
-- `_legacy/etl_inicial/` — Scripts `.py` históricos de la etapa `01_ → 02_` (archivados, no ejecutar).
-- [00_INDICE_GENERAL_HAMER.md](file:///c:/Antigravity/GH/00_INDICE_GENERAL_HAMER.md) — Índice maestro del corpus `02_` (inmutable; nota: su enlace a `05_DOCTRINA_05_MICROBIOS_METASTASIS_Y_MARCADORES.md` remite a las partes `_P01.md` / `_P02.md`).
+Base de datos abierta, estructurada, multilingüe (`de`/`en`/`es`) y determinista sobre las **5 Leyes Biológicas de la Naturaleza** descubiertas por el Dr. med. Mag. theol. Ryke Geerd Hamer (**Germanische Heilkunde (GH)**; en adelante, **GH**), bajo las reglas estrictas de ortodoxia de [AGENTS.md](./AGENTS.md).
+
+## Puntos de acceso públicos oficiales
+- **Portal Web explicativo y guía práctica:** https://gh-archivo-computable.vercel.app/
+- **Datasets Parquet / Croissant (Hugging Face):** https://huggingface.co/datasets/ghcomputable/germanische-heilkunde-computable
+- **Archivo para agentes web (`llms.txt`):** https://gh-archivo-computable.vercel.app/llms.txt
+- **Respaldo descentralizado resistente a caídas o censura (IPFS · `CIDv1`):** https://gateway.pinata.cloud/ipfs/bafybeifcayimlomnnhpesseuahgd5jhiodg5dswanrcsy6qgpb323pe63q/
+
+---
+
+## Cómo usar este repositorio (Python y Agentes MCP)
+
+### 1. Cargar los datasets directamente desde Hugging Face
+```python
+from datasets import load_dataset
+
+ds_sbs = load_dataset("ghcomputable/germanische-heilkunde-computable", "sbs_matrix", split="train")
+ds_const = load_dataset("ghcomputable/germanische-heilkunde-computable", "constellation_edges", split="train")
+ds_cases = load_dataset("ghcomputable/germanische-heilkunde-computable", "clinical_cases", split="train")
+```
+
+### 2. Conectar el servidor MCP a Antigravity, OpenCode, VS Code, Cursor, Claude Code o Hermes
+```bash
+git clone https://github.com/ghcomputable/gh-archivo-computable.git
+cd gh-archivo-computable
+pip install mcp
+```
+
+Añade el servidor determinista de solo lectura en la configuración `mcpServers` de tu agente:
+```json
+{
+  "mcpServers": {
+    "gh-corpus-server": {
+      "command": "python",
+      "args": [
+        "/ruta/a/gh-archivo-computable/08_publicacion_agentes/mcp_server_gh.py"
+      ]
+    }
+  }
+}
+```
+Herramientas disponibles en `mcp_server_gh.py`: `consultar_sbs`, `listar_por_hoja_embrionaria`, `consultar_puente_ontologico`, `consultar_casos_clinicos`, `consultar_constelaciones` y `obtener_cita_literal`.
+
+---
+
+## Qué incluye este repositorio público (y qué queda excluido)
+- **`07_datasets_estructurados/` (`CC BY 4.0`):**
+  - `sbs_matrix.parquet` / `.json` / `.jsonld` (`52` Programas Biológicos Especiales en `5` categorías embriológico-cerebrales, incluida `Mesodermo (Mittelhirn / Musculatura lisa)` en miometrio).
+  - `constellation_edges.parquet` / `.json` (`12` aristas de constelaciones cerebrales bihemisféricas).
+  - `clinical_cases.parquet` / `.jsonl` (`20` casos clínicos anónimos graduados con bifurcación obligatoria Hipótesis A diestro / Hipótesis B zurdo).
+  - `gh_ontology_mappings.sssom.tsv` (`197` mapeos anatómicos/taxonómicos/fisiológicos con `gh:epistemicScope="GH-only"`), `gh_terminology_skos.jsonld` (vocabulario SKOS trilingüe `de`/`en`/`es`), esquemas LinkML / JSON Schema, `sql/duckpgq_constellations.sql` y `croissant_gh_metadata.json`.
+- **`08_publicacion_agentes/` (`CC BY 4.0` / `MIT`):** `llms.txt`, `llms-full.txt`, `mcp_server_gh.py`, `ro-crate-metadata.json`, `ipld_manifest_dag.json` y `MANIFEST_GLOBAL_COMPUTABILIDAD.json`.
+- **`scripts_computabilidad/` (`MIT`):** scripts `00..09` + orquestador `run_all.py` con batería de verificación E2E.
+- **`docs/`:** web estática pública publicada en Vercel (`index.html`, `llms.txt`, `robots.txt`, `sitemap.xml` y recursos gráficos).
+- **Exclusiones obligatorias por copyright:** los textos completos originales de las obras del Dr. Hamer conservan sus derechos de autor (*Amici di Dirk*) y **no** se incluyen en este repositorio abierto. Las 20 `cita_breve` de `clinical_cases` se incluyen únicamente como trazabilidad documental breve.
+
+## Advertencia ética y uso responsable
+Este repositorio es una herramienta **exclusivamente de estudio, investigación documental y desarrollo técnico responsable**. No sustituye la lectura directa de la obra original del Dr. Hamer ni el acompañamiento humano competente. Toda interpretación de un caso humano exige verificar lateralidad biológica por aplauso, estado hormonal, cronología DHS/CL, El Síndrome (TCR) y posibles constelaciones cerebrales.

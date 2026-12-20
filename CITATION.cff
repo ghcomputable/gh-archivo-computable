@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "Germanische Heilkunde (GH) — Archivo Computable y Verificable"
+message: "Si utilizas estos datasets estructurados, esquemas ontológicos o el servidor MCP en investigación o desarrollo, por favor cítalos usando estos metadatos."
+type: dataset
+authors:
+  - name: "ghcomputable"
+version: 1.0.0
+date-released: 2026-12-20
+license: CC-BY-4.0
+repository-code: "https://github.com/ghcomputable/gh-archivo-computable"
+url: "https://gh-archivo-computable.vercel.app/"
+identifiers:
+  - type: url
+    value: "https://huggingface.co/datasets/ghcomputable/germanische-heilkunde-computable"
+    description: "Hugging Face Datasets (Parquet + Croissant)"
+  - type: url
+    value: "https://gateway.pinata.cloud/ipfs/bafybeifcayimlomnnhpesseuahgd5jhiodg5dswanrcsy6qgpb323pe63q/"
+    description: "Respaldo descentralizado IPFS (CIDv1)"
+keywords:
+  - germanische-heilkunde
+  - ryke-geerd-hamer
+  - biological-laws
+  - knowledge-graph
+  - sssom
+  - skos
+  - linkml
+  - json-ld
+  - parquet
+  - croissant
+  - mcp-server
+abstract: >-
+  Base estructurada, multilingüe (de/en/es) y verificable mediante SHA-256 sobre las
+  5 Leyes Biológicas de la Naturaleza de la Germanische Heilkunde (GH): 52 Programas
+  Biológicos Especiales (SBS), 12 constelaciones cerebrales, 20 casos anónimos graduados,
+  puente ontológico SSSOM/SKOS y servidor MCP determinista de solo lectura (sin incluir
+  obras íntegras protegidas por derechos de autor).
